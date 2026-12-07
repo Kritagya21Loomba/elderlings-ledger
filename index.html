@@ -132,6 +132,30 @@ body.clean .pb{opacity:.25;transition:opacity .2s}body.clean .pb:hover{opacity:1
 ol.rules{margin:4px 0 8px;padding-left:22px}ol.rules li{margin:5px 0;line-height:1.5}.lnk.sm{font-size:12px;color:var(--mut)}.rulesall{grid-column:1/-1;columns:2 380px;column-gap:28px}.rulesall section{break-inside:avoid;margin-bottom:16px}.rulesall h4{font:600 18px Fraunces,Georgia,serif;margin:0 0 4px}
 @media(max-width:600px){.subnav{margin:12px 12px 0}.subnav button{padding:7px 12px;font-size:13px}.vizhead h3{font-size:22px}}
 </style>
+<style>
+.vctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}.vctl small{color:var(--mut)}.vbt{font:600 18px Fraunces,Georgia,serif}.seg{display:inline-flex;flex-wrap:wrap;gap:4px}
+.chipbtn{border:1px solid var(--line);background:var(--pan);border-radius:999px;padding:6px 14px;font:600 13.5px "Plus Jakarta Sans",sans-serif;cursor:pointer;min-height:34px;color:var(--ink)}.chipbtn:hover{border-color:var(--acc)}.chipbtn.on{background:var(--ink);color:#fff;border-color:var(--ink)}.chipbtn.play{border-color:#c9dcd8;color:var(--acc)}
+.mleg{gap:6px}.mlg{display:inline-flex;align-items:center;gap:6px;border:1px solid transparent;background:none;border-radius:999px;padding:4px 10px;font:500 13px "Plus Jakarta Sans",sans-serif;color:var(--mut);cursor:pointer;min-height:30px}.mlg i{width:12px;height:12px;border-radius:3px;display:inline-block}.mlg:hover{border-color:var(--line);background:var(--pan)}.mlg.on{border-color:var(--ink);color:var(--ink);background:var(--pan)}.mlg.off{opacity:.45}.mlg.clr{color:var(--acc)}
+.vizbox.rel{position:relative}.tip{position:absolute;z-index:5;pointer-events:none;background:#1f2430;color:#fff;border-radius:12px;padding:8px 12px;font-size:13px;display:grid;gap:2px;max-width:240px;box-shadow:0 6px 20px rgba(0,0,0,.18)}.tip span{color:#cfd6e0}.tip em{color:#e9d9b4;font-style:normal;font-size:12.5px}
+.mcross{stroke:#2a2620;stroke-width:1;stroke-dasharray:3 4;opacity:.5;pointer-events:none}.mplay{stroke:#c8453b;stroke-width:2;pointer-events:none}.rghost{fill:none;stroke:#2a2620;stroke-width:1.4;stroke-dasharray:5 5;opacity:.55}
+.rhit.ed{cursor:ns-resize}.rtk{font:600 10.5px "Plus Jakarta Sans",sans-serif;fill:var(--mut);text-anchor:middle}.rdot{fill:#2a2620;stroke:#f6f3ec;stroke-width:2;pointer-events:none}.rdot.on{fill:#c8453b}.rdot.empty{fill:#f6f3ec;stroke:#9a9384;stroke-dasharray:2 2}.rdot.mine{stroke:#8a5fb0;stroke-width:2.5}.rbk-l{cursor:pointer}.rbk-l:hover{fill:var(--acc)}
+.vchead{display:flex;align-items:center;gap:8px}.vchead .x{margin-left:auto}.vcard .beat{color:var(--mut);margin:0 0 6px}.vcard.wide{max-width:760px}
+.medit{border-top:1px solid var(--line);margin-top:10px;padding-top:10px;display:grid;gap:10px}.tstep{display:flex;align-items:center;gap:8px}.tstep span{font-weight:600;font-size:14px;margin-right:4px}.tstep b{min-width:22px;text-align:center;font-size:18px}.mpick{display:flex;flex-wrap:wrap;gap:4px}
+.vth{cursor:pointer;transition:opacity .2s}.vosvg.hov .vth{opacity:.22}.vosvg.hov .vth.hv,.vth.iso{opacity:1}.vth.dim{opacity:.12}.vchbg{fill:transparent}.vch:hover .vchbg,.vch.on .vchbg{fill:#fff;stroke:#d8d2c4}.vq{font:700 16px "Plus Jakarta Sans",sans-serif;fill:#b9ad94}
+.dlc.on{background:var(--ink);color:#fff;border-color:var(--ink)}.dlc i{width:10px;height:10px;border-radius:50%;display:inline-block;margin-right:6px}
+.pop{position:absolute;z-index:6;width:300px;background:var(--pan);border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 32px rgba(0,0,0,.14);padding:12px 14px}.pophead{display:flex;align-items:center;gap:8px}.pophead .x{margin-left:auto;font-size:22px}.popchips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.popadd{display:grid;gap:4px;font-size:13px;color:var(--mut);margin-bottom:8px}.popadd select{border:1px solid var(--line);border-radius:10px;padding:6px 8px;min-height:36px}
+.poplist{list-style:none;margin:8px 0;padding:0;display:grid;gap:8px;max-height:260px;overflow:auto}.poplist li{display:grid;gap:2px;font-size:13.5px;border-left:3px solid var(--line);padding-left:10px}.poplist span{color:#3b4452}.popform{display:grid;gap:6px;border-top:1px solid var(--line);padding-top:10px}.popform input,.popform textarea{border:1px solid var(--line);border-radius:10px;padding:7px 10px;font:inherit;font-size:14px}
+.hmhl{fill:#2a2620;opacity:.06;pointer-events:none}.hrow.on{fill:var(--acc)}.hmine{fill:#fff;stroke:#8a5fb0;stroke-width:1.4;pointer-events:none}.htn{font:600 11px "Plus Jakarta Sans",sans-serif;fill:var(--mut)}.hspl{font:700 12px "Plus Jakarta Sans",sans-serif}.hc:not(.z):hover{stroke:#2a2620;stroke-width:1.5}.hc.z:hover{fill:#d8d0bd}
+@keyframes pulse{0%{transform:scale(1)}40%{transform:scale(1.9)}100%{transform:scale(1)}}.hc.pulse{transform-box:fill-box;transform-origin:center;animation:pulse .7s ease 2}
+.sortl{font-size:13.5px;color:var(--mut);display:inline-flex;gap:6px;align-items:center}.sortl select{border:1px solid var(--line);border-radius:999px;padding:5px 10px;min-height:34px;background:var(--pan)}
+.rhitr{fill:transparent}.rnode.ed{cursor:ns-resize}.rnode.draft .rlbl{fill:#8a5fb0}.rnode.draft circle{stroke:#8a5fb0;stroke-width:2;stroke-dasharray:2 2}
+@keyframes drawin{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}.drawin{stroke-dasharray:1;stroke-dashoffset:1;animation:drawin 1.1s ease forwards}@keyframes fadein{from{opacity:0}to{opacity:.45}}.fadein{animation:fadein 1.2s ease}
+.relform{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}.relform label{display:grid;gap:4px;font-size:13px;font-weight:600;color:var(--mut)}.relform .full{grid-column:1/-1}.relform input:not([type=range]),.relform select,.relform textarea{border:1px solid var(--line);border-radius:10px;padding:8px 10px;font:inherit;font-size:15px;color:var(--ink);font-weight:400}.relform input[type=range]{width:100%;accent-color:var(--acc)}.rng{display:flex;justify-content:space-between}.rng small{font-weight:500}
+.prog{flex:1 1 160px;max-width:260px;height:8px;background:#e9e4d8;border-radius:999px;overflow:hidden}.prog span{display:block;height:100%;background:var(--acc);transition:width .4s}
+.rc.used{opacity:.62}.rc.on{border-color:var(--acc)}.usedt{font-size:12.5px;color:var(--mut);display:inline-flex;gap:4px;align-items:center;margin-left:8px}.rcin{width:100%;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font:inherit;font-size:15px;margin:8px 0 0;box-sizing:border-box}input.rcin{font-weight:700}
+.rdel{border:0;background:none;color:var(--mut);cursor:pointer;font-size:16px;margin-left:6px}.rdel:hover{color:#c8453b}
+@media(max-width:600px){.relform{grid-template-columns:1fr}.pop{width:260px}}
+</style>
 </head>
 <body>
 
@@ -407,7 +431,10 @@ function setMode(m){const p=progress(),bmk=p?{book:p.book,ch:p.ch}:{book:'',ch:'
   else if(m==='to'){bk='';ls.set('rl-sp-own',true);if(sp.book==='')sp=p?bmk:{book:'0',ch:''}}else if(/^b:\d+$/.test(m)){bk=m.slice(2);ls.set('rl-sp-own',false);sp=bmk}
   ls.set('rl-bk',bk);ls.set('rl-sp',sp);sel=null;initSp();renderAll();renderInsp();syncBookmarkBtn();requestAnimationFrame(()=>{if(view==='map')fit()})}
 function spChange(){ls.set('rl-sp-own',true);bk='';ls.set('rl-bk',bk);sp={book:$('#spB').value,ch:$('#spC').value.trim()};ls.set('rl-sp',sp);renderAll();syncBookmarkBtn()}
-$('#viewF').addEventListener('change',e=>setMode(e.target.value));$('#spB').addEventListener('change',spChange);$('#bkF').addEventListener('change',()=>{bk=$('#bkF').value;ls.set('rl-bk',bk);sel=null;renderAll();renderInsp();requestAnimationFrame(fit)});$('#spC').addEventListener('input',spChange);
+$('#viewF').addEventListener('change',e=>setMode(e.target.value));
+document.addEventListener('change',e=>{const t=e.target,a=t.dataset&&t.dataset.actChange;if(!a)return;const h=S.chapters[t.dataset.h];if(!h)return;
+  if(a==='voAdd'&&t.value){const cur=Array.isArray(h.povs)?h.povs:chPovs(h);voSet(h.id,[...cur,t.value])}
+  else if(a==='rcUsed'){put('chapters',Object.assign({},h,{recap:Object.assign({},h.recap||{},{used:t.checked})}))}});$('#spB').addEventListener('change',spChange);$('#bkF').addEventListener('change',()=>{bk=$('#bkF').value;ls.set('rl-bk',bk);sel=null;renderAll();renderInsp();requestAnimationFrame(fit)});$('#spC').addEventListener('input',spChange);
 
 /* ---------- tree ---------- */
 const W=200,H=60,activeStates=c=>{const t=scrub();return(c.states||[]).filter(s=>s.on&&posOf(s.at)<=t)};
@@ -1112,6 +1139,16 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]
   else if(a==='bmAll'){closeM();setMode('all')}
   else if(a==='search')openSearch();
   else if(a==='chGo')goChapter(b.dataset.h);
+  else if(a==='moodFocus'){moodBook=b.dataset.b===''?null:b.dataset.b;ls.set('rl-mbook',moodBook);Object.keys(moodPrev).forEach(k=>delete moodPrev[k]);moodSel=null;renderMood()}else if(a==='moodCmp'){moodCmp=!moodCmp;renderMood()}else if(a==='moodPlay')moodPlay();else if(a==='moodFilt'){moodFilter=b.dataset.m&&moodFilter!==b.dataset.m?b.dataset.m:null;renderMood()}else if(a==='moodClose'){moodSel=null;renderMood()}
+  else if(a==='moodT'){const h=S.chapters[moodSel];if(h)saveMood(h,{myT:Math.max(1,Math.min(10,(tvOf(h)??5)+(+b.dataset.d)))})}else if(a==='moodM'){const h=S.chapters[moodSel];if(h)saveMood(h,tvOf(h)==null?{myM:b.dataset.m,myT:5}:{myM:b.dataset.m})}else if(a==='moodReset'){const h=S.chapters[moodSel];if(h){const o=Object.assign({},h);delete o.myT;delete o.myM;put('chapters',o)}}
+  else if(a==='voBook'){voBook=b.dataset.b;ls.set('rl-vbook',voBook);voPop=null;renderVoices()}else if(a==='voIso'){voIso=voIso===b.dataset.c?null:b.dataset.c;renderVoices()}else if(a==='voPop'){voPop=voPop===b.dataset.h?null:b.dataset.h;renderVoices()}else if(a==='voPlay')voPlay();
+  else if(a==='voToggle'){const h=S.chapters[b.dataset.h];if(h){const cur=Array.isArray(h.povs)?h.povs.slice():chPovs(h).slice(),id=b.dataset.c;voSet(h.id,cur.includes(id)?cur.filter(x=>x!==id):[...cur,id])}}
+  else if(a==='relAdd')relStartDraft(null);else if(a==='relNew')relNewPair();else if(a==='relPlay')relPlay();else if(a==='relCancel'){relDraft=null;renderRel()}else if(a==='relSave')relSaveDraft();else if(a==='relEdit')relStartDraft(relBeat);else if(a==='relBeatClose'){relBeat=null;renderRel()}
+  else if(a==='relDel'){if(arm(b)){const arc=S.arcs[relSel],ix=relDraft&&relDraft.ix;if(arc&&ix!=null){const beats=arc.beats.filter((x,i)=>i!==ix);relDraft=null;relBeat=null;relPrevV[arc.id]=null;put('arcs',Object.assign({},arc,{beats}));status('Moment deleted.')}}}
+  else if(a==='hmSpot'){const m=b.dataset.m;hmSpot=hmSpot.includes(m)?hmSpot.filter(x=>x!==m):[...hmSpot,m];ls.set('rl-hspot',hmSpot);renderHeat()}else if(a==='hmClear'){hmSpot=[];ls.set('rl-hspot',hmSpot);renderHeat()}else if(a==='hmPopX'){hmPop=null;renderHeat()}else if(a==='hmAdd')hmAdd();
+  else if(a==='rcF'){rcFilter=b.dataset.f;ls.set('rl-rcf',rcFilter);renderRecaps()}else if(a==='rcEdit'){rcEdit=b.dataset.h;renderRecaps()}else if(a==='rcCancel'){rcEdit=null;renderRecaps()}
+  else if(a==='rcSave'){const h=S.chapters[b.dataset.h],hook=$('#rcH').value.trim(),text=$('#rcT').value.trim();rcEdit=null;if(h)put('chapters',Object.assign({},h,{recap:Object.assign({},h.recap||{},{hook,text,by:'me'})}));status('Recap saved.')}
+  else if(a==='ruleAdd')ruleForm(b.dataset.e);else if(a==='ruleDel'){if(arm(b)){const e=S.codex[b.dataset.e];if(e){const rules=(e.rules||[]).filter((r,i)=>i!==+b.dataset.i);put('codex',Object.assign({},e,{rules}));openCodex(e.id)}}}
   else if(a==='tlMode')setTlMode(b.dataset.m);else if(a==='dvMode')setDvMode(b.dataset.m);else if(a==='moodPick'){moodSel=moodSel===b.dataset.h?null:b.dataset.h;renderMood()}else if(a==='relPick'){relBeat=relBeat===+b.dataset.i?null:+b.dataset.i;renderRel()}
   else if(a==='lnNew')openLineForm(null);else if(a==='lnEdit')openLineForm(S.lines[b.dataset.l],b.dataset.f);else if(a==='lnDel'){if(arm(b)){closeM();await del('lines',b.dataset.l);status('Line deleted.')}}
   else if(a==='cpy'){try{await navigator.clipboard.writeText(b.dataset.t);const o=b.textContent;b.textContent='Copied';setTimeout(()=>{b.textContent=o},1200)}catch(err){status('Copy failed.')}}
@@ -1200,7 +1237,7 @@ let tlMode=ls.get('rl-tlm','events'),dvMode=ls.get('rl-dvm','dives'),moodSel=nul
 const visCh=()=>Object.values(S.chapters).filter(h=>chVisible(h)&&(bk===''||String(h.book)===bk)).sort((a,b)=>posOf(a)-posOf(b));
 const chName=h=>`${posShort(h)}${h.title?' · '+h.title:''}`;
 const cname=id=>S.chars[id]?S.chars[id].name:id;
-const sname=id=>{const n=cname(id).split(' ')[0];return n==='FitzChivalry'?'Fitz':n};
+const sname=id=>{const w=cname(id).split(' ');let n=/^(Lady|Lord|King|Queen|Prince|Princess|Duke|Duchess|Captain|Master|Mistress|Old|Black)$/.test(w[0])&&w[1]?w[1]:w[0];return n==='FitzChivalry'?'Fitz':n};
 const svgW=el=>{if(!el||!el.clientWidth)return 900;const cs=getComputedStyle(el);return Math.max(320,el.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight)-4)};
 function subnav(id,cur,items){return `<div class="subnav" role="tablist">${items.map(([k,l])=>`<button role="tab" data-act="${id}" data-m="${k}" aria-selected="${k===cur}">${l}</button>`).join('')}</div>`}
 function setTlMode(m){tlMode=m;ls.set('rl-tlm',m);renderTimeline()}
@@ -1212,85 +1249,167 @@ function wrapDives(){$('#dvNav').innerHTML=subnav('dvMode',dvMode,[['dives','Div
   const dv=dvMode==='dives';$('#v-dives .bar').hidden=!dv;$('#dvList').hidden=!dv;$('#dvViz').hidden=dv;if(dv)return false;
   ({lines:renderLines,heat:renderHeat,recaps:renderRecaps}[dvMode]||renderLines)();return true}
 
-/* mood: stacked ridgelines, one per book, coloured by each chapter's mood */
-function renderMood(){const box=$('#tlViz'),hs=visCh().filter(h=>h.tension),by={};hs.forEach(h=>(by[h.book]=by[h.book]||[]).push(h));const books=Object.keys(by).sort((a,b)=>a-b);
-  if(!books.length){box.innerHTML='<div class="none big">Mood and tension appear here once chapters have them.</div>';return}
-  const bw=svgW(box),narrow=bw<700,W=Math.max(bw-2,340),padL=narrow?52:210,padR=narrow?22:70,RH=narrow?100:118,AMP=narrow?120:150,top=AMP+46,H=top+RH*(books.length-1)+70;let defs='',body='';
-  books.forEach((b,bi)=>{const list=by[b],n=list.length,y0=top+bi*RH,x=j=>padL+(n===1?0.5:j/(n-1))*(W-padL-padR),pts=list.map((h,j)=>[+x(j).toFixed(1),+(y0-(.1+.9*(+h.tension/10))*AMP).toFixed(1)]);
-    const lo=[[x(0)-14,y0],...pts,[x(n-1)+14,y0]],curve=catmull(lo,false),area=curve+` L${x(n-1)+14},${y0+2} L${x(0)-14},${y0+2} Z`,gid='mg'+b;
-    defs+=`<linearGradient id="${gid}" gradientUnits="userSpaceOnUse" x1="${x(0)}" x2="${x(n-1)}" y1="0" y2="0">${list.map((h,j)=>`<stop offset="${n===1?0:(j/(n-1)).toFixed(3)}" stop-color="${(MOODC[h.mood]||MOODC.unease)[1]}"/>`).join('')}</linearGradient><linearGradient id="${gid}v" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#f6f3ec" stop-opacity=".85"/></linearGradient>`;
-    body+=`<g class="ridge"><path d="${area}" fill="#f6f3ec"/><path d="${area}" fill="url(#${gid})" opacity=".88"/><path d="${area}" fill="url(#${gid}v)"/><path d="${curve}" class="rline"/><line x1="${padL-14}" x2="${W-padR+14}" y1="${y0+2}" y2="${y0+2}" class="rbase"/>`;
-    body+=`<text x="14" y="${y0-8}" class="rbook">${esc(narrow?(SHORT[+b]||''):(BOOKS[b]?BOOKS[b][0]:''))}</text>`;
-    const top3=[],placed=[];[...list].sort((a,c)=>c.tension-a.tension).forEach(h=>{if(top3.length>=(narrow?1:3))return;const px=x(list.indexOf(h));if(placed.every(q=>Math.abs(q-px)>130)){top3.push(h.id);placed.push(px)}});
-    list.forEach((h,j)=>{const[px,py]=pts[j];const on=moodSel===h.id;
-      if(top3.includes(h.id)||on)body+=`<circle cx="${px}" cy="${py}" r="${on?6:4}" class="rpk${on?' on':''}"/><text x="${Math.min(W-70,Math.max(padL+40,px))}" y="${py-12}" class="rlab">${esc(trunc(h.beat||h.title||'',narrow?18:28))}</text>`;
-      const cw=(W-padL-padR)/Math.max(1,n-1);body+=`<rect x="${px-cw/2}" y="${y0-AMP-10}" width="${cw}" height="${AMP+16}" class="rhit" data-act="moodPick" data-h="${esc(h.id)}"><title>${esc(chName(h))} — ${esc((MOODC[h.mood]||['',''])[0])}, tension ${h.tension}/10</title></rect>`});
+/* mood: stacked ridgelines you can reshape. Drag a chapter up or down, pick its mood, compare with Claude's reading, focus one book, or play it through */
+let moodBook=ls.get('rl-mbook',null),moodFilter=null,moodCmp=false;const moodPrev={},TW={};
+const coarse=()=>matchMedia('(pointer:coarse)').matches;
+const tvOf=h=>h.myT!=null?+h.myT:(h.tension!=null?+h.tension:null),mvOf=h=>h.myM||h.mood||null;
+function tween(key,from,to,dur,apply){cancelAnimationFrame(TW[key]);if(!from||from.length!==to.length||from.every((v,i)=>v===to[i])){apply(to);return}const t0=performance.now();const st=now=>{let k=Math.min(1,(now-t0)/dur);k=1-Math.pow(1-k,3);apply(to.map((v,i)=>from[i]+(v-from[i])*k));if(k<1)TW[key]=requestAnimationFrame(st)};TW[key]=requestAnimationFrame(st)}
+function svgPt(svg,e){const p=svg.createSVGPoint();p.x=e.clientX;p.y=e.clientY;return p.matrixTransform(svg.getScreenCTM().inverse())}
+function moodGeom(n,x0,x1,y0,AMP,vals){const x=j=>x0+(n===1?.5:j/(n-1))*(x1-x0),pts=vals.map((v,j)=>[x(j),y0-(.1+.9*((v||0)/10))*AMP]);const lo=[[x(0)-14,y0],...pts,[x(n-1)+14,y0]],curve=catmull(lo,false);return{x,pts,curve,area:curve+` L${x(n-1)+14},${y0+2} L${x(0)-14},${y0+2} Z`}}
+function renderMood(){const box=$('#tlViz'),all=visCh(),bookIds=[...new Set(all.filter(h=>tvOf(h)!=null).map(h=>h.book))].sort((a,b)=>a-b);
+  if(!bookIds.length&&ro){box.innerHTML='<div class="none big">Mood and tension appear here once chapters have them.</div>';return}
+  const focus=moodBook!=null&&[...new Set(all.map(h=>h.book))].includes(moodBook)?moodBook:null,show=focus!=null?[focus]:bookIds;
+  const lists={};show.forEach(b=>{lists[b]=all.filter(h=>h.book===b&&(focus!=null||tvOf(h)!=null))});
+  const bw=svgW(box),narrow=bw<700,W=Math.max(bw-2,340),padL=focus!=null?(narrow?30:60):(narrow?52:210),padR=narrow?22:70,AMP=focus!=null?(narrow?200:280):(narrow?120:150),RH=narrow?100:118,top=AMP+46,H=focus!=null?top+64:top+RH*(show.length-1)+70;
+  const anyMine=all.some(h=>h.myT!=null||h.myM);let defs='',body='';const G={};
+  show.forEach((b,bi)=>{const list=lists[b],n=list.length;if(!n)return;const y0=top+bi*RH,vals=list.map(tvOf),g=moodGeom(n,padL,W-padR,y0,AMP,vals);G[b]={list,y0,g,vals};
+    defs+=`<linearGradient id="mg${b}" gradientUnits="userSpaceOnUse" x1="${g.x(0)}" x2="${g.x(n-1)}" y1="0" y2="0">${list.map((h,j)=>{const m=mvOf(h),c=!m||tvOf(h)==null?'#d8d2c4':moodFilter&&m!==moodFilter?'#ddd8cc':(MOODC[m]||MOODC.unease)[1];return `<stop offset="${n===1?0:(j/(n-1)).toFixed(4)}" stop-color="${c}"/>`}).join('')}</linearGradient><linearGradient id="mg${b}v" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#f6f3ec" stop-opacity=".85"/></linearGradient>`;
+    body+=`<g class="ridge" data-b="${b}"><path id="mrp${b}" d="${g.area}" fill="#f6f3ec"/><path id="mra${b}" d="${g.area}" fill="url(#mg${b})" opacity=".9"/><path id="mrv${b}" d="${g.area}" fill="url(#mg${b}v)"/>`;
+    if(moodCmp&&anyMine){const cg=moodGeom(n,padL,W-padR,y0,AMP,list.map(h=>h.tension!=null?+h.tension:0));body+=`<path d="${cg.curve}" class="rghost"/>`}
+    body+=`<path id="mrc${b}" d="${g.curve}" class="rline"/><line x1="${padL-14}" x2="${W-padR+14}" y1="${y0+2}" y2="${y0+2}" class="rbase"/>`;
+    body+=focus!=null?`<text x="${padL}" y="${y0+44}" class="rbook">${esc(BOOKS[b][0])}</text>`:`<text x="14" y="${y0-8}" class="rbook rbk-l" data-act="moodFocus" data-b="${b}">${esc(narrow?(SHORT[+b]||''):(BOOKS[b]?BOOKS[b][0]:''))}</text>`;
+    const cw=(W-padL-padR)/Math.max(1,n-1);
+    list.forEach((h,j)=>{const[px,py]=g.pts[j],on=moodSel===h.id,hit=moodFilter&&mvOf(h)===moodFilter,mine=h.myT!=null||h.myM;
+      if(focus!=null){body+=`<text x="${px}" y="${y0+20}" class="rtk">${+h.ch===0?'P':+h.ch}</text><circle id="mdot${h.id}" cx="${px}" cy="${py}" r="${on?7:tvOf(h)==null?4:5}" class="rdot${on?' on':''}${tvOf(h)==null?' empty':''}${mine?' mine':''}"/>`}
+      else if(on||hit)body+=`<circle cx="${px}" cy="${py}" r="${on?6:4.5}" class="rpk${on?' on':''}"/>`;
+      body+=`<rect x="${px-cw/2}" y="${y0-AMP-14}" width="${cw}" height="${AMP+(focus!=null?40:18)}" class="rhit${ro?'':' ed'}" data-h="${esc(h.id)}" data-b="${b}" data-j="${j}"/>`});
+    if(focus==null){const placed=[];[...list].map((h,j)=>({h,j})).sort((a,c)=>(tvOf(c.h)||0)-(tvOf(a.h)||0)).forEach(({h,j})=>{if(placed.length>=(narrow?1:3))return;const px=g.pts[j][0];if(placed.some(q=>Math.abs(q-px)<130))return;placed.push(px);body+=`<text x="${Math.min(W-70,Math.max(padL+40,px))}" y="${g.pts[j][1]-12}" class="rlab">${esc(trunc(h.beat||h.title||'',narrow?18:28))}</text>`})}
     body+='</g>'});
   const sel=moodSel&&S.chapters[moodSel]&&chVisible(S.chapters[moodSel])?S.chapters[moodSel]:null;
-  box.innerHTML=`<div class="vizhead"><h3>The shape of the story</h3><p class="help">Height is tension; colour is the chapter's main mood. Tap a peak or valley.</p><div class="mleg">${Object.entries(MOODC).map(([k,[l,c]])=>`<span><i style="background:${c}"></i>${l}</span>`).join('')}</div></div>
-   <div class="vizbox"><svg class="moodsvg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Tension and mood by chapter"><defs>${defs}</defs>${body}</svg></div>
-   ${sel?`<div class="vcard"><span class="kp" style="background:${(MOODC[sel.mood]||MOODC.unease)[1]}">${esc((MOODC[sel.mood]||['Mood'])[0])} · tension ${sel.tension}/10</span><h4>${esc(chName(sel))}</h4>${sel.recap?`<p><b>${esc(sel.recap.hook)}</b></p>`:''}<div class="acts"><button class="btn sm" data-act="chGo" data-h="${esc(sel.id)}">Chapter notes</button>${S.dives&&S.dives['c-'+sel.id]?`<button class="btn sm" data-act="dvOpen" data-d="c-${esc(sel.id)}">Deep dive</button>`:''}</div></div>`:''}`}
+  const bookChips=[...new Set(all.map(h=>h.book))].sort((a,b)=>a-b).filter(b=>!ro||bookIds.includes(b));
+  box.innerHTML=`<div class="vizhead"><h3>The shape of the story</h3><p class="help">Height is tension, colour is mood. ${ro?'Hover to read a chapter; tap to open it.':(coarse()?'Tap a chapter to set its tension and mood with the buttons. Your changes reshape the ridge as you go.':'Drag a chapter up or down to set its tension, or tap it to choose a mood. Your changes reshape the ridge as you go.')}</p></div>
+   <div class="vctl"><div class="seg"><button class="chipbtn${focus==null?' on':''}" data-act="moodFocus" data-b="">All books</button>${bookChips.map(b=>`<button class="chipbtn${focus===b?' on':''}" data-act="moodFocus" data-b="${b}">${esc(SHORT[+b]||BOOKS[b][0])}</button>`).join('')}</div>
+    ${anyMine?`<button class="chipbtn${moodCmp?' on':''}" data-act="moodCmp">Compare with Claude's reading</button>`:''}<button class="chipbtn play" data-act="moodPlay">▶ Play</button></div>
+   <div class="mleg">${Object.entries(MOODC).map(([k,[l,c]])=>`<button class="mlg${moodFilter===k?' on':''}${moodFilter&&moodFilter!==k?' off':''}" data-act="moodFilt" data-m="${k}"><i style="background:${c}"></i>${l}</button>`).join('')}${moodFilter?'<button class="mlg clr" data-act="moodFilt" data-m="">Show all moods</button>':''}</div>
+   <div class="vizbox rel" id="moodBox"><svg class="moodsvg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Tension and mood by chapter"><defs>${defs}<clipPath id="mclip"><rect id="mclipR" x="0" y="0" width="${W}" height="${H}"/></clipPath></defs><g clip-path="url(#mclip)">${body}</g><line id="mcross" x1="0" x2="0" y1="20" y2="${H-20}" class="mcross" visibility="hidden"/><line id="mplay" x1="0" x2="0" y1="10" y2="${H-10}" class="mplay" visibility="hidden"/></svg><div class="tip" id="mtip" hidden></div></div>
+   ${sel?moodCard(sel):''}`;
+  show.forEach(b=>{const s=G[b];if(!s)return;const prev=moodPrev[b];moodPrev[b]=s.vals.map(v=>v||0);
+    if(prev&&prev.length===s.vals.length)tween('m'+b,prev,moodPrev[b],520,vs=>{const g=moodGeom(s.list.length,padL,W-padR,s.y0,AMP,vs);['mrp','mra','mrv'].forEach(k=>{const e=document.getElementById(k+b);if(e)e.setAttribute('d',g.area)});const c=document.getElementById('mrc'+b);if(c)c.setAttribute('d',g.curve);if(focus!=null)s.list.forEach((h,j)=>{const d=document.getElementById('mdot'+h.id);if(d)d.setAttribute('cy',g.pts[j][1])})})});
+  wireMood(G,{W,H,padL,padR,AMP,focus})}
+function moodCard(h){const t=tvOf(h),m=mvOf(h),mine=h.myT!=null||h.myM;
+  return `<div class="vcard" id="moodCard"><div class="vchead"><span class="kp" style="background:${m?(MOODC[m]||MOODC.unease)[1]:'#9a9384'}">${m?esc(MOODC[m][0]):'No mood yet'}${t!=null?` · tension ${t}/10`:''}</span>${mine?'<span class="lby me">Your reading</span>':h.tension!=null?'<span class="lby">Claude\'s reading</span>':''}<button class="x" data-act="moodClose" aria-label="Close">×</button></div>
+   <h4>${esc(chName(h))}</h4>${h.beat?`<p class="beat">${esc(h.beat)}</p>`:''}${h.recap?`<p><b>${esc(h.recap.hook)}</b></p>`:''}
+   <div class="medit" data-edit><div class="tstep"><span>Tension</span><button class="btn sm" data-act="moodT" data-d="-1" aria-label="Less tense">−</button><b>${t??'–'}</b><button class="btn sm" data-act="moodT" data-d="1" aria-label="More tense">+</button></div>
+    <div class="mpick">${Object.entries(MOODC).map(([k,[l,c]])=>`<button class="mlg${k===m?' on':''}" data-act="moodM" data-m="${k}"><i style="background:${c}"></i>${l}</button>`).join('')}</div>
+    ${mine&&(h.tension!=null||h.mood)?`<button class="lnk" data-act="moodReset">Go back to Claude's reading</button>`:''}</div>
+   <div class="acts"><button class="btn sm" data-act="chGo" data-h="${esc(h.id)}">Chapter notes</button>${S.dives&&S.dives['c-'+h.id]?`<button class="btn sm" data-act="dvOpen" data-d="c-${esc(h.id)}">Deep dive</button>`:''}</div></div>`}
+function saveMood(h,patch){put('chapters',Object.assign({},h,patch))}
+function wireMood(G,L){const svg=$('#moodBox svg'),tip=$('#mtip'),cross=$('#mcross');if(!svg)return;let drag=null;
+  const showTip=(h,e,extra)=>{const t=tvOf(h),m=mvOf(h),r=$('#moodBox').getBoundingClientRect();tip.innerHTML=`<b>${esc(chName(h))}</b><span>${m?esc(MOODC[m][0]):'No mood yet'}${t!=null?` · tension ${t}/10`:''}</span>${extra?`<em>${extra}</em>`:h.beat?`<em>${esc(h.beat)}</em>`:''}`;tip.hidden=false;
+    const x=e.clientX-r.left+$('#moodBox').scrollLeft,y=e.clientY-r.top;tip.style.left=Math.min(x+14,$('#moodBox').scrollWidth-230)+'px';tip.style.top=Math.max(4,y-70)+'px'};
+  svg.addEventListener('pointermove',e=>{const p=svgPt(svg,e);if(drag){const s=G[drag.b],t=Math.max(1,Math.min(10,Math.round(((s.y0-p.y)/L.AMP-.1)/.9*10)));if(Math.abs(e.clientY-drag.y0)>3)drag.moved=true;
+      if(drag.moved&&t!==s.vals[drag.j]){s.vals[drag.j]=t;const g=moodGeom(s.list.length,L.padL,W_(L),s.y0,L.AMP,s.vals);['mrp','mra','mrv'].forEach(k=>{const el=document.getElementById(k+drag.b);if(el)el.setAttribute('d',g.area)});document.getElementById('mrc'+drag.b).setAttribute('d',g.curve);const d=document.getElementById('mdot'+drag.h.id);if(d)d.setAttribute('cy',g.pts[drag.j][1])}
+      if(drag.moved)showTip(drag.h,e,`Tension ${s.vals[drag.j]}/10 · release to save`);return}
+    const r=e.target.closest&&e.target.closest('.rhit');if(!r){tip.hidden=true;cross.setAttribute('visibility','hidden');return}
+    const h=S.chapters[r.dataset.h],s=G[r.dataset.b];cross.setAttribute('x1',s.g.pts[+r.dataset.j][0]);cross.setAttribute('x2',s.g.pts[+r.dataset.j][0]);cross.setAttribute('visibility','visible');showTip(h,e)});
+  svg.addEventListener('pointerleave',()=>{if(!drag){tip.hidden=true;cross.setAttribute('visibility','hidden')}});
+  svg.addEventListener('pointerdown',e=>{const r=e.target.closest('.rhit');if(!r)return;const h=S.chapters[r.dataset.h];drag={h,b:r.dataset.b,j:+r.dataset.j,y0:e.clientY,moved:false,can:!ro&&e.pointerType!=='touch'};if(drag.can){svg.setPointerCapture(e.pointerId);e.preventDefault()}});
+  svg.addEventListener('pointerup',e=>{if(!drag)return;const d=drag;drag=null;tip.hidden=true;
+    if(d.moved&&d.can){const t=G[d.b].vals[d.j];moodSel=d.h.id;moodPrev[d.b]=G[d.b].vals.slice();saveMood(d.h,{myT:t});status(`${posShort(d.h)}: tension set to ${t}.`)}
+    else{moodSel=moodSel===d.h.id?null:d.h.id;renderMood();const c=$('#moodCard');if(c&&moodSel)c.scrollIntoView({block:'nearest',behavior:'smooth'})}})}
+const W_=L=>L.W-L.padR;
+function moodPlay(){const R=$('#mclipR'),line=$('#mplay'),svg=$('#moodBox svg');if(!R)return;const W=+svg.getAttribute('width'),t0=performance.now(),dur=4200;line.setAttribute('visibility','visible');
+  const st=now=>{const k=Math.min(1,(now-t0)/dur),x=k*W;R.setAttribute('width',Math.max(1,x));line.setAttribute('x1',x);line.setAttribute('x2',x);if(k<1)requestAnimationFrame(st);else line.setAttribute('visibility','hidden')};requestAnimationFrame(st)}
 
 /* voices: a braid of narrators, surfacing when they tell the chapter */
 function chPovs(h){if(Array.isArray(h.povs)&&h.povs.length)return h.povs.filter(id=>S.chars[id]);return +h.book<=2?['f-fitz'].filter(id=>S.chars[id]):[]}
-function renderVoices(){const box=$('#tlViz'),all=visCh();const books=[...new Set(all.map(h=>h.book))].filter(b=>new Set(all.filter(h=>h.book===b).flatMap(chPovs)).size>1);
-  const fb=all.filter(h=>+h.book<=2).length;
-  if(!books.length){box.innerHTML=`<div class="none big">${fb?'The Farseer books are told entirely by Fitz, so there is only one voice to show. ':''}Books with several narrators appear here as a braid.</div>`;return}
-  let html=`<div class="vizhead"><h3>Who tells the story</h3><p class="help">Each thread is a narrator. It rises to the surface for the chapters they tell, and sinks while others speak.${fb?' The Farseer books are all Fitz, so they are left out.':''}</p></div>`;
-  books.sort((a,b)=>a-b).forEach(b=>{const list=all.filter(h=>h.book===b),n=list.length,order=[];list.forEach(h=>chPovs(h).forEach(id=>{if(!order.includes(id))order.push(id)}));
-    const col={};order.forEach((id,i)=>col[id]=THREADC[i%THREADC.length]);const cw=Math.max(110,Math.min(170,(svgW(box)-200)/Math.max(1,n))),padL=160,W=padL+cw*(n-1)+150,SY=118,H=SY+70+order.length*30+40;
-    const ys={};order.forEach(id=>ys[id]=[]);let last={};
-    list.forEach((h,j)=>{const pv=chPovs(h);const deep=order.filter(id=>!pv.includes(id)).sort((a,c)=>(last[c]??-1)-(last[a]??-1));
-      pv.forEach((id,k)=>{ys[id][j]=SY+(k-(pv.length-1)/2)*16;last[id]=j});deep.forEach((id,k)=>{ys[id][j]=SY+64+k*28})});
-    const X=j=>padL+j*cw;let threads='',nodes='',labels='';
-    order.forEach(id=>{const first=list.findIndex(h=>chPovs(h).includes(id));let segs='';
-      for(let j=first;j<n-1;j++){const a=ys[id][j],c=ys[id][j+1],na=chPovs(list[j]).includes(id),nc=chPovs(list[j+1]).includes(id),w=na&&nc?7:na||nc?4.2:2,o=na||nc?1:.38,dx=cw/2;
-        segs+=`<path d="M${X(j)},${a} C${X(j)+dx},${a} ${X(j+1)-dx},${c} ${X(j+1)},${c}" stroke="${col[id]}" stroke-width="${w}" opacity="${o}" class="thr"/>`}
-      if(first===n-1)segs+=`<path d="M${X(first)-18},${ys[id][first]} L${X(first)+18},${ys[id][first]}" stroke="${col[id]}" stroke-width="7" class="thr"/>`;
-      threads+=`<g>${segs}</g>`;
-      list.forEach((h,j)=>{if(chPovs(h).includes(id))nodes+=`<circle cx="${X(j)}" cy="${ys[id][j]}" r="7.5" fill="${col[id]}" class="vnode"><title>${esc(cname(id))} tells ${esc(chName(h))}</title></circle>`});
-      labels+=`<text x="${X(first)-14}" y="${ys[id][first]+4}" class="vname" text-anchor="end" fill="${col[id]}">${esc(sname(id))}</text><text x="${X(n-1)+16}" y="${ys[id][n-1]+4}" class="vname sm" fill="${col[id]}">${esc(sname(id))}</text>`});
-    let sd=`M0,${SY}`;for(let xx=0;xx<W;xx+=40)sd+=' q10,-4 20,0 q10,4 20,0';const surf=`<path d="${sd}" class="vsurf"/>`;
-    const heads=list.map((h,j)=>`<g class="vch" data-act="chGo" data-h="${esc(h.id)}"><text x="${X(j)}" y="34" class="vno" text-anchor="middle">${+h.ch===0?'Prologue':'Ch '+(+h.ch)}</text><text x="${X(j)}" y="52" class="vtt" text-anchor="middle">${esc(trunc(h.title||'',18))}</text><line x1="${X(j)}" x2="${X(j)}" y1="62" y2="${SY-14}" class="vtick"/></g>`).join('');
-    const cnt={};list.forEach(h=>chPovs(h).forEach(id=>cnt[id]=(cnt[id]||0)+1));const tot=Object.values(cnt).reduce((a,c)=>a+c,0);
-    html+=`<section class="vbook"><h4>${esc(BOOKS[b][0])}<small>${n} chapter${n>1?'s':''} so far</small></h4><div class="vizbox"><svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Narrators by chapter"><defs><linearGradient id="deep${b}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#d7e6ec"/><stop offset="1" stop-color="#f6f3ec"/></linearGradient></defs><rect x="0" y="${SY}" width="${W}" height="${H-SY}" fill="url(#deep${b})"/>${surf}<text x="10" y="${SY-9}" class="vsl">the telling</text>${heads}${threads}${nodes}${labels}</svg></div>
-      <div class="share">${order.map(id=>`<span style="flex:${cnt[id]||0};background:${col[id]}" title="${esc(cname(id))}: ${cnt[id]||0}"></span>`).join('')}</div><div class="sharel">${order.map(id=>`<button class="dlc" data-act="profile" data-c="${esc(id)}"><i style="background:${col[id]}"></i>${esc(cname(id))} <b>${cnt[id]||0}</b></button>`).join('')}<small>${tot} narrations</small></div></section>`});
-  box.innerHTML=html}
+/* voices: the braid re-weaves as narrators change. Hover a thread, tap a name to follow one voice, tap a chapter to change who tells it */
+let voIso=null,voPop=null,voBook=ls.get('rl-vbook',null);const voPrev={};
+function renderVoices(){const box=$('#tlViz'),all=visCh();const cand=[...new Set(all.map(h=>h.book))].filter(b=>+b>=3||new Set(all.filter(h=>h.book===b).flatMap(chPovs)).size>1).sort((a,b)=>a-b);
+  if(!cand.length){box.innerHTML='<div class="none big">The Farseer books are told entirely by Fitz. Books with several narrators appear here as a braid.</div>';return}
+  const b=cand.includes(voBook)?voBook:cand[cand.length-1],list=all.filter(h=>h.book===b),n=list.length,order=[];list.forEach(h=>chPovs(h).forEach(id=>{if(!order.includes(id))order.push(id)}));
+  const col={};order.forEach((id,i)=>col[id]=THREADC[i%THREADC.length]);const cw=Math.max(110,Math.min(170,(svgW(box)-200)/Math.max(1,n))),padL=160,W=padL+cw*Math.max(0,n-1)+150,SY=118,H=SY+70+Math.max(1,order.length)*30+30;
+  const ys={};order.forEach(id=>ys[id]=new Array(n).fill(null));const last={};
+  list.forEach((h,j)=>{const pv=chPovs(h),deep=order.filter(id=>!pv.includes(id)&&ys[id]&&list.slice(0,j+1).some(x=>chPovs(x).includes(id))).sort((a,c)=>(last[c]??-1)-(last[a]??-1));
+    pv.forEach((id,k)=>{ys[id][j]=SY+(k-(pv.length-1)/2)*16;last[id]=j});deep.forEach((id,k)=>{ys[id][j]=SY+64+k*28})});
+  const X=j=>padL+j*cw,segD=(id,yy)=>{const out=[];for(let j=0;j<n-1;j++){if(yy[j]==null||yy[j+1]==null){out.push('');continue}const dx=cw/2;out.push(`M${X(j)},${yy[j]} C${X(j)+dx},${yy[j]} ${X(j+1)-dx},${yy[j+1]} ${X(j+1)},${yy[j+1]}`)}return out};
+  let threads='';order.forEach(id=>{const first=ys[id].findIndex(v=>v!=null),sd=segD(id,ys[id]);let g='';
+    sd.forEach((d,j)=>{if(!d)return;const na=chPovs(list[j]).includes(id),nc=chPovs(list[j+1]).includes(id);g+=`<path id="vs-${id}-${j}" d="${d}" stroke="${col[id]}" stroke-width="${na&&nc?7:na||nc?4.2:2}" opacity="${na||nc?1:.38}" class="thr"/>`});
+    if(first===n-1)g+=`<path d="M${X(first)-18},${ys[id][first]} L${X(first)+18},${ys[id][first]}" stroke="${col[id]}" stroke-width="7" class="thr"/>`;
+    list.forEach((h,j)=>{if(chPovs(h).includes(id))g+=`<circle id="vn-${id}-${j}" cx="${X(j)}" cy="${ys[id][j]}" r="7.5" fill="${col[id]}" class="vnode"/>`});
+    g+=`<text id="vl-${id}" x="${X(first)-14}" y="${ys[id][first]+4}" class="vname" text-anchor="end" fill="${col[id]}">${esc(sname(id))}</text><text id="vr-${id}" x="${X(n-1)+16}" y="${(ys[id][n-1]??SY)+4}" class="vname sm" fill="${col[id]}">${esc(sname(id))}</text>`;
+    threads+=`<g class="vth${voIso&&voIso!==id?' dim':''}${voIso===id?' iso':''}" data-act="voIso" data-c="${esc(id)}">${g}</g>`});
+  let sd=`M0,${SY}`;for(let xx=0;xx<W;xx+=40)sd+=' q10,-4 20,0 q10,4 20,0';
+  const heads=list.map((h,j)=>`<g class="vch${voPop===h.id?' on':''}" data-act="voPop" data-h="${esc(h.id)}"><rect x="${X(j)-cw/2+6}" y="16" width="${cw-12}" height="46" rx="10" class="vchbg"/><text x="${X(j)}" y="34" class="vno" text-anchor="middle">${+h.ch===0?'Prologue':'Ch '+(+h.ch)}</text><text x="${X(j)}" y="52" class="vtt" text-anchor="middle">${esc(trunc(h.title||'',18))}</text><line x1="${X(j)}" x2="${X(j)}" y1="62" y2="${SY-14}" class="vtick"/>${chPovs(h).length?'':`<text x="${X(j)}" y="${SY+4}" class="vq" text-anchor="middle">?</text>`}</g>`).join('');
+  const cnt={};list.forEach(h=>chPovs(h).forEach(id=>cnt[id]=(cnt[id]||0)+1));const tot=Object.values(cnt).reduce((a,c)=>a+c,0);
+  box.innerHTML=`<div class="vizhead"><h3>Who tells the story</h3><p class="help">Each thread is a narrator, rising to the surface for the chapters they tell. Hover a thread to trace it, tap one to follow it alone${ro?'':', and tap a chapter to change who tells it'}.</p></div>
+   <div class="vctl">${cand.length>1?`<div class="seg">${cand.map(x=>`<button class="chipbtn${x===b?' on':''}" data-act="voBook" data-b="${x}">${esc(SHORT[+x]||BOOKS[x][0])}</button>`).join('')}</div>`:`<b class="vbt">${esc(BOOKS[b][0])}</b>`}<small>${n} chapter${n>1?'s':''} so far</small>${voIso?`<button class="chipbtn on" data-act="voIso" data-c="${esc(voIso)}">Following ${esc(sname(voIso))} ×</button>`:''}<button class="chipbtn play" data-act="voPlay">▶ Play</button></div>
+   <div class="vizbox rel" id="voBox"><svg class="vosvg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Narrators by chapter"><defs><linearGradient id="deep" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#d7e6ec"/><stop offset="1" stop-color="#f6f3ec"/></linearGradient><clipPath id="vclip"><rect id="vclipR" x="0" y="0" width="${W}" height="${H}"/></clipPath></defs><rect x="0" y="${SY}" width="${W}" height="${H-SY}" fill="url(#deep)"/><path d="${sd}" class="vsurf"/><text x="10" y="${SY-9}" class="vsl">the telling</text>${heads}<g clip-path="url(#vclip)">${threads}</g></svg>${voPop?voPopHTML(voPop,order,col,X(list.findIndex(h=>h.id===voPop)),cw):''}</div>
+   ${order.length?`<div class="share">${order.map(id=>`<span style="flex:${cnt[id]||0};background:${col[id]}" title="${esc(cname(id))}: ${cnt[id]||0}"></span>`).join('')}</div><div class="sharel">${order.map(id=>`<button class="dlc${voIso===id?' on':''}" data-act="voIso" data-c="${esc(id)}"><i style="background:${col[id]}"></i>${esc(cname(id))} <b>${cnt[id]||0}</b></button>`).join('')}<small>${tot} narration${tot===1?'':'s'}</small></div>`:''}`;
+  order.forEach(id=>{const prev=voPrev[b+id],now=ys[id].map(v=>v??SY+64);voPrev[b+id]=now;if(!prev||prev.length!==now.length)return;
+    tween('v'+id,prev,now,600,vs=>{const yy=vs.map((v,j)=>ys[id][j]==null?null:v),d=segD(id,yy);d.forEach((p,j)=>{const e=document.getElementById(`vs-${id}-${j}`);if(e&&p)e.setAttribute('d',p)});yy.forEach((v,j)=>{const e=document.getElementById(`vn-${id}-${j}`);if(e&&v!=null)e.setAttribute('cy',v)});const f=yy.findIndex(v=>v!=null),l=document.getElementById('vl-'+id),r=document.getElementById('vr-'+id);if(l&&f>=0)l.setAttribute('y',yy[f]+4);if(r)r.setAttribute('y',(yy[n-1]??SY)+4)})});
+  const svg=$('#voBox svg');svg.addEventListener('pointerover',e=>{const g=e.target.closest('.vth');svg.classList.toggle('hov',!!g);svg.querySelectorAll('.vth.hv').forEach(x=>x.classList.remove('hv'));if(g)g.classList.add('hv')});svg.addEventListener('pointerleave',()=>svg.classList.remove('hov'))}
+function voPopHTML(hid,order,col,x,cw){const h=S.chapters[hid];if(!h)return'';const pv=chPovs(h),others=Object.values(S.chars).filter(c=>seen(c)&&!order.includes(c.id)).sort((a,b)=>a.name.localeCompare(b.name));
+  return `<div class="pop" style="left:${Math.max(8,x-150)}px;top:70px"><div class="pophead"><b>${esc(chName(h))}</b><button class="x" data-act="voPop" data-h="${esc(hid)}" aria-label="Close">×</button></div><p class="help">${ro?'Told by':'Who tells this chapter? Tap to switch narrators on or off.'}</p>
+   <div class="popchips">${(ro?pv:order).map(id=>`<button class="dlc${pv.includes(id)?' on':''}" ${ro?`data-act="profile" data-c="${esc(id)}"`:`data-act="voToggle" data-h="${esc(hid)}" data-c="${esc(id)}"`}><i style="background:${col[id]||'#999'}"></i>${esc(cname(id))}</button>`).join('')||'<small>Nobody yet.</small>'}</div>
+   ${ro?'':`<label class="popadd">Add another narrator <select data-act-change="voAdd" data-h="${esc(hid)}"><option value="">Choose…</option>${others.map(c=>`<option value="${esc(c.id)}">${esc(c.name)}</option>`).join('')}</select></label>`}
+   <div class="acts"><button class="btn sm" data-act="chGo" data-h="${esc(hid)}">Chapter notes</button></div></div>`}
+function voSet(hid,ids){const h=S.chapters[hid];if(!h)return;put('chapters',Object.assign({},h,{povs:ids}))}
+function voPlay(){const R=$('#vclipR'),svg=$('#voBox svg');if(!R)return;const W=+svg.getAttribute('width'),t0=performance.now(),dur=3600;const st=now=>{const k=Math.min(1,(now-t0)/dur);R.setAttribute('width',Math.max(1,k*W));if(k<1)requestAnimationFrame(st)};requestAnimationFrame(st)}
 
 /* relationships: two strands that draw together when close and pull apart when hostile */
 const relCol=v=>v>=3?'#e39a3b':v>=1?'#d9b53a':v>-1?'#c9c1ad':v>-3?'#7f97b0':'#3c4a7a';
-function renderRel(){const box=$('#tlViz'),arcs=Object.values(S.arcs||{}).filter(a=>S.chars[a.a]&&S.chars[a.b]).map(a=>Object.assign({},a,{vb:(a.beats||[]).filter(x=>posOf(x.at)<=scrub()&&(bk===''||String(x.at.book)===bk))})).filter(a=>a.vb.length);
-  if(!arcs.length){box.innerHTML='<div class="none big">Relationship arcs appear here as the story reaches them.</div>';return}
-  arcs.sort((a,b)=>b.vb.length-a.vb.length);if(!arcs.find(a=>a.id===relSel))relSel=arcs[0].id;const A=arcs.find(a=>a.id===relSel),bs=[...A.vb].sort((x,y)=>posOf(x.at)-posOf(y.at)||(x.o||0)-(y.o||0)),n=bs.length;
-  const cw=Math.max(96,Math.min(150,(svgW(box)-180)/Math.max(1,n))),padL=140,W=padL+cw*(n-1)+120,C=200,H=400,gap=v=>8+(5-Math.max(-5,Math.min(5,+v)))*15,X=j=>padL+j*cw;
-  const ya=bs.map(x=>C-gap(x.v)/2),yb=bs.map(x=>C+gap(x.v)/2);
+/* relationships: drag a moment to change how close they are, add moments with a live preview, start new pairs */
+let relDraft=null,relAnimate=true;const relPrevV={};
+function relArcs(){return Object.values(S.arcs||{}).filter(a=>S.chars[a.a]&&S.chars[a.b]&&seen(S.chars[a.a])&&seen(S.chars[a.b])).map(a=>Object.assign({},a,{vb:(a.beats||[]).map((x,i)=>Object.assign({ix:i},x)).filter(x=>posOf(x.at)<=scrub()&&(bk===''||String(x.at.book)===bk))})).filter(a=>a.vb.length||a.by==='me')}
+function renderRel(){const box=$('#tlViz'),arcs=relArcs();
+  if(!arcs.length){box.innerHTML=`<div class="none big">Relationship arcs appear here as the story reaches them.${ro?'':'<br><button class="btn pri" data-act="relNew" style="margin-top:12px">+ Start a pair</button>'}</div>`;return}
+  arcs.sort((a,b)=>b.vb.length-a.vb.length);if(!arcs.find(a=>a.id===relSel)){relSel=arcs[0].id;relAnimate=true}const A=arcs.find(a=>a.id===relSel);
+  box.innerHTML=`<div class="vizhead"><h3>Relationships</h3><p class="help">The threads draw together as the pair grows close and pull apart when they're at odds. ${ro?'Tap a moment to read it.':(coarse()?'Tap a moment and choose Edit to change it, or add one and watch the threads move as you slide.':'Drag a moment up or down to change it, or add one and watch the threads move.')}</p></div>
+   <div class="vctl"><select id="relS" aria-label="Pair">${arcs.map(a=>`<option value="${esc(a.id)}"${a.id===relSel?' selected':''}>${esc(a.title)} (${a.vb.length})</option>`).join('')}</select><button class="chipbtn" data-edit data-act="relAdd">+ Add a moment</button><button class="chipbtn" data-edit data-act="relNew">+ New pair</button><button class="chipbtn play" data-act="relPlay">▶ Play</button></div>
+   <div class="vizbox rel" id="relBox"></div><div id="relPanel"></div>`;
+  $('#relS').addEventListener('change',e=>{relSel=e.target.value;relBeat=null;relDraft=null;relAnimate=true;ls.set('rl-rel',relSel);renderRel()});
+  drawRel(A);drawRelPanel(A)}
+function relBeats(A){let bs=A.vb.map(x=>Object.assign({},x));if(relDraft){if(relDraft.ix!=null)bs=bs.filter(x=>x.ix!==relDraft.ix);bs.push(Object.assign({draft:true},relDraft))}return bs.sort((x,y)=>posOf(x.at)-posOf(y.at)||(x.o||0)-(y.o||0))}
+function relLayout(bs){const box=$('#relBox'),n=bs.length,cw=Math.max(96,Math.min(150,(svgW($('#tlViz'))-180)/Math.max(1,n))),padL=140,W=padL+cw*Math.max(0,n-1)+120,C=200,H=400,gap=v=>8+(5-Math.max(-5,Math.min(5,+v)))*15,X=j=>padL+j*cw;return{n,cw,padL,W,C,H,gap,X}}
+function relPaths(L,vs){const{n,cw,X,C,gap}=L,ya=vs.map(v=>C-gap(v)/2),yb=vs.map(v=>C+gap(v)/2);
   const fwd=ys=>`M${X(0)-50},${ys[0]} L${X(0)},${ys[0]}`+ys.slice(1).map((y,i)=>` C${X(i)+cw/2},${ys[i]} ${X(i+1)-cw/2},${y} ${X(i+1)},${y}`).join('')+` L${X(n-1)+60},${ys[n-1]}`;
-  const pa=fwd(ya),pb=fwd(yb),back=` L${X(n-1)+60},${yb[n-1]} L${X(n-1)},${yb[n-1]}`+[...Array(Math.max(0,n-1)).keys()].reverse().map(i=>` C${X(i+1)-cw/2},${yb[i+1]} ${X(i)+cw/2},${yb[i]} ${X(i)},${yb[i]}`).join('')+` L${X(0)-50},${yb[0]} Z`,area=pa+back;
+  const back=` L${X(n-1)+60},${yb[n-1]} L${X(n-1)},${yb[n-1]}`+[...Array(Math.max(0,n-1)).keys()].reverse().map(i=>` C${X(i+1)-cw/2},${yb[i+1]} ${X(i)+cw/2},${yb[i]} ${X(i)},${yb[i]}`).join('')+` L${X(0)-50},${yb[0]} Z`;
+  return{ya,yb,pa:fwd(ya),pb:fwd(yb),area:fwd(ya)+back}}
+function drawRel(A,vsOverride){const box=$('#relBox');if(!box)return;const bs=relBeats(A);
+  if(!bs.length){box.innerHTML=`<div class="none">No moments yet for ${esc(A.title)}.${ro?'':' Use “+ Add a moment”.'}</div>`;return}
+  const L=relLayout(bs),{n,cw,W,H,C,X}=L,vs=vsOverride||bs.map(x=>+x.v),P=relPaths(L,vs);
   const ca=gcol(S.chars[A.a].group),cb=gcol(S.chars[A.b].group),colA=ca===cb?'#2f7f8c':ca,colB=ca===cb?'#c8453b':cb;
   let books='';bs.forEach((x,j)=>{if(j===0||x.at.book!==bs[j-1].at.book){const xx=j?X(j)-cw/2:X(0)-40;books+=`<line x1="${xx}" x2="${xx}" y1="24" y2="${H-20}" class="rbk"/><text x="${xx+6}" y="38" class="rbkt">${esc(SHORT[+x.at.book]||'')}</text>`}});
-  const nodes=bs.map((x,j)=>{const up=j%2===0,ly=up?ya[j]-22:yb[j]+30,on=relBeat===j;return `<g class="rnode${on?' on':''}" data-act="relPick" data-i="${j}"><line x1="${X(j)}" x2="${X(j)}" y1="${ya[j]}" y2="${yb[j]}" class="rtie"/><circle cx="${X(j)}" cy="${ya[j]}" r="5.5" fill="${colA}"/><circle cx="${X(j)}" cy="${yb[j]}" r="5.5" fill="${colB}"/><text x="${X(j)}" y="${ly}" class="rlbl" text-anchor="middle">${esc(trunc(x.label,20))}</text><text x="${X(j)}" y="${up?ly-15:ly+15}" class="rch" text-anchor="middle">${esc(posShort(x.at))}</text><rect x="${X(j)-cw/2}" y="20" width="${cw}" height="${H-30}" fill="transparent"/></g>`}).join('');
-  const grad=`<linearGradient id="rg" gradientUnits="userSpaceOnUse" x1="${X(0)}" x2="${X(n-1)||X(0)+1}" y1="0" y2="0">${bs.map((x,j)=>`<stop offset="${n>1?(j/(n-1)).toFixed(3):0}" stop-color="${relCol(x.v)}"/>`).join('')}</linearGradient>`;
-  const sel=relBeat!=null&&bs[relBeat]?bs[relBeat]:null;
-  box.innerHTML=`<div class="vizhead"><h3>Relationships</h3><p class="help">The two threads draw together as the pair grows close, and pull apart when they're at odds. Tap a moment.${W>svgW(box)?' Scroll sideways to follow it through the books.':''}</p>
-    <select id="relS" aria-label="Pair">${arcs.map(a=>`<option value="${esc(a.id)}"${a.id===relSel?' selected':''}>${esc(a.title)} (${a.vb.length})</option>`).join('')}</select></div>
-    <div class="vizbox"><svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(A.title)} over the story"><defs>${grad}</defs>${books}<path d="${area}" fill="url(#rg)" opacity=".45"/><path d="${pa}" class="rstr" stroke="${colA}"/><path d="${pb}" class="rstr" stroke="${colB}"/>
-    <text x="${X(0)-56}" y="${ya[0]+4}" class="rname" text-anchor="end" fill="${colA}">${esc(sname(A.a))}</text><text x="${X(0)-56}" y="${yb[0]+4}" class="rname" text-anchor="end" fill="${colB}">${esc(sname(A.b))}</text>${nodes}
-    <text x="${W-12}" y="${C-80}" class="rkey" text-anchor="end">closer ↑↓ together</text><text x="${W-12}" y="${H-14}" class="rkey" text-anchor="end">apart = at odds</text></svg></div>
-    ${sel?`<div class="vcard"><span class="kp" style="background:${relCol(sel.v)};color:${sel.v>-1&&sel.v<3?'#3a3428':'#fff'}">${sel.v>0?'+':''}${sel.v}</span><h4>${esc(sel.label)}</h4><p>${esc(sel.note||'')}</p><div class="acts"><button class="btn sm" data-act="chGo" data-h="${esc(sel.h)}">${esc(posShort(sel.at))} notes</button></div></div>`:''}`;
-  $('#relS').addEventListener('change',e=>{relSel=e.target.value;relBeat=null;ls.set('rl-rel',relSel);renderRel()})}
+  const nodes=bs.map((x,j)=>{const up=j%2===0,ly=up?P.ya[j]-22:P.yb[j]+30,on=relBeat===x.ix&&!x.draft;return `<g class="rnode${on?' on':''}${x.draft?' draft':''}${ro?'':' ed'}" data-j="${j}" data-ix="${x.draft?'':x.ix}"><line x1="${X(j)}" x2="${X(j)}" y1="${P.ya[j]}" y2="${P.yb[j]}" class="rtie"/><circle cx="${X(j)}" cy="${P.ya[j]}" r="6" fill="${colA}"/><circle cx="${X(j)}" cy="${P.yb[j]}" r="6" fill="${colB}"/><text x="${X(j)}" y="${ly}" class="rlbl" text-anchor="middle">${esc(trunc(x.label||'New moment',20))}</text><text x="${X(j)}" y="${up?ly-15:ly+15}" class="rch" text-anchor="middle">${esc(posShort(x.at))}</text><rect x="${X(j)-cw/2}" y="20" width="${cw}" height="${H-30}" class="rhitr"/></g>`}).join('');
+  const grad=`<linearGradient id="rg" gradientUnits="userSpaceOnUse" x1="${X(0)}" x2="${n>1?X(n-1):X(0)+1}" y1="0" y2="0">${vs.map((v,j)=>`<stop offset="${n>1?(j/(n-1)).toFixed(3):0}" stop-color="${relCol(v)}"/>`).join('')}</linearGradient>`;
+  const anim=relAnimate&&!vsOverride;relAnimate=false;
+  box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(A.title)}"><defs>${grad}<clipPath id="rclip"><rect id="rclipR" x="0" y="0" width="${W}" height="${H}"/></clipPath></defs>${books}<g clip-path="url(#rclip)"><path id="rarea" d="${P.area}" fill="url(#rg)" class="${anim?'fadein':''}" opacity=".45"/><path id="rpa" d="${P.pa}" class="rstr${anim?' drawin':''}" pathLength="1" stroke="${colA}"/><path id="rpb" d="${P.pb}" class="rstr${anim?' drawin':''}" pathLength="1" stroke="${colB}"/>
+   <text x="${X(0)-56}" y="${P.ya[0]+4}" class="rname" text-anchor="end" fill="${colA}">${esc(sname(A.a))}</text><text x="${X(0)-56}" y="${P.yb[0]+4}" class="rname" text-anchor="end" fill="${colB}">${esc(sname(A.b))}</text>${nodes}</g>
+   <text x="${W-12}" y="${C-80}" class="rkey" text-anchor="end">close together = close</text><text x="${W-12}" y="${H-14}" class="rkey" text-anchor="end">far apart = at odds</text></svg><div class="tip" id="rtip" hidden></div>`;
+  const prev=relPrevV[A.id];relPrevV[A.id]=vs.slice();if(!vsOverride&&prev&&prev.length===vs.length&&!anim)tween('rel',prev,vs,520,v=>{const Q=relPaths(L,v);$('#rarea').setAttribute('d',Q.area);$('#rpa').setAttribute('d',Q.pa);$('#rpb').setAttribute('d',Q.pb);box.querySelectorAll('.rnode').forEach((g,j)=>{const c=g.querySelectorAll('circle'),t=g.querySelector('.rtie');c[0].setAttribute('cy',Q.ya[j]);c[1].setAttribute('cy',Q.yb[j]);t.setAttribute('y1',Q.ya[j]);t.setAttribute('y2',Q.yb[j])})});
+  wireRel(A,bs,L,vs)}
+let relDragS=null;
+function wireRel(A,bs,L,vs){const box=$('#relBox'),svg=box.querySelector('svg'),tip=$('#rtip');
+  box.onpointermove=e=>{const drag=relDragS,tip=$('#rtip');if(drag){const p=svgPt(svg,e),g=Math.abs(p.y-L.C)*2,v=Math.max(-5,Math.min(5,Math.round(5-(g-8)/15)));if(Math.abs(e.clientY-drag.y0)>3)drag.moved=true;if(drag.moved&&v!==drag.v){drag.v=v;const nv=vs.slice();nv[drag.j]=v;drawRel(A,nv);drag.svgFresh=true}
+      const r=box.getBoundingClientRect(),tp=$('#rtip');tp.hidden=false;tp.innerHTML=`<b>${esc(bs[drag.j].label||'')}</b><span>Closeness ${drag.v>0?'+':''}${drag.v} · release to save</span>`;$('#rtip')&&Object.assign($('#rtip').style,{left:(e.clientX-r.left+box.scrollLeft+14)+'px',top:Math.max(4,e.clientY-r.top-60)+'px'});return}
+    const g=e.target.closest&&e.target.closest('.rnode');if(!g){tip.hidden=true;return}const x=bs[+g.dataset.j],r=box.getBoundingClientRect();tip.hidden=false;tip.innerHTML=`<b>${esc(x.label||'')}</b><span>${esc(posShort(x.at))} · closeness ${x.v>0?'+':''}${x.v}</span>${x.note?`<em>${esc(x.note)}</em>`:''}`;tip.style.left=(e.clientX-r.left+box.scrollLeft+14)+'px';tip.style.top=Math.max(4,e.clientY-r.top-70)+'px'};
+  box.onpointerleave=()=>{if(!relDragS&&$('#rtip'))$('#rtip').hidden=true};
+  box.onpointerdown=e=>{const g=e.target.closest('.rnode');if(!g)return;const j=+g.dataset.j;relDragS={j,v:+vs[j],y0:e.clientY,moved:false,can:!ro&&e.pointerType!=='touch'&&!bs[j].draft};if(relDragS.can){box.setPointerCapture(e.pointerId);e.preventDefault()}};
+  box.onpointerup=e=>{if(!relDragS)return;const d=relDragS;relDragS=null;const x=bs[d.j];
+    if(d.moved&&d.can){const arc=S.arcs[A.id],beats=(arc.beats||[]).map(b=>Object.assign({},b));beats[x.ix].v=d.v;relBeat=x.ix;relPrevV[A.id]=null;put('arcs',Object.assign({},arc,{beats}));status(`${x.label}: closeness set to ${d.v>0?'+':''}${d.v}.`)}
+    else if(x.draft){}else{relBeat=relBeat===x.ix?null:x.ix;relDraft=null;drawRel(A);drawRelPanel(A)}}}
+function drawRelPanel(A){const p=$('#relPanel');if(!p)return;const arc=S.arcs[A.id];
+  if(relDraft&&!ro){const d=relDraft,chs=Object.values(S.chapters).filter(chVisible).sort((a,b)=>posOf(a)-posOf(b));
+    p.innerHTML=`<div class="vcard wide"><div class="vchead"><b>${d.ix!=null?'Edit moment':'New moment'}</b><button class="x" data-act="relCancel" aria-label="Cancel">×</button></div>
+     <div class="relform"><label>Chapter<select id="rdC">${chs.map(h=>`<option value="${esc(h.id)}"${h.id===d.h?' selected':''}>${esc(chName(h))}</option>`).join('')}</select></label>
+     <label>What happens<input id="rdL" value="${esc(d.label||'')}" maxlength="40" placeholder="A short label"></label>
+     <label class="full">Note<textarea id="rdN" rows="2" placeholder="One line on what changes between them">${esc(d.note||'')}</textarea></label>
+     <label class="full">How close are they here? <b id="rdVv">${d.v>0?'+':''}${d.v}</b><input id="rdV" type="range" min="-5" max="5" step="1" value="${d.v}"><span class="rng"><small>at odds</small><small>neutral</small><small>as close as it gets</small></span></label></div>
+     <div class="acts">${d.ix!=null?'<button class="btn danger" data-act="relDel">Delete</button>':''}<button class="btn" data-act="relCancel">Cancel</button><button class="btn pri" data-act="relSave">Save moment</button></div></div>`;
+    const sync=()=>{const h=S.chapters[$('#rdC').value];relDraft=Object.assign({},relDraft,{h:h.id,at:{book:String(h.book),ch:String(h.ch)},label:$('#rdL').value,note:$('#rdN').value,v:+$('#rdV').value});$('#rdVv').textContent=(relDraft.v>0?'+':'')+relDraft.v;drawRel(A)};
+    ['rdC','rdV'].forEach(i=>$('#'+i).addEventListener('input',sync));$('#rdL').addEventListener('input',sync);$('#rdN').addEventListener('input',()=>{relDraft.note=$('#rdN').value});return}
+  const x=relBeat!=null&&arc&&arc.beats[relBeat]?arc.beats[relBeat]:null;
+  p.innerHTML=x?`<div class="vcard"><div class="vchead"><span class="kp" style="background:${relCol(x.v)};color:${x.v>-1&&x.v<3?'#3a3428':'#fff'}">${x.v>0?'+':''}${x.v}</span><button class="x" data-act="relBeatClose" aria-label="Close">×</button></div><h4>${esc(x.label)}</h4><p>${esc(x.note||'')}</p><div class="acts"><button class="btn sm" data-act="chGo" data-h="${esc(x.h)}">${esc(posShort(x.at))} notes</button><button class="btn sm" data-edit data-act="relEdit">Edit</button></div></div>`:''}
+function relStartDraft(ix){const arc=S.arcs[relSel];if(!arc)return;if(ix!=null){const x=arc.beats[ix];relDraft=Object.assign({},x,{ix})}else{const chs=Object.values(S.chapters).filter(chVisible).sort((a,b)=>posOf(a)-posOf(b)),h=chs[chs.length-1];relDraft={ix:null,h:h.id,at:{book:String(h.book),ch:String(h.ch)},label:'',note:'',v:0}}relBeat=null;renderRel()}
+function relSaveDraft(){const arc=S.arcs[relSel],d=relDraft;if(!arc||!d)return;if(!d.label.trim()){status('Give the moment a short label.');return}const beats=(arc.beats||[]).map(b=>Object.assign({},b)),nb={at:d.at,h:d.h,v:d.v,label:d.label.trim(),note:(d.note||'').trim(),o:d.ix!=null?beats[d.ix].o:beats.length,by:'me'};
+  if(d.ix!=null)beats[d.ix]=nb;else beats.push(nb);relDraft=null;relPrevV[arc.id]=null;relBeat=d.ix!=null?d.ix:beats.length-1;put('arcs',Object.assign({},arc,{beats}));status('Moment saved.')}
+function relNewPair(){const cs=Object.values(S.chars).filter(seen).sort((a,b)=>a.name.localeCompare(b.name)),opts=cs.map(c=>`<option value="${esc(c.id)}">${esc(c.name)}</option>`).join('');
+  openM(`<form class="f"><h2>Start a new pair</h2><div class="two"><div><label for="npA">First</label><select id="npA" name="a">${opts}</select></div><div><label for="npB">Second</label><select id="npB" name="b">${opts}</select></div></div><div class="acts"><button type="button" class="btn" data-act="close">Cancel</button><button class="btn pri">Create</button></div></form>`,
+   async fd=>{const a=String(fd.get('a')),b=String(fd.get('b'));if(a===b){status('Pick two different characters.');return}const id=S.arcs[`${a}--${b}`]?`${a}--${b}`:S.arcs[`${b}--${a}`]?`${b}--${a}`:`${a}--${b}`;closeM();
+     if(!S.arcs[id])await put('arcs',{id,a,b,title:`${sname(a)} and ${sname(b)}`,beats:[],by:'me'});relSel=id;relAnimate=true;ls.set('rl-rel',id);relStartDraft(null)})}
+function relPlay(){const R=$('#rclipR'),svg=$('#relBox svg');if(!R)return;const W=+svg.getAttribute('width'),t0=performance.now(),dur=3600;$('#relBox').scrollLeft=0;const st=now=>{const k=Math.min(1,(now-t0)/dur);R.setAttribute('width',Math.max(1,k*W));const bx=$('#relBox');if(bx&&k*W>bx.clientWidth*.7)bx.scrollLeft=k*W-bx.clientWidth*.7;if(k<1)requestAnimationFrame(st)};requestAnimationFrame(st)}
 
-/* pattern map: motifs across chapters */
-function renderHeat(){const box=$('#dvViz'),chs=visCh().filter(h=>S.dives&&S.dives['c-'+h.id]),M={};
-  chs.forEach(h=>dvItems(S.dives['c-'+h.id]).filter(dvItemSeen).forEach(i=>(i.tags||[]).forEach(t=>{(M[t]=M[t]||{})[h.id]=((M[t]||{})[h.id]||0)+1})));
-  const rows=Object.keys(M).filter(t=>MOTIFS[t]).map(t=>({t,tot:Object.values(M[t]).reduce((a,c)=>a+c,0)})).sort((a,b)=>b.tot-a.tot);
-  if(!rows.length||!chs.length){box.innerHTML='<div class="none big">The pattern map fills in from the deep dives.</div>';return}
-  const cw=12,ch=22,padL=262,gapB=16;let x=padL,xs={},bx=[];chs.forEach((h,j)=>{if(j&&h.book!==chs[j-1].book){x+=gapB}if(!j||h.book!==chs[j-1].book)bx.push([h.book,x]);xs[h.id]=x;x+=cw});
-  const W=x+70,H=50+rows.length*ch+20,maxT=Math.max(...rows.map(r=>r.tot));
-  let g=bx.map(([b,xx])=>`<text x="${xx}" y="26" class="hbk">${esc(SHORT[+b]||'')}</text>`).join('');
-  rows.forEach((r,i)=>{const y=40+i*ch;g+=`<text x="${padL-10}" y="${y+15}" class="hrow" text-anchor="end" data-act="dvMotif" data-m="${r.t}">${esc(MOTIFS[r.t])}</text>`;
-    chs.forEach(h=>{const v=(M[r.t]||{})[h.id]||0;g+=`<rect x="${xs[h.id]+1}" y="${y+2}" width="${cw-2}" height="${ch-4}" rx="2.5" class="hc${v?'':' z'}" ${v?`style="fill:${r.t in MOODMOT?MOODMOT[r.t]:'#7a4a2a'};opacity:${Math.min(1,.28+v*.28)}" data-act="dvOpen" data-d="c-${esc(h.id)}"`:''}><title>${esc(MOTIFS[r.t])} — ${esc(chName(h))}${v?`: ${v} point${v>1?'s':''}`:''}</title></rect>`});
-    g+=`<rect x="${x+8}" y="${y+6}" width="${Math.max(2,50*r.tot/maxT)}" height="${ch-12}" rx="2" class="htot"/>`});
-  box.innerHTML=`<div class="vizhead"><h3>Pattern map</h3><p class="help">Every deep-dive point tagged with a pattern, chapter by chapter. Darker means the chapter leans on it harder. Tap a square for that chapter's dive, or a pattern name for every point about it.</p></div><div class="vizbox"><svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Patterns by chapter">${g}</svg></div>`}
 const MOODMOT={wit:'#3f8f5a',skill:'#6d63c2',love:'#c8453b',duty:'#4a74b5',family:'#b5577e',power:'#8a5a2a',memory:'#2f7f8c',body:'#9a6a3a',war:'#7a2a2a',secrets:'#3c4a7a',elderlings:'#3f97ad',prophecy:'#8a5fb0',belonging:'#c26a2a',mentors:'#5b6b7a',mountain:'#6f8a4a',women:'#b5577e',names:'#a07a2a',monsters:'#2b2b33',forging:'#4b4b55',freedom:'#d06a2a',trade:'#8a6d4f',gender:'#9b5fa0',home:'#7f6a4a',ships:'#2f6f9a',change:'#5f8a7a',class:'#6a5a4a'};
 
 /* key lines */
@@ -1323,19 +1442,68 @@ function openLineForm(l,focus){l=l||{};const isNew=!l.id,chs=Object.values(S.cha
 
 /* recaps */
 function recapText(h){return h.recap?`${h.recap.hook}\n\n${h.recap.text}`:''}
-function renderRecaps(){const box=$('#dvViz'),hs=visCh().filter(h=>h.recap),by={};hs.forEach(h=>(by[h.book]=by[h.book]||[]).push(h));
-  if(!hs.length){box.innerHTML='<div class="none big">Recaps appear here as chapters get them.</div>';return}
-  const titles=(id)=>{const d=S.dives&&S.dives[id];return d&&(d.pitch||(d.titles||[]).length)?`<div class="rtitles">${d.pitch?`<p class="pitch">${esc(d.pitch)}<button class="cpy" data-act="cpy" data-t="${esc(d.pitch)}" aria-label="Copy">Copy</button></p>`:''}${(d.titles||[]).length?`<div class="tchips"><small>Video titles</small>${d.titles.map(t=>`<button class="tchip" data-act="cpy" data-t="${esc(t)}" title="Copy">${esc(t)}</button>`).join('')}</div>`:''}</div>`:''};
-  const ser=[['farseer',[0,1,2]],['liveship',[3]]].filter(([k,bs])=>Object.keys(by).some(b=>bs.includes(+b)));
-  box.innerHTML=`<div class="vizhead"><h3>Recaps</h3><p class="help">Short scripts for each chapter: a hook line, then the recap. Each takes about half a minute to read aloud. Tap a title to copy it.</p></div>
-   ${ser.map(([k])=>S.dives&&S.dives['s-'+k]?`<section class="rbookh"><h3>${esc(S.dives['s-'+k].title||'')}</h3>${titles('s-'+k)}</section>`:'').join('')}
-   ${Object.keys(by).sort((a,b)=>a-b).map(b=>`<section class="bk"><h3>${esc(BOOKS[b][0])}</h3>${titles('b-'+b)}${by[b].map(h=>{const w=(recapText(h).split(/\s+/).length),sec=Math.round(w/2.5);
-     return `<article class="rc"><header><span class="no">${+h.ch===0?'Prologue':'Ch '+(+h.ch)}</span><b>${esc(h.title||'')}</b><small>~${sec}s</small><button class="cpy" data-act="cpy" data-t="${esc(recapText(h))}">Copy</button></header><p class="hook">${esc(h.recap.hook)}</p><p>${esc(h.recap.text)}</p></article>`}).join('')}</section>`).join('')}`}
+/* pattern map: crosshair, tap a square to see its points and add your own, spotlight patterns as trend lines, sort */
+let hmSort=ls.get('rl-hms','total'),hmSpot=ls.get('rl-hspot',[]),hmPop=null,hmNew=null;
+function hmPoints(){const out=[],chs=visCh(),ok=new Set(chs.map(h=>h.id));
+  chs.forEach(h=>{const d=S.dives&&S.dives['c-'+h.id];if(d)dvItems(d).filter(dvItemSeen).forEach(i=>(i.tags||[]).forEach(t=>out.push({m:t,ch:h.id,t:i.t,x:i.x,src:'dive',d:d.id,mine:false})))});
+  Object.values(S.lines||{}).forEach(l=>{if(!ok.has(l.ch))return;(l.tags||[]).forEach(t=>out.push({m:t,ch:l.ch,t:l.text?`“${trunc(l.text,80)}”`:(l.gist||''),x:l.why||'',src:'line',l:l.id,mine:l.by!=='claude'}))});return{chs,pts:out.filter(p=>MOTIFS[p.m])}}
+function renderHeat(){const box=$('#dvViz'),{chs,pts}=hmPoints(),M={};pts.forEach(p=>{const c=((M[p.m]=M[p.m]||{})[p.ch]=M[p.m][p.ch]||{n:0,mine:0});c.n++;if(p.mine)c.mine++});
+  const keys=ro?Object.keys(M):Object.keys(MOTIFS);
+  const rows=keys.map(t=>({t,tot:Object.values(M[t]||{}).reduce((a,c)=>a+c.n,0),first:chs.findIndex(h=>(M[t]||{})[h.id])})).filter(r=>r.tot||!ro);
+  rows.sort(hmSort==='az'?(a,b)=>MOTIFS[a.t].localeCompare(MOTIFS[b.t]):hmSort==='first'?(a,b)=>(a.first<0?1e9:a.first)-(b.first<0?1e9:b.first):(a,b)=>b.tot-a.tot);
+  if(!chs.length){box.innerHTML='<div class="none big">The pattern map fills in from the deep dives and your key lines.</div>';return}
+  const cw=12,ch=22,padL=262,gapB=16,spot=hmSpot.filter(t=>MOTIFS[t]),SH=spot.length?170:0,top=40+SH;let x=padL,xs={},bx=[];chs.forEach((h,j)=>{if(j&&h.book!==chs[j-1].book)x+=gapB;if(!j||h.book!==chs[j-1].book)bx.push([h.book,x]);xs[h.id]=x;x+=cw});
+  const W=x+70,H=top+rows.length*ch+20,maxT=Math.max(1,...rows.map(r=>r.tot));
+  let g=bx.map(([b,xx])=>`<text x="${xx}" y="26" class="hbk">${esc(SHORT[+b]||'')}</text>`).join('');
+  if(spot.length){const base=40+SH-20,amp=SH-50;g+=`<text x="${padL-10}" y="${50}" class="hrow" text-anchor="end">Spotlight</text><line x1="${padL}" x2="${x}" y1="${base}" y2="${base}" class="rbase"/>`;
+    spot.forEach(t=>{const vals=chs.map(h=>((M[t]||{})[h.id]||{n:0}).n),sm=vals.map((v,j)=>(v*2+(vals[j-1]||0)+(vals[j+1]||0))/4),mx=Math.max(1,...sm),P=chs.map((h,j)=>[xs[h.id]+cw/2,base-sm[j]/mx*amp]);
+      const c=MOODMOT[t]||'#7a4a2a';g+=`<path d="${catmull([[P[0][0],base],...P,[P[P.length-1][0],base]],false)} Z" fill="${c}" opacity=".16"/><path d="${catmull(P,false)}" fill="none" stroke="${c}" stroke-width="2.4"/><text x="${P[P.length-1][0]+6}" y="${P[P.length-1][1]}" class="hspl" fill="${c}">${esc(MOTIFS[t])}</text>`})}
+  g+=`<rect id="hmRow" x="${padL-4}" y="0" width="${x-padL+8}" height="${ch}" class="hmhl" visibility="hidden"/><rect id="hmCol" x="0" y="${top-4}" width="${cw}" height="${rows.length*ch+6}" class="hmhl" visibility="hidden"/>`;
+  rows.forEach((r,i)=>{const y=top+i*ch,on=spot.includes(r.t);g+=`<text x="${padL-10}" y="${y+15}" class="hrow${on?' on':''}" text-anchor="end" data-act="hmSpot" data-m="${r.t}">${on?'● ':''}${esc(MOTIFS[r.t])}</text>`;
+    chs.forEach(h=>{const c=(M[r.t]||{})[h.id],v=c?c.n:0,key=r.t+'|'+h.id;g+=`<rect x="${xs[h.id]+1}" y="${y+2}" width="${cw-2}" height="${ch-4}" rx="2.5" class="hc${v?'':' z'}${hmNew===key?' pulse':''}" data-r="${i}" data-c="${xs[h.id]}" data-m="${r.t}" data-h="${esc(h.id)}" ${v?`style="fill:${MOODMOT[r.t]||'#7a4a2a'};opacity:${Math.min(1,.28+v*.28)}"`:''}/>`;if(c&&c.mine)g+=`<circle cx="${xs[h.id]+cw/2}" cy="${y+ch/2}" r="2.4" class="hmine"/>`});
+    g+=`<rect x="${x+8}" y="${y+6}" width="${Math.max(r.tot?2:0,50*r.tot/maxT)}" height="${ch-12}" rx="2" class="htot"/><text x="${x+62}" y="${y+15}" class="htn">${r.tot||''}</text>`});
+  box.innerHTML=`<div class="vizhead"><h3>Pattern map</h3><p class="help">Every deep-dive point and key line, by pattern and chapter. Tap a square to read what's there${ro?'':' or add your own'}; tap a pattern name to spotlight it as a line across the story (pick several to compare). A small dot marks squares with your own points.</p></div>
+   <div class="vctl"><label class="sortl">Sort <select id="hmS"><option value="total"${hmSort==='total'?' selected':''}>Most used</option><option value="first"${hmSort==='first'?' selected':''}>First appearance</option><option value="az"${hmSort==='az'?' selected':''}>A to Z</option></select></label>${spot.length?'<button class="chipbtn" data-act="hmClear">Clear spotlight</button>':''}</div>
+   <div class="vizbox rel" id="hmBox"><svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Patterns by chapter">${g}</svg><div class="tip" id="htip" hidden></div>${hmPop?hmPopHTML(pts):''}</div>`;
+  hmNew=null;$('#hmS').addEventListener('change',e=>{hmSort=e.target.value;ls.set('rl-hms',hmSort);renderHeat()});
+  const svg=$('#hmBox svg'),tip=$('#htip'),hr=$('#hmRow'),hcl=$('#hmCol');
+  svg.addEventListener('pointermove',e=>{const c=e.target.closest('.hc');if(!c){hr.setAttribute('visibility','hidden');hcl.setAttribute('visibility','hidden');tip.hidden=true;return}
+    hr.setAttribute('y',top+(+c.dataset.r)*ch);hcl.setAttribute('x',c.dataset.c);hr.setAttribute('visibility','visible');hcl.setAttribute('visibility','visible');
+    const h=S.chapters[c.dataset.h],n=((M[c.dataset.m]||{})[c.dataset.h]||{n:0}).n,r=$('#hmBox').getBoundingClientRect();tip.hidden=false;tip.innerHTML=`<b>${esc(MOTIFS[c.dataset.m])}</b><span>${esc(chName(h))}</span><em>${n?`${n} point${n>1?'s':''} · tap to read`:ro?'Nothing here':'Nothing here yet · tap to add'}</em>`;tip.style.left=Math.min(e.clientX-r.left+$('#hmBox').scrollLeft+14,$('#hmBox').scrollWidth-240)+'px';tip.style.top=Math.max(4,e.clientY-r.top-74)+'px'});
+  svg.addEventListener('pointerleave',()=>{hr.setAttribute('visibility','hidden');hcl.setAttribute('visibility','hidden');tip.hidden=true});
+  svg.addEventListener('click',e=>{const c=e.target.closest('.hc');if(!c)return;const n=((M[c.dataset.m]||{})[c.dataset.h]||{n:0}).n;if(!n&&ro)return;hmPop={m:c.dataset.m,h:c.dataset.h,x:+c.dataset.c,y:top+(+c.dataset.r)*ch};renderHeat()})}
+function hmPopHTML(pts){const P=hmPop,h=S.chapters[P.h];if(!h)return'';const list=pts.filter(p=>p.m===P.m&&p.ch===P.h);
+  return `<div class="pop" style="left:${Math.max(8,P.x-140)}px;top:${P.y+26}px"><div class="pophead"><b>${esc(MOTIFS[P.m])} · ${esc(posShort(h))}</b><button class="x" data-act="hmPopX" aria-label="Close">×</button></div>
+   ${list.length?`<ul class="poplist">${list.map(p=>`<li><b>${esc(p.t)}</b>${p.x?`<span>${esc(trunc(p.x,140))}</span>`:''}<button class="lnk sm" ${p.src==='dive'?`data-act="dvOpen" data-d="${esc(p.d)}"`:`data-act="dvMode" data-m="lines"`}>${p.src==='dive'?'Open dive':p.mine?'Your line':'Key line'}</button></li>`).join('')}</ul>`:'<p class="help">Nothing tagged here yet.</p>'}
+   ${ro?'':`<div class="popform"><input id="hpT" placeholder="Your point, in a few words" maxlength="90"><textarea id="hpX" rows="2" placeholder="Why it fits this pattern (optional)"></textarea><button class="btn pri sm" data-act="hmAdd">Add to the map</button></div>`}</div>`}
+async function hmAdd(){const P=hmPop,t=$('#hpT').value.trim();if(!t){status('Write your point first.');return}const h=S.chapters[P.h];hmNew=P.m+'|'+P.h;
+  await put('lines',{id:'ln-'+uid(),ch:h.id,at:{book:String(h.book),ch:String(h.ch)},who:'',text:'',gist:t,why:$('#hpX').value.trim(),kind:'pattern',tags:[P.m],by:'me'});status('Added to the pattern map.')}
 
-/* rules of magic, kept inside the encyclopedia */
-const visRules=e=>(e.rules||[]).filter(r=>posOf(r.at)<=scrub()).sort((a,b)=>posOf(a.at)-posOf(b.at));
-function rulesHTML(e){const rs=visRules(e),later=(e.rules||[]).length-rs.length;if(!rs.length&&!later)return'';
-  return `<h4>Rules</h4><ol class="rules">${rs.map(r=>`<li>${esc(r.t)}${r.h&&S.chapters[r.h]?` <button class="lnk sm" data-act="chGo" data-h="${esc(r.h)}">${esc(posShort(r.at))}</button>`:''}</li>`).join('')}</ol>${later?`<p class="help">${later} more rule${later>1?'s':''} revealed later in the story.</p>`:''}`}
+/* recaps: edit in place, keep track of which you've used */
+let rcEdit=null,rcFilter=ls.get('rl-rcf','');
+function renderRecaps(){const box=$('#dvViz'),hs=visCh().filter(h=>h.recap||!ro),by={};hs.forEach(h=>(by[h.book]=by[h.book]||[]).push(h));
+  if(!hs.length){box.innerHTML='<div class="none big">Recaps appear here as chapters get them.</div>';return}
+  const titles=(id)=>{const d=S.dives&&S.dives[id];return d&&(d.pitch||(d.titles||[]).length)?`<div class="rtitles">${d.pitch?`<p class="pitch">${esc(d.pitch)}<button class="cpy" data-act="cpy" data-t="${esc(d.pitch)}">Copy</button></p>`:''}${(d.titles||[]).length?`<div class="tchips"><small>Video titles</small>${d.titles.map(t=>`<button class="tchip" data-act="cpy" data-t="${esc(t)}" title="Copy">${esc(t)}</button>`).join('')}</div>`:''}</div>`:''};
+  const used=hs.filter(h=>h.recap&&h.recap.used).length,withR=hs.filter(h=>h.recap).length;
+  const ser=[['farseer',[0,1,2]],['liveship',[3]]].filter(([k,bs])=>Object.keys(by).some(b=>bs.includes(+b)));
+  box.innerHTML=`<div class="vizhead"><h3>Recaps</h3><p class="help">A hook line, then a short script, about half a minute read aloud. ${ro?'Tap a title to copy it.':'Edit any recap in place, and tick the ones you have used.'}</p></div>
+   <div class="vctl"><div class="seg"><button class="chipbtn${rcFilter===''?' on':''}" data-act="rcF" data-f="">All (${withR})</button><button class="chipbtn${rcFilter==='todo'?' on':''}" data-act="rcF" data-f="todo">Not used yet (${withR-used})</button><button class="chipbtn${rcFilter==='used'?' on':''}" data-act="rcF" data-f="used">Used (${used})</button></div><div class="prog"><span style="width:${withR?used/withR*100:0}%"></span></div></div>
+   ${ser.map(([k])=>S.dives&&S.dives['s-'+k]?`<section class="rbookh"><h3>${esc(S.dives['s-'+k].title||'')}</h3>${titles('s-'+k)}</section>`:'').join('')}
+   ${Object.keys(by).sort((a,b)=>a-b).map(b=>{const items=by[b].filter(h=>rcFilter===''?true:rcFilter==='used'?h.recap&&h.recap.used:h.recap&&!h.recap.used);if(!items.length&&rcFilter)return'';return `<section class="bk"><h3>${esc(BOOKS[b][0])}</h3>${titles('b-'+b)}${items.map(recapCard).join('')}</section>`}).join('')}`;
+  if(rcEdit){const ta=$('#rcT');if(ta){const upd=()=>{const w=($('#rcH').value+' '+ta.value).trim().split(/\s+/).filter(Boolean).length;$('#rcW').textContent=`${w} words · ~${Math.round(w/2.5)}s`};ta.addEventListener('input',upd);$('#rcH').addEventListener('input',upd);upd();ta.focus()}}}
+function recapCard(h){const r=h.recap||{hook:'',text:''},ed=rcEdit===h.id,w=recapText(h).split(/\s+/).filter(Boolean).length;
+  if(ed)return `<article class="rc on"><header><span class="no">${+h.ch===0?'Prologue':'Ch '+(+h.ch)}</span><b>${esc(h.title||'')}</b><small id="rcW"></small></header><input id="rcH" class="rcin" value="${esc(r.hook)}" placeholder="Hook line"><textarea id="rcT" class="rcin" rows="6" placeholder="The recap">${esc(r.text)}</textarea><div class="acts"><button class="btn" data-act="rcCancel">Cancel</button><button class="btn pri" data-act="rcSave" data-h="${esc(h.id)}">Save</button></div></article>`;
+  return `<article class="rc${r.used?' used':''}"><header><span class="no">${+h.ch===0?'Prologue':'Ch '+(+h.ch)}</span><b>${esc(h.title||'')}</b><small>${h.recap?`~${Math.round(w/2.5)}s`:''}</small>${h.recap?`<button class="cpy" data-act="cpy" data-t="${esc(recapText(h))}">Copy</button>`:''}<label class="usedt" data-edit><input type="checkbox" data-act-change="rcUsed" data-h="${esc(h.id)}"${r.used?' checked':''}> Used</label><button class="cpy" data-edit data-act="rcEdit" data-h="${esc(h.id)}">${h.recap?'Edit':'Write one'}</button></header>${h.recap?`<p class="hook">${esc(r.hook)}</p><p>${esc(r.text)}</p>`:'<p class="help">No recap yet.</p>'}</article>`}
+
+/* rules of magic, kept inside the encyclopedia, and you can add your own */
+const visRules=e=>(e.rules||[]).map((r,i)=>Object.assign({i},r)).filter(r=>posOf(r.at)<=scrub()).sort((a,b)=>posOf(a.at)-posOf(b.at));
+function rulesHTML(e){const rs=visRules(e),later=(e.rules||[]).length-rs.length,magic=['magic','creature','object','concept'].includes(kindOf(e));if(!rs.length&&!later&&!magic)return'';
+  return `<h4>Rules</h4>${rs.length?`<ol class="rules">${rs.map(r=>`<li>${esc(r.t)}${r.h&&S.chapters[r.h]?` <button class="lnk sm" data-act="chGo" data-h="${esc(r.h)}">${esc(posShort(r.at))}</button>`:''}${r.by==='me'?' <span class="lby me">Yours</span>':''}<button class="rdel" data-edit data-act="ruleDel" data-e="${esc(e.id)}" data-i="${r.i}" aria-label="Remove rule">×</button></li>`).join('')}</ol>`:''}${later?`<p class="help">${later} more rule${later>1?'s':''} revealed later in the story.</p>`:''}<button class="btn sm" data-edit data-act="ruleAdd" data-e="${esc(e.id)}">+ Add a rule</button>`}
+function ruleForm(eid){const e=S.codex[eid];if(!e)return;const chs=Object.values(S.chapters).filter(chVisible).sort((a,b)=>posOf(a)-posOf(b));
+  openM(`<form class="f"><h2>Add a rule to ${esc(e.name)}</h2><label for="ruT">The rule</label><textarea id="ruT" name="t" rows="3" required placeholder="What the books establish about how it works"></textarea><label for="ruC">Revealed in</label><select id="ruC" name="h">${chs.map(h=>`<option value="${esc(h.id)}">${esc(chName(h))}</option>`).join('')}</select><div class="acts"><button type="button" class="btn" data-act="close">Cancel</button><button class="btn pri">Add rule</button></div></form>`,
+   async fd=>{const h=S.chapters[String(fd.get('h'))],t=String(fd.get('t')).trim();if(!t)return;closeM();await put('codex',Object.assign({},e,{rules:[...(e.rules||[]),{t,at:{book:String(h.book),ch:String(h.ch)},h:h.id,by:'me'}]}));status('Rule added.');openCodex(eid)});
+  setTimeout(()=>{const c=$('#ruC');if(c)c.value=c.options[c.options.length-1].value},20)}
+
 function renderRulesList(){const es=Object.values(S.codex).filter(e=>seen(e)&&visRules(e).length).sort((a,b)=>posOf(a.first)-posOf(b.first));
   $('#xCount').textContent=`${es.reduce((a,e)=>a+visRules(e).length,0)} rules across ${es.length} entries`;
   $('#xGrid').innerHTML=`<div class="rulesall">${es.length?es.map(e=>`<section><h4><button class="lnk" data-act="cxOpen" data-e="${esc(e.id)}">${esc(e.name)}</button></h4>${rulesHTML(e).replace('<h4>Rules</h4>','')}</section>`).join(''):'<div class="none big">No rules revealed yet.</div>'}</div>`}
