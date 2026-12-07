@@ -25,6 +25,12 @@ Anyone can view the site. Only you can edit, after signing in.
 
 When you finish a chapter, Claude adds the notes, characters, connections and encyclopedia entries to `updates.json` in this repository. The next time you open the site signed in, it saves them into your Supabase automatically and shows "Added … from Claude" at the bottom. Each update is applied only once, so later edits you make yourself are never overwritten.
 
+## Deep dives
+
+The **Deep dives** tab holds literary analysis by chapter, by book and by series: the heart of each chapter, connections, patterns and motifs, lore, character turns, foreshadowing (hidden until your story point reaches the payoff), what other readers and scholars noticed, and content angles. Pick a pattern to see every point about it in story order. When you finish a chapter, Claude adds that chapter's dive and updates the book and series dives.
+
+`claude-content/` holds the scripts Claude uses to generate the encyclopedia and the dives, so a future session can pick up where this one left off.
+
 ## Backups
 
 **Backup & restore > Download full backup** saves everything, fan art included, in one file.

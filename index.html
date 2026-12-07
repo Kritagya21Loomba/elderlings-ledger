@@ -131,6 +131,7 @@ body.clean .pb{opacity:.25;transition:opacity .2s}body.clean .pb:hover{opacity:1
     <button role="tab" data-v="chapters">Chapters</button>
     <button role="tab" data-v="cast">Characters</button>
     <button role="tab" data-v="codex">Encyclopedia</button>
+    <button role="tab" data-v="dives">Deep dives</button>
     <button role="tab" data-v="credits">Art credits</button>
   </nav>
   <div class="sp"><label for="bkF">Book</label><select id="bkF"></select><label for="spB">Story so far</label><select id="spB"></select><input id="spC" type="number" min="0" max="998" placeholder="End" aria-label="Up to chapter (0 = prologue)"><button class="ib" id="bmBtn" data-act="bookmark" title="Bookmark: where you're up to"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>Bookmark</span></button><button class="ib" data-act="search" aria-label="Search everything (press /)" title="Search (/)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Search</button></div>
@@ -207,7 +208,20 @@ body.clean .stage{height:100dvh;margin:0;border:0;border-radius:0}
 .bar select,.bar input{min-height:40px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:var(--pan);font-size:16px}
 .bar input[type=search]{flex:1;min-width:180px;max-width:360px}.bar .btn.pri{margin-left:auto}.bar small{color:var(--mut);font-size:13px;width:100%}
 .wrap{padding:8px max(3vw,14px) 40px;max-width:1300px}
-.bk h3{font:600 26px/1.1 Fraunces,Georgia,serif;margin:22px 0 12px}.bk h3 small{font:500 13px "Plus Jakarta Sans",sans-serif;color:var(--mut);margin-left:10px}
+.bk h3{font:600 26px/1.1 Fraunces,Georgia,serif;margin:22px 0 12px}
+.sheet:has(.dive){width:min(860px,100%)}.dive h2{font:600 30px/1.12 Fraunces,Georgia,serif;margin:12px 0 2px}.dive .meta{color:var(--mut);font-size:13px;margin:8px 0 14px}.dhead{display:flex;gap:10px;align-items:center}.dhead .x{margin-left:auto}
+.x{background:none;border:0;font-size:28px;line-height:1;cursor:pointer;color:var(--mut);padding:2px 8px;border-radius:10px}.x:hover{background:var(--bg)}
+.ds{border-top:1px solid var(--line);padding:4px 0}.ds summary{display:flex;align-items:center;gap:10px;cursor:pointer;padding:12px 2px;font:600 18px Fraunces,Georgia,serif;list-style:none}.ds summary::-webkit-details-marker{display:none}
+.ds summary::before{content:"";width:8px;height:8px;border-right:2px solid var(--mut);border-bottom:2px solid var(--mut);transform:rotate(-45deg);transition:transform .15s;margin-right:4px}.ds[open] summary::before{transform:rotate(45deg)}.ds summary small{font:600 12px "Plus Jakarta Sans",sans-serif;color:var(--mut);background:var(--bg);border-radius:999px;padding:2px 9px}
+.di{padding:4px 0 14px 20px;border-left:2px solid var(--line);margin:0 0 6px 4px}.di h5{font-size:15px;margin:0 0 4px}.di p{margin:0 0 6px;font-size:15px;line-height:1.55;color:#2d3542}
+.dl,.dt{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.dlc{font-size:12px;font-weight:600;border:1px solid var(--line);background:var(--pan);border-radius:999px;padding:3px 10px;cursor:pointer;min-height:28px}.dlc.e{border-color:#c7ddd8}.dlc.h{border-color:#d8d2ee}
+.dtg{font-size:11.5px;font-weight:600;border:0;background:#efe9dc;color:#6b5a3a;border-radius:999px;padding:3px 9px;cursor:pointer;min-height:26px}.dtg:hover{background:#e6dcc6}
+.ds.src ul{margin:0 0 10px;padding-left:22px}.ds.src li{margin:4px 0;font-size:14px}.dnav{display:flex;justify-content:space-between;gap:8px;margin-top:18px;border-top:1px solid var(--line);padding-top:14px}
+.dvg{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}.card.dvc{display:flex;flex-direction:column;gap:7px;padding:16px 18px 14px;text-align:left}.dvc .kp{align-self:flex-start;width:max-content}.dvc b{font:600 19px/1.2 Fraunces,Georgia,serif}.dvc .sum{font-size:14px;color:#3b4452;line-height:1.45}.dvc small{color:var(--mut)}
+.dvr{display:grid;gap:6px}.dvrow{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;text-align:left;background:var(--pan);border:1px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer;font:inherit;color:inherit}.dvrow:hover{border-color:var(--acc)}
+.dvrow .no{font-size:12.5px;font-weight:700;color:var(--acc)}.dvrow .tt{display:grid;gap:2px}.dvrow .tt b{font-size:15.5px}.dvrow .tt small{color:var(--mut);font-size:13.5px;line-height:1.4}.dvrow .n{font-size:12px;font-weight:700;color:var(--mut);background:var(--bg);border-radius:999px;padding:3px 9px}
+.dm{background:var(--pan);border:1px solid var(--line);border-radius:14px;padding:12px 16px 4px;margin-bottom:10px}.dms{font-size:12.5px;color:var(--mut);margin-bottom:6px}.dm .di{border-left:0;padding-left:0;margin-left:0}
+@media(max-width:600px){.dvrow{grid-template-columns:48px 1fr auto;padding:10px 12px}.dive h2{font-size:25px}.di{padding-left:12px}}.bk h3 small{font:500 13px "Plus Jakarta Sans",sans-serif;color:var(--mut);margin-left:10px}
 .cc{background:var(--pan);border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin-bottom:12px}
 .cc header{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}.cc .no{font-size:12.5px;font-weight:700;color:var(--acc);white-space:nowrap}.cc h4{font:600 22px/1.15 Fraunces,Georgia,serif;flex:1}
 .cc ul{margin:10px 0;padding-left:22px}.cc li{margin:4px 0}.pov{margin:6px 0 0;font-size:13.5px;color:var(--mut)}
@@ -240,6 +254,10 @@ body.clean .stage{height:100dvh;margin:0;border:0;border-radius:0}
 <section class="view" id="v-codex" hidden>
   <div class="bar"><input id="xQ" type="search" placeholder="Search the encyclopedia" aria-label="Search the encyclopedia"><select id="xK" aria-label="Kind"><option value="">All kinds</option><option value="place">Places</option><option value="people">Peoples &amp; cultures</option><option value="magic">Magic</option><option value="ship">Ships</option><option value="creature">Creatures</option><option value="object">Objects</option><option value="event">Events</option><option value="concept">Concepts</option></select><select id="xS" aria-label="Sort"><option value="name">A to Z</option><option value="first">First appearance</option><option value="kind">Kind</option></select><button class="btn pri" data-edit data-act="cxNew">+ Entry</button><small id="xCount"></small></div>
   <div class="wrap"><div class="grid" id="xGrid"></div></div>
+</section>
+<section class="view" id="v-dives" hidden>
+  <div class="bar"><input id="dvQ" type="search" placeholder="Search the dives" aria-label="Search the dives"><select id="dvS" aria-label="Show"><option value="">Series, books and chapters</option><option value="series">Series only</option><option value="book">Books only</option><option value="chapter">Chapters only</option></select><select id="dvM" aria-label="Pattern"></select><small id="dvCount"></small></div>
+  <div class="wrap" id="dvList"></div>
 </section>
 <section class="view" id="v-credits" hidden>
   <div class="bar" id="crBox"><input id="crQ" type="search" placeholder="Search artists" aria-label="Search artists"><span class="crf" id="crPos"></span><label class="chk" style="display:inline-flex;gap:6px;align-items:center;font-size:14px"><input type="checkbox" id="crM"> Main pictures only</label><button class="btn pri" data-act="crCopy">Copy credits</button><small id="crCount"></small></div>
@@ -288,8 +306,8 @@ footer{display:flex;gap:16px;justify-content:space-between;align-items:center;pa
 const BOOKS=[["Assassin's Apprentice","Farseer"],["Royal Assassin","Farseer"],["Assassin's Quest","Farseer"],["Ship of Magic","Liveship Traders"],["The Mad Ship","Liveship Traders"],["Ship of Destiny","Liveship Traders"],["Fool's Errand","Tawny Man"],["The Golden Fool","Tawny Man"],["Fool's Fate","Tawny Man"],["Dragon Keeper","Rain Wild Chronicles"],["Dragon Haven","Rain Wild Chronicles"],["City of Dragons","Rain Wild Chronicles"],["Blood of Dragons","Rain Wild Chronicles"],["Fool's Assassin","Fitz and the Fool"],["Fool's Quest","Fitz and the Fool"],["Assassin's Fate","Fitz and the Fool"]];
 const REL={family:['Family','#3f78b5'],love:['Romance','#c8457a'],ally:['Friend / ally','#2e8f62'],enemy:['Rival / enemy','#c0392b'],crew:['Crew / service','#b9861f'],bond:['Magic bond','#7c58c8'],mentor:['Mentor','#1c8f9c'],mystery:['Mystery','#808791']};
 const GC=['#3f7d74','#c4643f','#6d63c2','#4f8a4a','#b8892d','#b54f78','#4a74b5','#8a6d4f','#2f8fa0','#a15b8f','#5c7f2e','#c0504d','#556b8a','#9a7b2f'];
-const COLS=['chars','links','chapters','codex'];
-const S={chars:{},links:{},chapters:{},codex:{},meta:{}};
+const COLS=['chars','links','chapters','codex','dives'];
+const S={chars:{},links:{},chapters:{},codex:{},dives:{},meta:{}};
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const uid=()=>Math.random().toString(36).slice(2,9)+Date.now().toString(36).slice(-4);
@@ -608,10 +626,10 @@ function renderCast(){const q=$('#cQ').value.trim().toLowerCase(),gs=$('#cG'),g=
   $('#cCount').textContent=`${shown.length} character${shown.length===1?'':'s'}${hid?` · ${hid} hidden by the story-so-far filter`:''}`;
   $('#cGrid').innerHTML=list.length?list.map(c=>{const st=activeStates(c);return `<button class="card" data-act="profile" data-c="${esc(c.id)}">${portrait(c,'im')}<span class="tx"><b>${esc(c.name)}</b>${c.aka?`<small>${esc(c.aka)}</small>`:''}<small><span class="dot" style="background:${gcol(c.group)}"></span>${esc(gname(c))}</small>${posLbl(c.first)?`<small>First seen: ${esc(posLbl(c.first))}</small>`:''}${st.length?`<span class="bds">${st.map(s=>`<i>${esc(s.label)}</i>`).join('')}</span>`:''}${c.artist?`<small>Art: ${esc(c.artist)}</small>`:''}${artsOf(c).length>1?`<small>${artsOf(c).length} pieces of art</small>`:''}</span></button>`}).join(''):`<div class="none big">${Object.keys(S.chars).length?'No characters match.':'Characters you add show up here automatically.'}</div>`}
 ['#chQ'].forEach(s=>$(s).addEventListener('input',renderChapters));['#cQ','#cG','#cS'].forEach(s=>$(s).addEventListener('input',renderCast));
-function renderAll(){buildColors();renderInsp();syncBookmarkBtn();({map:renderMap,world:renderWorld,timeline:renderTimeline,chapters:renderChapters,cast:renderCast,codex:renderCodex,credits:renderCredits}[view]||renderMap)()}
+function renderAll(){buildColors();renderInsp();syncBookmarkBtn();({map:renderMap,world:renderWorld,timeline:renderTimeline,chapters:renderChapters,cast:renderCast,codex:renderCodex,dives:renderDives,credits:renderCredits}[view]||renderMap)()}
 
 /* ---------- views + actions ---------- */
-function showView(v){if(!['map','world','timeline','chapters','cast','codex','credits'].includes(v))v='map';view=v;ls.set('rl-view',v);
+function showView(v){if(!['map','world','timeline','chapters','cast','codex','dives','credits'].includes(v))v='map';view=v;ls.set('rl-view',v);
   document.querySelectorAll('.view').forEach(s=>s.hidden=s.id!=='v-'+v);document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.v===v)));if(v==='map'){renderMap();if(!hadVp&&live){fit();hadVp=true}}else renderAll()}
 document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>showView(b.dataset.v)));
 const arm=b=>{if(b.dataset.armed)return true;b.dataset.armed='1';b.textContent='Click again to confirm';return false};
@@ -637,7 +655,7 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]
   else if(a==='artMain'){const c=S.chars[b.dataset.c];if(c){const o=clone(c);o.art=clone(artsOf(c));o.mainArt=b.dataset.a;mirrorMain(o);put('chars',o);openProfile(o.id,o.mainArt)}}
   else if(a==='delLink'){if(!arm(b))return;closeM();del('links',b.dataset.l)}
   else if(a==='delChap'){if(!arm(b))return;closeM();del('chapters',b.dataset.h)}
-  else if(a==='onMap'){const id=b.dataset.c;closeM();showView('map');sel=id;const c=S.chars[id];if(c&&collapsed.has(gname(c))){collapsed.delete(gname(c));ls.set('rl-col',[...collapsed])}if(posOf(c&&c.first)>scrub())status('This character is hidden by the story-so-far filter.');renderMap();renderInsp();centerOn(id)}
+  else if(a==='onMap'){const id=b.dataset.c;closeM();{const bs=inBookSet();if(bs&&!bs.has(id)){setBk('');status('Switched the Book filter to all books so this character shows in the tree.')}}showView('map');sel=id;const c=S.chars[id];if(c&&collapsed.has(gname(c))){collapsed.delete(gname(c));ls.set('rl-col',[...collapsed])}if(posOf(c&&c.first)>scrub())status('This character is hidden by the story-so-far filter.');renderMap();renderInsp();centerOn(id)}
   else if(a==='lg'){const k=b.dataset.k;hidden.has(k)?hidden.delete(k):hidden.add(k);ls.set('rl-hide',[...hidden]);renderLegend();renderMap()}
   else if(a==='copy'){const x=$('#bx');try{await navigator.clipboard.writeText(x.value);b.textContent='Copied'}catch(err){x.focus();x.select();b.textContent='Selected: press Ctrl+C / ⌘C'}}
   else if(a==='import'){const f=$('#bfile')&&$('#bfile').files[0];if(!f){status('Choose a backup file first.');return}let j;try{j=JSON.parse(await f.text())}catch(err){status('That file could not be read.');return}if(!j||typeof j!=='object'||!COLS.some(c=>j[c])){status('That does not look like a ledger backup.');return}if(!arm(b))return;closeM();await importAll(j)}
@@ -719,15 +737,23 @@ function renderSearch(raw){const q=raw.trim().toLowerCase(),box=$('#sres');if(!b
   const chars=Object.values(S.chars).filter(seen).map(c=>({c,f:hit([c.name,c.aka,c.group,c.desc])})).filter(x=>x.f).slice(0,12);
   const cx=Object.values(S.codex).filter(seen).map(e=>({e,f:hit([e.name,e.aka,e.summary,...visSections(e).map(s=>s.heading+' '+s.text)])})).filter(x=>x.f).slice(0,12);
   const chs=Object.values(S.chapters).filter(chVisible).map(h=>({h,f:hit([h.title,h.notes,h.questions,h.pov,h.moment])})).filter(x=>x.f).sort((a,b)=>posOf(a.h)-posOf(b.h)).slice(0,15);
+  const dvs=[];dvList().filter(dvSeen).forEach(d=>dvItems(d).filter(dvItemSeen).forEach(i=>{const f=hit([i.t,i.x]);if(f&&dvs.length<10)dvs.push({d,i,f})}));
   const arts=[];artPieces().forEach(p=>{if(p.subjectSeen&&String(p.artist||'').toLowerCase().includes(q))arts.push(p)});
   const sec=(t,items)=>items?`<h4>${t}</h4>${items}`:'';
-  box.innerHTML=(chars.length||cx.length||chs.length||arts.length)?
+  box.innerHTML=(chars.length||cx.length||chs.length||dvs.length||arts.length)?
     sec('Characters',chars.map(({c,f})=>`<button class="sr" data-act="profile" data-c="${esc(c.id)}"><b>${esc(c.name)}</b><small>${snippet(f,q)}</small></button>`).join(''))+
     sec('Encyclopedia',cx.map(({e,f})=>`<button class="sr" data-act="cxOpen" data-e="${esc(e.id)}"><b>${esc(e.name)}</b><small>${snippet(f,q)}</small></button>`).join(''))+
     sec('Chapters',chs.map(({h,f})=>`<button class="sr" data-act="chGo" data-h="${esc(h.id)}"><b>${esc(posLbl(h))}${h.title?' · '+esc(h.title):''}</b><small>${snippet(f,q)}</small></button>`).join(''))+
+    sec('Deep dives',dvs.map(({d,i,f})=>`<button class="sr" data-act="dvOpen" data-d="${esc(d.id)}"><b>${esc(i.t)}</b><small>${esc(dvTitle(d))} · ${snippet(f,q)}</small></button>`).join(''))+
     sec('Artists',[...new Map(arts.map(p=>[p.artist,p])).values()].map(p=>`<button class="sr" data-act="crGo" data-n="${esc(p.artist)}"><b>${esc(p.artist)}</b><small>Art credits</small></button>`).join(''))
     :'<p class="help">Nothing found up to your story point.</p>'}
-function goChapter(id){closeM();showView('chapters');requestAnimationFrame(()=>{const el=document.getElementById('ch-'+id);if(el){el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1800)}})}
+function setBk(v){bk=String(v);$('#bkF').value=bk;ls.set('rl-bk',bk)}
+function goChapter(id){const h=S.chapters[id];closeM();
+  if(!h){status('There are no notes for that chapter yet.');return}
+  if(!chVisible(h)){status(`${posLbl(h)} is past your story point. Move "Story so far" forward to see it.`);return}
+  let msg='';if(bk!==''&&String(h.book)!==bk){setBk(h.book);sel=null;msg=`Switched the Book filter to ${BOOKS[h.book]?BOOKS[h.book][0]:'that book'} to show this chapter.`}
+  if($('#chQ').value)$('#chQ').value='';if($('#chF').value)$('#chF').value='';
+  showView('chapters');renderChapters();if(msg)status(msg);requestAnimationFrame(()=>{const el=document.getElementById('ch-'+id);if(el){el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1800)}})}
 
 /* ---------- chapters: ratings + favourites ---------- */
 const stars=h=>{const r=+h.rating||0;return `<span class="stars" role="group" aria-label="Rating ${r} of 5">${[1,2,3,4,5].map(i=>`<button class="st${i<=r?' on':''}" data-act="rate" data-h="${esc(h.id)}" data-v="${i}" aria-label="${i} star${i>1?'s':''}" ${ro?'disabled':''}>★</button>`).join('')}</span><button class="fav${h.fav?' on':''}" data-act="fav" data-h="${esc(h.id)}" aria-pressed="${!!h.fav}" aria-label="Favourite" ${ro?'disabled':''}><svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></button>`};
@@ -738,7 +764,7 @@ function renderChapters(){const q=$('#chQ').value.trim().toLowerCase(),fl=$('#ch
   $('#chCount').textContent=hid?`${hid} chapter note${hid>1?'s':''} hidden by your story point`:'';
   if(!list.length){$('#chList').innerHTML=`<div class="none big">${vis.length?'No notes match.':'No chapter notes yet. When you finish a chapter, add a few points about what happened.'}</div>`;return}
   const card=h=>{const pts=String(h.notes||'').split('\n').map(s=>s.replace(/^\s*[-•*]\s*/,'').trim()).filter(Boolean);
-    return `<article class="cc" id="ch-${esc(h.id)}"><header><span class="no">${h.ch!==''&&+h.ch===0?'Prologue':'Chapter '+esc(h.ch)}</span><h4>${esc(h.title||'Untitled')}</h4><span class="rate">${stars(h)}</span><button class="btn sm" data-edit data-act="editChap" data-h="${esc(h.id)}">Edit</button></header>${h.pov?`<p class="pov">Point of view: ${esc(h.pov)}</p>`:''}${pts.length?`<ul>${pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:''}${h.questions?`<div class="q"><b>Questions:</b> ${esc(h.questions)}</div>`:''}${h.moment?`<p class="mo"><b>Standout moment:</b> ${esc(h.moment)}</p>`:''}${chipBtns(h.chars)}${cxChips(h.codex)}</article>`};
+    return `<article class="cc" id="ch-${esc(h.id)}"><header><span class="no">${h.ch!==''&&+h.ch===0?'Prologue':'Chapter '+esc(h.ch)}</span><h4>${esc(h.title||'Untitled')}</h4><span class="rate">${stars(h)}</span>${S.dives&&S.dives['c-'+h.id]?`<button class="btn sm dvb" data-act="dvOpen" data-d="c-${esc(h.id)}">Deep dive</button>`:''}<button class="btn sm" data-edit data-act="editChap" data-h="${esc(h.id)}">Edit</button></header>${h.pov?`<p class="pov">Point of view: ${esc(h.pov)}</p>`:''}${pts.length?`<ul>${pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:''}${h.questions?`<div class="q"><b>Questions:</b> ${esc(h.questions)}</div>`:''}${h.moment?`<p class="mo"><b>Standout moment:</b> ${esc(h.moment)}</p>`:''}${chipBtns(h.chars)}${cxChips(h.codex)}</article>`};
   if(so==='rating'){$('#chList').innerHTML=`<section class="bk">${list.map(h=>`<p class="bkl">${esc(BOOKS[h.book]?BOOKS[h.book][0]:'')}</p>${card(h)}`).join('')}</section>`;return}
   const by={};list.forEach(h=>(by[h.book]=by[h.book]||[]).push(h));
   $('#chList').innerHTML=Object.keys(by).sort((a,b)=>a-b).map(b=>{const all2=vis.filter(h=>String(h.book)===String(b)),rated=all2.filter(h=>+h.rating),avg=rated.length?(rated.reduce((s,h)=>s+(+h.rating),0)/rated.length).toFixed(1):'',favs=all2.filter(h=>h.fav).length;
@@ -1051,7 +1077,9 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]
   else if(a==='bmAll'){ls.set('rl-sp-own',true);sp={book:'',ch:''};ls.set('rl-sp',sp);initSp();closeM();renderAll();syncBookmarkBtn()}
   else if(a==='search')openSearch();
   else if(a==='chGo')goChapter(b.dataset.h);
-  else if(a==='crGo'){closeM();showView('credits');$('#crQ').value=b.dataset.n;renderCredits()}
+  else if(a==='dvOpen')openDive(b.dataset.d);else if(a==='dvMotif'){closeM();showView('dives');$('#dvQ').value='';$('#dvS').value='';renderDives();$('#dvM').value=b.dataset.m;renderDives();scrollTo(0,0)}else if(a==='dvClear'){$('#dvQ').value='';$('#dvM').value='';renderDives()}
+  else if(a==='dvCopy'){const d=S.dives[b.dataset.d];if(d){try{await navigator.clipboard.writeText(diveText(d));b.textContent='Copied'}catch(err){b.textContent='Copy failed'}}}
+  else if(a==='crGo'){closeM();showView('credits');['crF_b','crF_c','crT_b','crT_c'].forEach(n=>{const el=$(`[name="${n}"]`);if(el)el.value=''});$('#crM').checked=false;$('#crQ').value=b.dataset.n;renderCredits()}
   else if(a==='rate'||a==='fav'){if(ro)return;const h=S.chapters[b.dataset.h];if(!h)return;const o=clone(h);if(a==='rate'){const v=+b.dataset.v;o.rating=(+o.rating===v)?0:v}else o.fav=!o.fav;put('chapters',o)}
   else if(a==='cxOpen'){openCodex(b.dataset.e)}
   else if(a==='cxNew')openCodexForm();
@@ -1065,7 +1093,7 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]
   else if(a==='worldGo'){const id=b.dataset.e,o=S.codex[id];closeM();showView('world');if(o&&o.map){wv={x:o.map.x-250,y:o.map.y-190,w:500,h:380};ls.set('rl-wv',wv);renderWorld()}else if(!ro){wPlace=id;renderWorld()}}
   else if(a==='wPlace'){wPlace=b.dataset.e;renderWorld()}
   else if(a==='finder')openFinder();
-  else if(a==='pathShow'){const p=window.__lastPath;if(!p)return;closeM();showView('map');pathIds=new Set(p.path);pathEdges=p.edges;sel=null;renderMap();renderInsp();hint('Showing the connection. Press Esc or click empty space to clear.')}
+  else if(a==='pathShow'){const p=window.__lastPath;if(!p)return;closeM();{const bs=inBookSet();if(bs&&p.path.some(x=>!bs.has(x)))setBk('')}showView('map');pathIds=new Set(p.path);pathEdges=p.edges;sel=null;renderMap();renderInsp();hint('Showing the connection. Press Esc or click empty space to clear.')}
   else if(a==='play')pbStart();
   else if(a==='export')openExport();
   else if(a==='cardExp')openCardExport(b.dataset.k,b.dataset.c);
@@ -1077,6 +1105,55 @@ document.addEventListener('keydown',e=>{if(e.key==='/'&&!/input|textarea|select/
 ['#chF','#chS'].forEach(s=>$(s).addEventListener('input',renderChapters));
 $('#crBox').addEventListener('input',renderCredits);$('#crBox').addEventListener('change',renderCredits);
 $('#crPos').innerHTML=`<span>From</span>${posField('crF',{book:'',ch:''})}<span>to</span>${posField('crT',{book:'',ch:''})}`;
+
+/* ---------- deep dives: literary analysis by chapter, book and series ---------- */
+const DSEC=[['core','The heart of it'],['threads','Connections'],['patterns','Patterns & motifs'],['lore','Lore & worldbuilding'],['characters','Character turns'],['echoes','Foreshadowing & payoffs'],['open','Open questions'],['readings','What other readers noticed'],['angles','Content angles']];
+const MOTIFS={names:'Names & identity',belonging:'Bastardy & belonging',duty:'Duty & sacrifice',wit:'The Wit & animal bonds',skill:'The Skill & its hunger',forging:'Forging & lost humanity',mentors:'Fathers & mentors',secrets:'Secrets & lies',power:'Power & succession',prophecy:'Prophecy & fate',memory:'Memory & storytelling',war:'War & its cost',love:'Love & what it costs',body:'Bodies, pain & healing',class:'Class & service',mountain:'The Mountain ideal',elderlings:'Elderlings, dragons & the old magic',ships:'Liveships & wizardwood',family:'Family legacy & inheritance',freedom:'Slavery & freedom',women:"Women's choices",trade:'Trade, debt & tradition',change:'Change vs tradition',monsters:'Who is the monster',home:'Home & exile',gender:'Gender & expectation'};
+const SERIES={farseer:['The Farseer Trilogy',[0,1,2]],liveship:['The Liveship Traders',[3]],realm:['The Realm of the Elderlings',[0,1,2,3]]};
+const dvList=()=>Object.values(S.dives||{});
+const dvChap=d=>d.scope==='chapter'?S.chapters[d.ref]:null;
+const dvPos=d=>{const h=dvChap(d);return h?posOf(h):posOf(d.at)};
+const dvSeen=d=>{const h=dvChap(d);return h?chVisible(h):posOf(d.at)<=scrub()};
+const dvItemSeen=i=>!i.at||posOf(i.at)<=scrub();
+const dvBooks=d=>d.scope==='chapter'?[String(dvChap(d)?dvChap(d).book:(d.at||{}).book)]:d.scope==='book'?[String(d.ref)]:(SERIES[d.ref]?SERIES[d.ref][1].map(String):[]);
+const dvInBook=d=>bk===''||dvBooks(d).includes(bk);
+function dvTitle(d){if(d.scope==='chapter'){const h=dvChap(d);return h?`${posLbl(h)}${h.title?': '+h.title:''}`:(d.title||'Chapter')}if(d.scope==='book')return BOOKS[d.ref]?BOOKS[d.ref][0]:(d.title||'Book');return d.title||(SERIES[d.ref]?SERIES[d.ref][0]:'Series')}
+const dvItems=d=>(d.sections||[]).flatMap(s=>(s.items||[]).map(i=>Object.assign({sec:s.k},i)));
+const dvCount=d=>{const all=dvItems(d);return{n:all.filter(dvItemSeen).length,hid:all.filter(i=>!dvItemSeen(i)).length}};
+function dvLinks(i){const cs=(i.c||[]).filter(x=>S.chars[x]&&seen(S.chars[x])),es=(i.e||[]).filter(x=>S.codex[x]&&seen(S.codex[x])),hs=(i.h||[]).filter(x=>S.chapters[x]&&chVisible(S.chapters[x]));
+  if(!cs.length&&!es.length&&!hs.length)return'';
+  return `<div class="dl">${cs.map(x=>`<button class="dlc" data-act="profile" data-c="${esc(x)}">${esc(S.chars[x].name)}</button>`).join('')}${es.map(x=>`<button class="dlc e" data-act="cxOpen" data-e="${esc(x)}">${esc(S.codex[x].name)}</button>`).join('')}${hs.map(x=>`<button class="dlc h" data-act="chGo" data-h="${esc(x)}">${esc(posShort(S.chapters[x]))}</button>`).join('')}</div>`}
+const dvTags=i=>(i.tags||[]).length?`<div class="dt">${i.tags.map(t=>`<button class="dtg" data-act="dvMotif" data-m="${esc(t)}">${esc(MOTIFS[t]||t)}</button>`).join('')}</div>`:'';
+const dvItemH=i=>`<div class="di"><h5>${esc(i.t||'')}</h5>${String(i.x||'').split(/\n+/).filter(Boolean).map(p=>`<p>${esc(p)}</p>`).join('')}${dvLinks(i)}${dvTags(i)}</div>`;
+const dvScopeLbl={chapter:'Chapter dive',book:'Book dive',series:'Series dive'};
+function renderDives(){const q=$('#dvQ').value.trim().toLowerCase(),sc=$('#dvS').value,m=$('#dvM').value;
+  const all=dvList().filter(dvInBook),vis=all.filter(dvSeen),hid=all.length-vis.length;
+  $('#dvM').innerHTML=`<option value="">All patterns</option>${Object.entries(MOTIFS).filter(([k])=>vis.some(d=>dvItems(d).some(i=>dvItemSeen(i)&&(i.tags||[]).includes(k)))).map(([k,v])=>`<option value="${k}"${k===m?' selected':''}>${esc(v)}</option>`).join('')}`;
+  $('#dvCount').textContent=`${vis.length} dive${vis.length===1?'':'s'}${hid?` · ${hid} hidden by your story point`:''}`;
+  if(!all.length){$('#dvList').innerHTML='<div class="none big">Deep dives will appear here as Claude adds them.</div>';return}
+  if(m||q){const rows=[];vis.filter(d=>!sc||d.scope===sc).forEach(d=>dvItems(d).filter(dvItemSeen).forEach(i=>{if(m&&!(i.tags||[]).includes(m))return;if(q&&![i.t,i.x].join(' ').toLowerCase().includes(q))return;rows.push({d,i})}));
+    rows.sort((a,b)=>(posOf(a.i.at)>=0?posOf(a.i.at):dvPos(a.d))-(posOf(b.i.at)>=0?posOf(b.i.at):dvPos(b.d))||({series:2,book:1,chapter:0}[a.d.scope]-{series:2,book:1,chapter:0}[b.d.scope]));
+    $('#dvList').innerHTML=`<p class="help" style="margin:4px 0 14px">${rows.length} point${rows.length===1?'':'s'}${m?` about <b>${esc(MOTIFS[m]||m)}</b>`:''}${q?` matching “${esc(q)}”`:''}, in story order. <button class="lnk" data-act="dvClear">Show all dives</button></p>`+
+      (rows.length?rows.map(({d,i})=>`<article class="dm"><button class="lnk dms" data-act="dvOpen" data-d="${esc(d.id)}">${esc(dvScopeLbl[d.scope]||'')} · ${esc(dvTitle(d))} · ${esc((DSEC.find(s=>s[0]===i.sec)||['',''])[1])}</button>${dvItemH(i)}</article>`).join(''):'<div class="none big">Nothing matches.</div>');return}
+  const cardH=d=>{const c=dvCount(d);return `<button class="card dvc" data-act="dvOpen" data-d="${esc(d.id)}"><span class="kp" style="background:${d.scope==='series'?'#6d63c2':'#3f7d74'}">${esc(dvScopeLbl[d.scope])}</span><b>${esc(dvTitle(d))}</b>${d.big?`<span class="sum">${esc(d.big)}</span>`:''}<small>${c.n} point${c.n===1?'':'s'}${c.hid?` · ${c.hid} later`:''}</small></button>`};
+  const ser=vis.filter(d=>d.scope==='series'&&(!sc||sc==='series')).sort((a,b)=>Object.keys(SERIES).indexOf(a.ref)-Object.keys(SERIES).indexOf(b.ref));
+  const bks=vis.filter(d=>d.scope==='book'&&(!sc||sc==='book')).sort((a,b)=>a.ref-b.ref);
+  const chs=vis.filter(d=>d.scope==='chapter'&&(!sc||sc==='chapter')).sort((a,b)=>dvPos(a)-dvPos(b)),by={};chs.forEach(d=>{const b=dvBooks(d)[0];(by[b]=by[b]||[]).push(d)});
+  $('#dvList').innerHTML=(ser.length?`<section class="bk"><h3>Series</h3><div class="grid dvg">${ser.map(cardH).join('')}</div></section>`:'')+(bks.length?`<section class="bk"><h3>Books</h3><div class="grid dvg">${bks.map(cardH).join('')}</div></section>`:'')+
+    Object.keys(by).sort((a,b)=>a-b).map(b=>`<section class="bk"><h3>${esc(BOOKS[b]?BOOKS[b][0]:'Chapters')}<small>chapter dives</small></h3><div class="dvr">${by[b].map(d=>{const h=dvChap(d),c=dvCount(d);return `<button class="dvrow" data-act="dvOpen" data-d="${esc(d.id)}"><span class="no">${h?(h.ch!==''&&+h.ch===0?'Prologue':'Ch '+esc(h.ch)):''}</span><span class="tt"><b>${esc(h&&h.title||dvTitle(d))}</b>${d.big?`<small>${esc(d.big)}</small>`:''}</span><span class="n">${c.n}</span></button>`}).join('')}</div></section>`).join('')||'<div class="none big">Nothing here for this filter.</div>'}
+function openDive(id){const d=S.dives&&S.dives[id];if(!d)return;if(!dvSeen(d)){status('That dive is past your story point.');return}
+  const c=dvCount(d),h=dvChap(d);let nav='';
+  if(d.scope==='chapter'){const seq=dvList().filter(x=>x.scope==='chapter'&&dvSeen(x)).sort((a,b)=>dvPos(a)-dvPos(b)),i=seq.findIndex(x=>x.id===id);const pv=seq[i-1],nx=seq[i+1];
+    nav=`<div class="dnav">${pv?`<button class="btn sm" data-act="dvOpen" data-d="${esc(pv.id)}">← ${esc(posShort(dvChap(pv)))}</button>`:'<span></span>'}${h?`<button class="btn sm" data-act="chGo" data-h="${esc(h.id)}">Chapter notes</button>`:''}${nx?`<button class="btn sm" data-act="dvOpen" data-d="${esc(nx.id)}">${esc(posShort(dvChap(nx)))} →</button>`:'<span></span>'}</div>`}
+  const secs=DSEC.map(([k,lbl])=>{const s=(d.sections||[]).find(x=>x.k===k);if(!s)return'';const its=(s.items||[]).filter(dvItemSeen);if(!its.length)return'';
+    return `<details class="ds"${k==='core'?' open':''}><summary><span>${esc(lbl)}</span><small>${its.length}</small></summary>${its.map(dvItemH).join('')}</details>`}).join('');
+  const src=(d.sources||[]).filter(s=>/^https:\/\//.test(s.u||''));
+  openM(`<div class="dive"><div class="dhead"><span class="kp" style="background:${d.scope==='series'?'#6d63c2':'#3f7d74'}">${esc(dvScopeLbl[d.scope])}</span><button class="btn sm" data-act="dvCopy" data-d="${esc(id)}">Copy as notes</button></div>
+    <h2>${esc(dvTitle(d))}</h2>${d.big?`<p class="lead">${esc(d.big)}</p>`:''}<p class="meta">${c.n} point${c.n===1?'':'s'}${c.hid?` · ${c.hid} more unlock later in the story`:''}</p>
+    ${secs}${src.length?`<details class="ds src"><summary><span>Sources and further reading</span><small>${src.length}</small></summary><ul>${src.map(s=>`<li><a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t||s.u)}</a></li>`).join('')}</ul></details>`:''}${nav}</div>`)}
+function diveText(d){const out=[dvTitle(d),d.big||'',''];DSEC.forEach(([k,lbl])=>{const s=(d.sections||[]).find(x=>x.k===k);const its=s?(s.items||[]).filter(dvItemSeen):[];if(!its.length)return;out.push(lbl.toUpperCase());its.forEach(i=>out.push(`- ${i.t}: ${String(i.x||'').replace(/\n+/g,' ')}`));out.push('')});
+  const src=(d.sources||[]);if(src.length){out.push('SOURCES');src.forEach(s=>out.push(`- ${s.t||''} ${s.u||''}`))}return out.join('\n')}
+$('#dvQ').addEventListener('input',renderDives);$('#dvS').addEventListener('change',renderDives);$('#dvM').addEventListener('change',renderDives);
 
 /* ---------- start ---------- */
 function goLive(){live=true;renderAll();if(!hadVp&&view==='map')requestAnimationFrame(()=>{fit();hadVp=true})}
