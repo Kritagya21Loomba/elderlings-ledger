@@ -65,16 +65,24 @@ body.ro [data-edit]{display:none!important}
 /* world map */
 .wstage{position:relative;height:clamp(460px,calc(100dvh - 150px),1400px);margin:0 max(3vw,14px) 14px;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:#dce7e6}
 #world{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;user-select:none}
-#world .sea{fill:#d8e5e4}#world .wv{fill:none;stroke:#c3d4d3;stroke-width:1.2;stroke-linecap:round}
-#world .land{fill:#f4efe2}#world .coast{fill:none;stroke:#a89c82;stroke-width:1.6;stroke-linejoin:round}
-#world .mts{fill:none;stroke:#9c8a6a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}#world .trees circle{fill:#a9bf9b;opacity:.8}
-#world .river{fill:none;stroke:#8fb2b8;stroke-width:2.4;stroke-linecap:round}#world .lake{fill:#bcd3d5;stroke:#8fb2b8;stroke-width:1.2}
-#world .border{fill:none;stroke:#b7a98c;stroke-width:1.4;stroke-dasharray:2 6;stroke-linecap:round}
-#world .rg{font:italic 600 22px Fraunces,Georgia,serif;fill:#7c6d55;text-anchor:middle;letter-spacing:.06em;paint-order:stroke;stroke:#f4efe2;stroke-width:5px;stroke-linejoin:round}#world .rg.sm{font-size:16px}
-#world .dc{font:600 12px "Plus Jakarta Sans",sans-serif;fill:#8f8169;text-anchor:middle;letter-spacing:.04em;paint-order:stroke;stroke:#f4efe2;stroke-width:4px;stroke-linejoin:round}
-.hint2{font-size:13px;color:var(--mut)}#world .seal{font:italic 16px Fraunces,Georgia,serif;fill:#9db4b3;text-anchor:middle}
-#world .rc{fill:rgba(255,255,255,.55);stroke:#b7a98c}#world .rs{fill:#7c6d55}#world .rs2{fill:#b7a98c}#world .rn{font:600 13px Fraunces,serif;fill:#7c6d55}
-.pin{cursor:pointer}.pin .ph{fill:transparent}.pin .pd{fill:var(--acc);stroke:#fff;stroke-width:2.2}.pin:hover .pd{r:7}.pin .pl{font:700 12.5px "Plus Jakarta Sans",sans-serif;fill:#1c2430;paint-order:stroke;stroke:#f4efe2;stroke-width:4px;stroke-linejoin:round}
+#world .rl{fill:none;stroke:#fff;stroke-width:.7;opacity:.35}#world .wv{fill:none;stroke:#fff;stroke-width:1.1;stroke-linecap:round;opacity:.45}
+#world .sh1{fill:none;stroke:#d9e9e5;stroke-width:44;stroke-linejoin:round;opacity:.75}#world .sh2{fill:none;stroke:#86a9ab;stroke-width:21;stroke-linejoin:round;opacity:.55}#world .sh3{fill:none;stroke:#e3efeb;stroke-width:19;stroke-linejoin:round}
+#world .land{fill:#f2e9d4}#world .edge{fill:none;stroke:#d9c59b;stroke-width:16;stroke-linejoin:round;opacity:.55}#world .edge.i{stroke-width:6}#world .i.sh1{stroke-width:26}#world .i.sh2{stroke-width:15}#world .i.sh3{stroke-width:13}#world .coast{fill:none;stroke:#6f5f45;stroke-width:1.7;stroke-linejoin:round}
+#world .mL{fill:#f3ead6}#world .mR{fill:#b59c74}#world .mS{fill:#fffdf7}#world .mO{fill:none;stroke:#6f5c40;stroke-width:1.1;stroke-linejoin:round;stroke-linecap:round}
+#world .pt{fill:#7d9a6c;stroke:#566f4a;stroke-width:.6;stroke-linejoin:round}#world .pt.b{fill:#6c8a5e}
+#world .tS{fill:#5f7a52;opacity:.55}#world .t0{fill:#8fae78}#world .t1{fill:#7fa06b}#world .t2{fill:#9cba84}
+#world .ms{fill:none;stroke:#6d9696;stroke-width:1;stroke-linecap:round;opacity:.7}#world .gr{fill:none;stroke:#b39a68;stroke-width:.9;stroke-linecap:round;opacity:.8}
+#world .hf{fill:#e6dcbc}#world .hs{fill:#b9a57c;opacity:.6}#world .hl{fill:none;stroke:#7d6a4c;stroke-width:1;stroke-linecap:round}
+#world .rv1{fill:none;stroke:#5d8e98;stroke-width:3.4;stroke-linecap:round}#world .rv2{fill:none;stroke:#9cc3c8;stroke-width:1.5;stroke-linecap:round}#world .rv1.w{stroke:#6f8f7a;stroke-width:4}#world .rv2.w{stroke:#a7bfa4;stroke-width:2}
+#world .lake{fill:#a9cbcd;stroke:#5d8e98;stroke-width:1.2}#world .lakeH{fill:#d4e7e6;opacity:.8}
+#world .border{fill:none;stroke:#a5624f;stroke-width:1.5;stroke-dasharray:1 5;stroke-linecap:round;opacity:.7}
+#world .rg{font:600 17px Fraunces,Georgia,serif;fill:#5a4a33;text-anchor:middle;letter-spacing:.24em;paint-order:stroke;stroke:rgba(244,236,216,.85);stroke-width:5px;stroke-linejoin:round}#world .rg.sm{font-size:12.5px;letter-spacing:.2em}#world .rg.it{font:italic 500 15px Fraunces,Georgia,serif;letter-spacing:.04em}
+#world .dc{font:italic 500 12.5px Fraunces,Georgia,serif;fill:#7d6a4c;text-anchor:middle;letter-spacing:.06em;paint-order:stroke;stroke:rgba(244,236,216,.85);stroke-width:4px;stroke-linejoin:round}
+.hint2{font-size:13px;color:var(--mut)}#world .seal{font:italic 500 17px Fraunces,Georgia,serif;fill:#557d82;text-anchor:middle;letter-spacing:.12em;opacity:.8}
+#world .rc{fill:rgba(250,246,236,.7);stroke:#8a7656;stroke-width:1}#world .rc2{fill:none;stroke:#8a7656;stroke-width:.6;stroke-dasharray:1 3}#world .rs{fill:#f3ead6;stroke:#5a4a33;stroke-width:.8}#world .rsD{fill:#5a4a33}#world .rs2{fill:#b59c74;stroke:#5a4a33;stroke-width:.6}#world .rs3{fill:#d9c59b;opacity:.9}#world .rc3{fill:#a5624f}#world .rn{font:600 14px Fraunces,serif;fill:#5a4a33}
+.wstage::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:var(--paper);background-size:256px;mix-blend-mode:multiply;opacity:.55;box-shadow:inset 0 0 90px rgba(90,70,40,.22);border-radius:inherit}
+.wstage>.wnote,.wstage>.wbar{z-index:2}
+.pin{cursor:pointer}.pin .ph{fill:transparent}.pin .pd{fill:#a5624f;stroke:#fffaf0;stroke-width:2.2}.pin:hover .pd{r:7}.pin .pl{font:700 12.5px "Plus Jakarta Sans",sans-serif;fill:#2c2418;paint-order:stroke;stroke:rgba(248,241,224,.92);stroke-width:4px;stroke-linejoin:round}
 .pin.ed{cursor:move}.pin.ed .pd{fill:var(--chg)}
 .wbar{position:absolute;left:14px;right:14px;bottom:14px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;pointer-events:none}.wbar>*{pointer-events:auto}.wbar b{font-weight:600;margin-right:4px}
 .wbar:empty{display:none}.wun{background:color-mix(in srgb,var(--pan) 92%,transparent);padding:8px 10px;border-radius:14px;border:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px;align-items:center}.wun:empty{display:none}
@@ -304,6 +312,7 @@ let ro=true,live=false;
 let view=ls.get('rl-view','map');if(view==='threads')view='map';
 let vp=ls.get('rl-vp2',null),hadVp=!!vp;vp=vp||{x:40,y:40,k:1};
 let orient=ls.get('rl-or','across'),showX=ls.get('rl-sx','sel');
+let segOf={},segs=[];
 let sel=null,connMode=false,connFrom=null,drag=null,pendingImg=null,adjOpen=new Set(),artDraft=[],artMainId='',onSub=null,boxes={},bounds=null;
 const hidden=new Set(ls.get('rl-hide',[])),collapsed=new Set(ls.get('rl-col',[]));
 let sp=ls.get('rl-sp',{book:'',ch:''}),bk=String(ls.get('rl-bk',''));
@@ -390,12 +399,12 @@ function famLayout(){
       const key=sx+','+sy;(grp[key]=grp[key]||{sx,sy,xs:[],ty:bx[k].y}).xs.push(bx[k].x+W/2)});
     Object.values(grp).forEach(g=>{const by=g.ty-30,l=Math.min(g.sx,...g.xs),r=Math.max(g.sx,...g.xs);B+=`<path class="kin" d="M${g.sx},${g.sy} V${by} M${l},${by} H${r} ${g.xs.map(x=>`M${x},${by} V${g.ty}`).join(' ')}"/>`});
     n.sub.forEach(conn)};
-  comps.forEach(n=>{place(n,x0);conn(n);const r=n.u[0],gs={};const walk=m=>{m.u.forEach(id=>{const g=gname(S.chars[id]);gs[g]=(gs[g]||0)+1});m.sub.forEach(walk)};walk(n);
+  const fseg={};comps.forEach((n,ci)=>{const b0=B.length;place(n,x0);conn(n);B=B.slice(0,b0)+`<g data-s="${ci}">`+B.slice(b0)+'</g>';const r=n.u[0],gs={};const walk=m=>{m.u.forEach(id=>{fseg[id]=ci;const g=gname(S.chars[id]);gs[g]=(gs[g]||0)+1});m.sub.forEach(walk)};walk(n);
     const g=Object.keys(gs).sort((a,b)=>gs[b]-gs[a])[0],w=Math.min(240,Math.max(120,Math.round(g.length*7.8)+40));
-    G+=`<g class="fh" transform="translate(${x0+(n.w-w)/2},0)"><rect width="${w}" height="36" rx="18" fill="${gcol(g)}"/><text x="${w/2}" y="19" text-anchor="middle">${esc(trunc(g,26))}</text></g>`;heads.push({x:x0+(n.w-w)/2,y:0,w,h:36});x0+=n.w+110});
+    G+=`<g class="fh" data-s="${ci}" transform="translate(${x0+(n.w-w)/2},0)"><rect width="${w}" height="36" rx="18" fill="${gcol(g)}"/><text x="${w/2}" y="19" text-anchor="middle">${esc(trunc(g,26))}</text></g>`;heads.push({x:x0+(n.w-w)/2,y:0,w,h:36,s:ci});x0+=n.w+110});
   people.forEach(c=>{par(c).forEach(p=>{if(bx[p]&&bx[c]&&!drawn.has(p+'>'+c)){const a=bx[p],b=bx[c],x1=a.x+W/2,y1=a.y+H,x2=b.x+W/2,y2=b.y;B+=`<path class="kin far" d="M${x1},${y1} C${x1},${y1+90} ${x2},${y2-90} ${x2},${y2}"/>`}});
     [...(sp[c]||[])].forEach(x=>{const k=[c,x].sort().join('=');if(c<x&&!drawn.has(k)&&bx[c]&&bx[x]){drawn.add(k);const a=bx[c],b=bx[x];B+=`<path class="mar far" d="M${a.x+W/2},${a.y} C${a.x+W/2},${a.y-70} ${b.x+W/2},${b.y-70} ${b.x+W/2},${b.y}"/>`}})});
-  return{bx,B,G,heads,n:people.length};
+  return{bx,B,G,heads,n:people.length,fseg};
 }
 const famOf=id=>{const c=S.chars[id]||{},nm=x=>S.chars[x]&&S.chars[x].name,ps=(c.parents||[]).map(nm).filter(Boolean),sps=new Set(c.spouses||[]);Object.values(S.chars).forEach(o=>{if((o.spouses||[]).includes(id))sps.add(o.id)});
   const kids=Object.values(S.chars).filter(o=>(o.parents||[]).includes(id)).map(o=>o.name),sibs=ps.length?Object.values(S.chars).filter(o=>o.id!==id&&(o.parents||[]).some(p=>(c.parents||[]).includes(p))).map(o=>o.name):[];
@@ -406,16 +415,16 @@ function renderMap(){
   const nb=new Set();if(sel&&V.has(sel)){nb.add(sel);lk.forEach(l=>{if(l.a===sel)nb.add(l.b);if(l.b===sel)nb.add(l.a)})}
   if(pathIds){nb.clear();pathIds.forEach(x=>nb.add(x))}
   const focus=(sel&&V.has(sel))||!!pathIds,dimC=id=>focus&&!nb.has(id)?' dim':'';
-  if(tmode==='family'){const F=famLayout();boxes=F.bx;B=F.B.replace(/class="(kin|mar)/g,m=>focus?m+' dim':m);G=F.G.replace(/class="fh/g,m=>focus?m+' dim':m);heads=F.heads;empty=!F.n}
+  segOf={};if(tmode==='family'){const F=famLayout();boxes=F.bx;segOf=F.fseg;B=F.B.replace(/class="(kin|mar)/g,m=>focus?m+' dim':m);G=F.G.replace(/class="fh/g,m=>focus?m+' dim':m);heads=F.heads;empty=!F.n}
   else{const {groups,P,kids}=layout();
-    const edges=(pb,c)=>{const cb=cbox(P[c.id]);boxes[c.id]=cb;B+=`<path class="br${focus&&!(nb.has(c.id))?' dim':''}" d="${branch(pb,cb)}"/>`;(kids[c.id]||[]).forEach(k=>edges(cb,k))};
-    groups.forEach(Gp=>{const gb=gbox(Gp),col=gcol(Gp.g);heads.push(gb);
-      G+=`<g class="gp${focus?' dim':''}" data-g="${esc(Gp.g)}" transform="translate(${gb.x},${gb.y})"><rect width="${gb.w}" height="38" rx="19" fill="${col}"/><text x="18" y="20">${esc(trunc(Gp.g,22))}</text><text class="gn" x="${gb.w-16}" y="20">${Gp.col?'+':''}${Gp.n}</text></g>`;
-      if(!Gp.col)Gp.list.forEach(c=>edges(gb,c))});empty=!groups.length}
+    const edges=(pb,c,gi)=>{const cb=cbox(P[c.id]);boxes[c.id]=cb;segOf[c.id]=gi;B+=`<path class="br${focus&&!(nb.has(c.id))?' dim':''}" d="${branch(pb,cb)}"/>`;(kids[c.id]||[]).forEach(k=>edges(cb,k,gi))};
+    groups.forEach((Gp,gi)=>{const gb=gbox(Gp),col=gcol(Gp.g),b0=B.length;heads.push(Object.assign({s:gi},gb));
+      G+=`<g class="gp${focus?' dim':''}" data-s="${gi}" data-g="${esc(Gp.g)}" transform="translate(${gb.x},${gb.y})"><rect width="${gb.w}" height="38" rx="19" fill="${col}"/><text x="18" y="20">${esc(trunc(Gp.g,22))}</text><text class="gn" x="${gb.w-16}" y="20">${Gp.col?'+':''}${Gp.n}</text></g>`;
+      if(!Gp.col)Gp.list.forEach(c=>edges(gb,c,gi));B=B.slice(0,b0)+`<g data-s="${gi}">`+B.slice(b0)+'</g>'});empty=!groups.length}
   Object.keys(boxes).forEach(id=>{const c=S.chars[id],b=boxes[id],st=activeStates(c),s=imgSrc(c.img),g=gcol(c.group);
     const av=s?svgAvatar(s,c.img,12,H/2-19,38):`<text class="ini" x="31" y="${H/2}">${ini(c)}</text>`;
     const sub=st.length?`<text class="cs ch" x="60" y="${H/2+13}">${esc(trunc(st[st.length-1].label,22))}${st.length>1?' +'+(st.length-1):''}</text>`:c.aka?`<text class="cs" x="60" y="${H/2+13}">${esc(trunc(c.aka,24))}</text>`:'';
-    N+=`<g class="cd${dimC(id)}${playing&&!lastShown.has(id)?' pop':''}${pathIds&&pathIds.has(id)?' onpath':''}${id===sel?' sel':''}${id===connFrom?' from':''}" data-c="${esc(id)}" transform="translate(${b.x},${b.y})"><rect class="cb" width="${W}" height="${H}" rx="16"/><circle cx="31" cy="${H/2}" r="19" fill="${g}"/>${av}<text class="cn" x="60" y="${sub?H/2-5:H/2+5}">${esc(trunc(c.name,18))}</text>${sub}</g>`});
+    N+=`<g data-s="${segOf[id]??''}" class="cd${dimC(id)}${playing&&!lastShown.has(id)?' pop':''}${pathIds&&pathIds.has(id)?' onpath':''}${id===sel?' sel':''}${id===connFrom?' from':''}" data-c="${esc(id)}" transform="translate(${b.x},${b.y})"><rect class="cb" width="${W}" height="${H}" rx="16"/><circle cx="31" cy="${H/2}" r="19" fill="${g}"/>${av}<text class="cn" x="60" y="${sub?H/2-5:H/2+5}">${esc(trunc(c.name,18))}</text>${sub}</g>`});
   const pairs={};lk.filter(l=>boxes[l.a]&&boxes[l.b]&&!(tmode==='family'&&l.type==='family')).forEach(l=>{const k=[l.a,l.b].sort().join('|');(pairs[k]=pairs[k]||[]).push(l)});
   const bend=tmode==='family'?-1:(across()?1:-1);
   for(const k in pairs)pairs[k].forEach((l,i)=>{const mine=focus&&(l.a===sel||l.b===sel);if(!mine&&showX!=='all')return;
@@ -426,7 +435,7 @@ function renderMap(){
   if(pathEdges)pathEdges.forEach(e=>{const p=boxes[e.a],q=boxes[e.b];if(!p||!q)return;const px=p.x+W/2,py=p.y+H/2,qx=q.x+W/2,qy=q.y+H/2,dx=qx-px,dy=qy-py,len=Math.hypot(dx,dy)||1,off=Math.min(120,30+len*.15),mx=(px+qx)/2-dy/len*off,my=(py+qy)/2+dx/len*off;XP+=`<path class="xl path" d="M${px},${py} Q${mx},${my} ${qx},${qy}" stroke="${e.color}"/>`;XT+=`<text class="xt" x="${(px+qx)/4+mx/2}" y="${(py+qy)/4+my/2}" fill="${e.color}">${esc(trunc(e.label,28))}</text>`});
   if(playing)lastShown=new Set(Object.keys(boxes));
   svg.innerHTML=`<defs><clipPath id="cc" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5"/></clipPath><clipPath id="av"><circle cx="19" cy="19" r="19"/></clipPath><pattern id="gr" width="28" height="28" patternUnits="userSpaceOnUse"><circle class="dots" cx="2" cy="2" r="1.2"/></pattern></defs><rect width="100%" height="100%" fill="url(#gr)"/><g id="vp" transform="${vpT()}">${B}${XP}${G}${N}${XT}</g>`;
-  const all=Object.values(boxes).concat(heads);
+  const all=Object.values(boxes).concat(heads);segs=[];const grow=(i,b)=>{if(i==null)return;const o=segs[i]||(segs[i]={x0:1e9,y0:1e9,x1:-1e9,y1:-1e9});o.x0=Math.min(o.x0,b.x);o.y0=Math.min(o.y0,b.y);o.x1=Math.max(o.x1,b.x+b.w);o.y1=Math.max(o.y1,b.y+b.h)};Object.keys(boxes).forEach(id=>grow(segOf[id],boxes[id]));heads.forEach(h=>grow(h.s,h));
   bounds=all.length?all.reduce((a,b)=>({x0:Math.min(a.x0,b.x),y0:Math.min(a.y0,b.y),x1:Math.max(a.x1,b.x+b.w),y1:Math.max(a.y1,b.y+b.h)}),{x0:1e9,y0:1e9,x1:-1e9,y1:-1e9}):null;
   const me=$('#mapEmpty');me.hidden=!empty||!live;me.querySelector('p').textContent=tmode==='family'&&Object.keys(S.chars).length?'No family links yet. Edit a character and set their parents or partners to start a family tree.':'Add characters as you meet them. Give each a group, and choose who they sit under to grow the tree.';
   $('#cap').textContent=(bk!==''?BOOKS[+bk][0]+' · ':'')+(sp.book===''?(bk!==''?'all chapters':'Showing everything'):'story so far: '+(sp.ch===''?'end of '+BOOKS[+sp.book][0]:posLbl(sp)))+(tmode==='family'&&famHidden?` · ${famHidden} without family links not shown`:'');
@@ -801,21 +810,54 @@ function blob(cx,cy,r,seed,n=9){let s=seed;const rnd=()=>{s=(s*9301+49297)%23328
 const WORLD=(()=>{const coast=[[0,0],[592,-160],[598,0],[636,36],[624,86],[662,116],[640,150],[612,172],[634,204],[612,236],[652,262],[614,292],[572,302],[588,332],[560,362],[578,402],[542,432],[556,462],[512,480],[472,498],[502,522],[522,562],[494,604],[516,644],[482,690],[500,760],[486,960],[0,760]];
   const cpath=catmull(coast.slice(1,-1),false);const landPath=`M-2000,-2000 L592,-2000 L592,-160 ${cpath.replace(/^M[^C]+/,'')} L486,2760 L-2000,2760 Z`;
   const isl=[[806,74,26,7],[868,122,22,11],[822,170,18,5],[904,196,20,3],[760,140,12,13],[592,560,16,17],[634,592,18,19],[606,632,14,23],[664,622,12,29],[556,606,10,31],[716,664,11,37]];
-  let mt='';let s=7;const rnd=()=>{s=(s*9301+49297)%233280;return s/233280};for(let y=96;y<330;y+=26)for(let x=150;x<392;x+=30){const jx=x+rnd()*14-7+(y/26%2)*14,jy=y+rnd()*10-5;if(jx>400-(y-96)*.1)continue;const h=7+rnd()*6;mt+=`M${(jx-h).toFixed(1)},${(jy+h*.6).toFixed(1)} L${jx.toFixed(1)},${(jy-h*.7).toFixed(1)} L${(jx+h).toFixed(1)},${(jy+h*.6).toFixed(1)} `}
-  let tr='';s=3;for(let i=0;i<70;i++){const x=330+rnd()*150,y=470+rnd()*60;if(x>470&&y<500)continue;tr+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(2.2+rnd()*2).toFixed(1)}"/>`}
-  const lbl=(x,y,t,c)=>`<text x="${x}" y="${y}" class="${c}">${t}</text>`;
-  return `<defs><pattern id="waves" width="46" height="26" patternUnits="userSpaceOnUse"><path d="M2 14q5-5 10 0t10 0" class="wv"/><path d="M25 3q5-5 10 0t10 0" class="wv"/></pattern></defs>
-  <rect x="-2000" y="-2000" width="5000" height="5000" class="sea"/><rect x="-2000" y="-2000" width="5000" height="5000" fill="url(#waves)"/>
-  <path d="${landPath}" class="land"/>${isl.map(([x,y,r,sd])=>`<path d="${blob(x,y,r,sd)}" class="land"/>`).join('')}
-  <path d="${cpath}" class="coast"/>${isl.map(([x,y,r,sd])=>`<path d="${blob(x,y,r,sd)}" class="coast"/>`).join('')}
-  <path d="${mt}" class="mts"/><g class="trees">${tr}</g>
-  <path d="M430,262 C455,240 478,214 506,206 C548,194 580,186 612,172" class="river"/><ellipse cx="424" cy="266" rx="22" ry="11" class="lake"/>
-  <path d="M300,522 C340,512 380,500 420,510 C440,515 458,505 472,498" class="river"/>
+  const islP=isl.map(([x,y,r,sd])=>blob(x,y,r,sd));let s=7;const rnd=()=>{s=(s*9301+49297)%233280;return s/233280},f=n=>n.toFixed(1);
+  // mountains: lit and shaded faces, snow on the tall ones, drawn back to front
+  const peaks=[];for(let y=96;y<330;y+=24)for(let x=(y<250?40:120);x<392;x+=27){const jx=x+rnd()*14-7+(y/24%2)*13,jy=y+rnd()*10-5;if(jx>400-(y-96)*.1)continue;if(jx<(y<250?40:120)+46&&rnd()<.45)continue;peaks.push([jx,jy,7+rnd()*7])}
+  peaks.sort((a,b)=>a[1]-b[1]);let MT='';peaks.forEach(([x,y,h])=>{const w=h*1.2,top=y-h,base=y+h*.55,mid=x+h*.22;
+    MT+=`<path d="M${f(x-w)},${f(base)} L${f(x)},${f(top)} L${f(mid)},${f(base)}Z" class="mL"/><path d="M${f(x)},${f(top)} L${f(x+w)},${f(base)} L${f(mid)},${f(base)}Z" class="mR"/>`;
+    if(h>10.5)MT+=`<path d="M${f(x-h*.34)},${f(top+h*.44)} L${f(x)},${f(top)} L${f(x+h*.36)},${f(top+h*.42)} L${f(x+h*.12)},${f(top+h*.3)} L${f(x-h*.08)},${f(top+h*.4)}Z" class="mS"/>`;
+    MT+=`<path d="M${f(x-w)},${f(base)} L${f(x)},${f(top)} L${f(x+w)},${f(base)}" class="mO"/>`});
+  // foothill pines
+  let PN='';s=11;const pines=[];for(let i=0;i<46;i++){const y=110+rnd()*210,x=392-(y-96)*.1+rnd()*34;pines.push([x,y,4+rnd()*2.5])}for(let i=0;i<22;i++){pines.push([150+rnd()*230,330+rnd()*40,4+rnd()*2])}
+  pines.sort((a,b)=>a[1]-b[1]).forEach(([x,y,h])=>{PN+=`<path d="M${f(x-h*.75)},${f(y+h*.5)} L${f(x)},${f(y-h*1.3)} L${f(x+h*.75)},${f(y+h*.5)}Z" class="pt${rnd()<.5?'':' b'}"/>`});
+  // broadleaf woods: Rain Wilds swamp forest and a wood in Tilth
+  let TR='';const woods=[];s=3;for(let i=0;i<150;i++){const x=322+rnd()*168,y=462+rnd()*74;if(x>472&&y<498)continue;if(Math.abs(y-(522-(x-300)*.13))<5)continue;woods.push([x,y,2.6+rnd()*2.4,i%3])}
+  s=37;for(let i=0;i<70;i++){const x=150+rnd()*170,y=600+rnd()*90;woods.push([x,y,2.4+rnd()*2.2,i%3])}s=19;for(let i=0;i<38;i++){const a=rnd()*Math.PI*2,r=Math.sqrt(rnd());woods.push([462+Math.cos(a)*r*34,178+Math.sin(a)*r*20,2.4+rnd()*2,i%3])}
+  woods.sort((a,b)=>a[1]-b[1]).forEach(([x,y,r,c])=>{TR+=`<circle cx="${f(x+r*.35)}" cy="${f(y+r*.45)}" r="${f(r)}" class="tS"/><circle cx="${f(x)}" cy="${f(y)}" r="${f(r)}" class="t${c}"/>`});
+  // marsh tufts in the Rain Wilds, dry grass in Chalced, rolling hills in the Duchies
+  let MS='',GR='',HL='';s=5;for(let i=0;i<40;i++){const x=310+rnd()*170,y=505+rnd()*40;MS+=`M${f(x-3)},${f(y)} h6 M${f(x-1.5)},${f(y+2.6)} h4 `}
+  s=23;for(let i=0;i<44;i++){const x=432+rnd()*120,y=350+rnd()*100;if(x>545-(y-340)*.2)continue;GR+=`M${f(x-3)},${f(y)} q1.5,-4 3,0 q1.5,-4 3,0 `}
+  s=29;const hills=[];for(let i=0;i<22;i++){const x=430+rnd()*140,y=36+rnd()*62;if(x<580)hills.push([x,y])}for(let i=0;i<26;i++){const x=20+rnd()*120,y=380+rnd()*200;hills.push([x,y])}hills.sort((a,b)=>a[1]-b[1]).forEach(([x,y])=>{HL+=`<path d="M${f(x-10)},${f(y)} C${f(x-6)},${f(y-9)} ${f(x+6)},${f(y-9)} ${f(x+10)},${f(y)}Z" class="hf"/><path d="M${f(x+1)},${f(y-6.6)} C${f(x+6)},${f(y-5.6)} ${f(x+8.5)},${f(y-3)} ${f(x+10)},${f(y)} L${f(x+3)},${f(y)}Z" class="hs"/><path d="M${f(x-10)},${f(y)} C${f(x-6)},${f(y-9)} ${f(x+6)},${f(y-9)} ${f(x+10)},${f(y)}" class="hl"/>`})
+  // compass lines across the sea
+  let RL='';for(let i=0;i<16;i++){const a=i/16*Math.PI*2;RL+=`M900,640 L${f(900+Math.cos(a)*900)},${f(640+Math.sin(a)*900)} `}
+  const lbl=(x,y,t,c)=>`<text x="${x}" y="${y}" class="${c}">${t}</text>`,shore=d=>`<path d="${d}" class="sh1"/><path d="${d}" class="sh2"/><path d="${d}" class="sh3"/>`;
+  const biome=(id,c,o)=>`<radialGradient id="${id}"><stop offset="0" stop-color="${c}" stop-opacity="${o}"/><stop offset=".6" stop-color="${c}" stop-opacity="${o*.6}"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient>`;
+  return `<defs><linearGradient id="seaG" gradientUnits="userSpaceOnUse" x1="560" y1="0" x2="1180" y2="300"><stop offset="0" stop-color="#cfe2df"/><stop offset=".55" stop-color="#b3d0cf"/><stop offset="1" stop-color="#93b8bd"/></linearGradient>
+  <pattern id="waves" width="64" height="40" patternUnits="userSpaceOnUse"><path d="M4 14q5-4 10 0t10 0" class="wv"/><path d="M36 33q5-4 10 0t10 0" class="wv"/></pattern>
+  ${biome('bG','#b9cf9a',.75)}${biome('bD','#c9d6a8',.6)}${biome('bM','#cdbb98',.7)}${biome('bS','#e7cd95',.65)}${biome('bR','#8fb07c',.7)}${biome('bW','#a8c08a',.5)}
+  <clipPath id="landC"><path d="${landPath}"/>${islP.map(d=>`<path d="${d}"/>`).join('')}</clipPath>
+  <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.2"/></filter></defs>
+  <rect x="-2000" y="-2000" width="5000" height="5000" fill="url(#seaG)"/><path d="${RL}" class="rl"/><rect x="-2000" y="-2000" width="5000" height="5000" fill="url(#waves)"/>
+  ${shore(cpath)}${islP.map(d=>shore(d).replace(/class="sh/g,'class="i sh')).join('')}
+  <path d="${landPath}" class="land"/>${islP.map(d=>`<path d="${d}" class="land"/>`).join('')}
+  <g clip-path="url(#landC)"><ellipse cx="520" cy="150" rx="190" ry="200" fill="url(#bG)"/><ellipse cx="480" cy="40" rx="160" ry="90" fill="url(#bD)"/><ellipse cx="260" cy="215" rx="230" ry="190" fill="url(#bM)"/><ellipse cx="500" cy="410" rx="200" ry="120" fill="url(#bS)"/><ellipse cx="400" cy="512" rx="170" ry="75" fill="url(#bR)"/><ellipse cx="300" cy="660" rx="260" ry="130" fill="url(#bW)"/><ellipse cx="60" cy="470" rx="160" ry="150" fill="url(#bD)"/><ellipse cx="120" cy="200" rx="160" ry="140" fill="url(#bM)"/><ellipse cx="840" cy="130" rx="130" ry="110" fill="url(#bD)"/><ellipse cx="630" cy="610" rx="120" ry="80" fill="url(#bS)"/>
+    <path d="${cpath}" class="edge"/>${islP.map(d=>`<path d="${d}" class="edge i"/>`).join('')}</g>
+  <path d="${cpath}" class="coast"/>${islP.map(d=>`<path d="${d}" class="coast"/>`).join('')}
+  ${HL}
+  <path d="${GR}" class="gr"/>
+  <path d="M430,262 C455,240 478,214 506,206 C548,194 580,186 612,172" class="rv1"/><path d="M430,262 C455,240 478,214 506,206 C548,194 580,186 612,172" class="rv2"/><ellipse cx="424" cy="266" rx="22" ry="11" class="lake"/><ellipse cx="420" cy="264" rx="12" ry="5" class="lakeH"/>
+  <path d="M300,522 C340,512 380,500 420,510 C440,515 458,505 472,498" class="rv1 w"/><path d="M300,522 C340,512 380,500 420,510 C440,515 458,505 472,498" class="rv2 w"/>
+  <path d="${MS}" class="ms"/><g>${TR}</g><g>${PN}</g><g>${MT}</g>
   <path d="M404,30 C398,120 414,220 420,330" class="border"/><path d="M420,330 C470,322 530,318 582,322" class="border"/><path d="M430,452 C470,448 510,452 548,458" class="border"/>
-  ${lbl(505,124,'Six Duchies','rg')}${lbl(250,212,'Mountain Kingdom','rg')}${lbl(470,392,'Chalced','rg')}${lbl(366,552,'Rain Wilds','rg sm')}${lbl(858,40,'Out Islands','rg sm')}${lbl(640,688,'Pirate Isles','rg sm')}${lbl(410,736,'toward Jamaillia','rg sm')}
-  ${lbl(546,170,'Buck','dc')}${lbl(520,296,'Shoaks','dc')}${lbl(470,150,'Tilth','dc')}${lbl(468,292,'Farrow','dc')}
-  ${lbl(760,330,'the sea','seal')}
-  <g class="rose" transform="translate(900,640)"><circle r="34" class="rc"/><path d="M0,-30 L6,0 L0,30 L-6,0Z" class="rs"/><path d="M-30,0 L0,-6 L30,0 L0,6Z" class="rs2"/><text y="-38" text-anchor="middle" class="rn">N</text></g>`})();
+  ${lbl(505,124,'SIX DUCHIES','rg')}${lbl(258,212,'MOUNTAIN KINGDOM','rg')}${lbl(470,392,'CHALCED','rg')}${lbl(366,556,'RAIN WILDS','rg sm')}${lbl(858,40,'OUT ISLANDS','rg sm')}${lbl(640,692,'PIRATE ISLES','rg sm')}${lbl(410,736,'toward Jamaillia','rg it')}
+  ${lbl(546,170,'Buck','dc')}${lbl(520,296,'Shoaks','dc')}${lbl(470,146,'Tilth','dc')}${lbl(468,292,'Farrow','dc')}
+  ${lbl(770,330,'the sea','seal')}
+  <g class="rose" transform="translate(900,640)"><circle r="40" class="rc"/><circle r="31" class="rc2"/><path d="M0,-36 L6,0 L0,36 L-6,0Z" class="rs"/><path d="M0,-36 L6,0 L0,0Z M0,36 L-6,0 L0,0Z" class="rsD"/><path d="M-36,0 L0,-6 L36,0 L0,6Z" class="rs2"/><path d="M-22,-22 L3,-3 L22,22 L-3,3Z" class="rs3"/><path d="M22,-22 L3,3 L-22,22 L-3,-3Z" class="rs3"/><circle r="3" class="rc3"/><text y="-46" text-anchor="middle" class="rn">N</text></g>`})();
+(function paper(){try{const n=512,cv=document.createElement('canvas');cv.width=cv.height=n;const c=cv.getContext('2d');let q=41;const r=()=>{q=(q*9301+49297)%233280;return q/233280};
+  for(let i=0;i<70;i++){const x=r()*n,y=r()*n,rad=30+r()*120,a=.03+r()*.05;for(const dx of[-n,0,n])for(const dy of[-n,0,n]){const g=c.createRadialGradient(x+dx,y+dy,0,x+dx,y+dy,rad);g.addColorStop(0,`rgba(120,95,55,${a})`);g.addColorStop(1,'rgba(120,95,55,0)');c.fillStyle=g;c.fillRect(x+dx-rad,y+dy-rad,rad*2,rad*2)}}
+  const im=c.getImageData(0,0,n,n),d=im.data;for(let i=0;i<d.length;i+=4){const v=(r()-.5)*34;d[i]=Math.max(0,Math.min(255,(d[i]||255)+v));d[i+1]=Math.max(0,Math.min(255,(d[i+1]||255)+v));d[i+2]=Math.max(0,Math.min(255,(d[i+2]||255)+v));d[i+3]=Math.max(d[i+3],22+r()*28)}c.putImageData(im,0,0);
+  for(let i=0;i<260;i++){c.strokeStyle=`rgba(110,85,50,${.04+r()*.06})`;c.lineWidth=.6;c.beginPath();const x=r()*n,y=r()*n,a=r()*Math.PI;c.moveTo(x,y);c.lineTo(x+Math.cos(a)*(4+r()*10),y+Math.sin(a)*(4+r()*10));c.stroke()}
+  document.documentElement.style.setProperty('--paper',`url(${cv.toDataURL('image/png')})`)}catch(e){}})();
 function renderWorld(){const t=scrub(),el=$('#world');const places=Object.values(S.codex).filter(e=>kindOf(e)==='place'&&seen(e));const placed=places.filter(e=>e.map&&isFinite(e.map.x)),un=places.filter(e=>!e.map&&!e.region);
   el.setAttribute('viewBox',`${wv.x} ${wv.y} ${wv.w} ${wv.h}`);
   el.innerHTML=WORLD+placed.map(e=>`<g class="pin${wEdit?' ed':''}" data-pin="${esc(e.id)}" transform="translate(${e.map.x},${e.map.y})"><circle r="11" class="ph"/><circle r="5.5" class="pd"/><text x="9" y="-8" class="pl">${esc(e.name)}</text></g>`).join('');
@@ -868,22 +910,38 @@ async function embedFonts(){if(fontCss!=null)return fontCss;try{const link=docum
   for(const u of urls){const b=await (await fetch(u)).blob();const d=await new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result);f.readAsDataURL(b)});out=out.split(u).join(d)}fontCss=out}catch(e){fontCss=''}return fontCss}
 const toDataURL=async u=>{try{const b=await (await fetch(u,{mode:'cors'})).blob();return await new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result);f.readAsDataURL(b)})}catch(e){return null}};
 const loadImg=src=>new Promise((res,rej)=>{const i=new Image();i.crossOrigin='anonymous';i.onload=()=>res(i);i.onerror=rej;i.src=src});
-async function exportTree(scale,bg,caption){if(!bounds){status('Nothing to export yet.');return}status('Preparing image…');
-  const pad=48,cap=caption?70:0,{x0,y0,x1,y1}=bounds,w=x1-x0+pad*2,h=y1-y0+pad*2+cap;
-  const clone2=svg.cloneNode(true);clone2.querySelector('rect[fill="url(#gr)"]')?.remove();const vpG=clone2.querySelector('#vp');vpG.setAttribute('transform',`translate(${pad-x0},${pad-y0+cap})`);
-  clone2.setAttribute('xmlns','http://www.w3.org/2000/svg');clone2.setAttribute('width',w);clone2.setAttribute('height',h);clone2.setAttribute('viewBox',`0 0 ${w} ${h}`);clone2.removeAttribute('style');clone2.removeAttribute('class');
+function packSegs(list,A,trans){const T=trans?list.map(o=>({i:o.i,w:o.h,h:o.w})):list,GM=trans?40:70,GC=trans?110:90;
+  const pack=Wt=>{let x=0,y=0,rowH=0,mw=0;const pos=[];T.forEach(o=>{if(x>0&&x+o.w>Wt){y+=rowH+GC;x=0;rowH=0}pos.push({i:o.i,x,y});x+=o.w+GM;rowH=Math.max(rowH,o.h);mw=Math.max(mw,x-GM)});return{pos,w:mw,h:y+rowH}};
+  const mx=Math.max(...T.map(o=>o.w)),tot=T.reduce((a,o)=>a+o.w+GM,0),area=T.reduce((a,o)=>a+o.w*o.h,0);let best=null;
+  for(let k=0;k<=120;k++){const r=pack(mx+(tot-mx)*k/120),ar=trans?r.h/r.w:r.w/r.h,sc=Math.abs(Math.log(ar/A))+(1-area/(r.w*r.h))*.5;if(!best||sc<best.sc)best=Object.assign(r,{sc})}
+  return trans?{pos:best.pos.map(p=>({i:p.i,x:p.y,y:p.x})),w:best.h,h:best.w}:best}
+async function exportTree(scale,bg,caption,shape){if(!bounds){status('Nothing to export yet.');return}status('Preparing image…');
+  const NS='http://www.w3.org/2000/svg',pad=56,cap=caption?78:0,clone2=svg.cloneNode(true);clone2.querySelector('rect[fill="url(#gr)"]')?.remove();const vpG=clone2.querySelector('#vp');
+  const A={'16x9':16/9,'4x5':4/5,'page':1/1.414,'pageL':1.414}[shape];let cw,ch;
+  if(shape==='screen'){const r=svg.getBoundingClientRect(),x0=-vp.x/vp.k,y0=-vp.y/vp.k;cw=r.width/vp.k;ch=r.height/vp.k;vpG.setAttribute('transform',`translate(${-x0},${-y0})`)}
+  else if(A&&segs.filter(Boolean).length>1){[...vpG.children].forEach(el=>{if(!el.hasAttribute('data-s')||el.getAttribute('data-s')==='')el.remove()});
+    const list=segs.map((b,i)=>b&&{i,w:b.x1-b.x0,h:b.y1-b.y0}).filter(Boolean),P=packSegs(list,A,tmode!=='family'&&across());
+    P.pos.forEach(p=>{const b=segs[p.i],g=document.createElementNS(NS,'g');g.setAttribute('transform',`translate(${p.x-b.x0},${p.y-b.y0})`);vpG.querySelectorAll(`[data-s="${p.i}"]`).forEach(el=>g.appendChild(el));vpG.appendChild(g)});
+    vpG.removeAttribute('transform');cw=P.w;ch=P.h}
+  else{const{x0,y0,x1,y1}=bounds;cw=x1-x0;ch=y1-y0;vpG.setAttribute('transform',`translate(${-x0},${-y0})`)}
+  let w=cw+pad*2,h=ch+pad*2+cap,ox=pad,oy=pad+cap;if(A){if(w/h<A){const nw=h*A;ox+=(nw-w)/2;w=nw}else{const nh=w/A;oy+=(nh-h)/2;h=nh}}
+  const wrap=document.createElementNS(NS,'g');wrap.setAttribute('transform',`translate(${ox},${oy})`);vpG.parentNode.insertBefore(wrap,vpG);wrap.appendChild(vpG);
+  clone2.setAttribute('xmlns',NS);clone2.setAttribute('width',w);clone2.setAttribute('height',h);clone2.setAttribute('viewBox',`0 0 ${w} ${h}`);clone2.removeAttribute('style');clone2.removeAttribute('class');
   for(const im of clone2.querySelectorAll('image')){const u=im.getAttribute('href');if(u&&!u.startsWith('data:')){const d=await toDataURL(u);if(d)im.setAttribute('href',d);else im.remove()}}
   const css=[...document.querySelectorAll('style')].map(s=>s.textContent).join('\n'),fonts=await embedFonts();
-  const st=document.createElementNS('http://www.w3.org/2000/svg','style');st.textContent=fonts+'\n'+css;clone2.insertBefore(st,clone2.firstChild);
-  if(bg!=='none'){const r=document.createElementNS('http://www.w3.org/2000/svg','rect');r.setAttribute('width',w);r.setAttribute('height',h);r.setAttribute('fill',bg==='white'?'#ffffff':'#f6f5f1');clone2.insertBefore(r,st.nextSibling)}
-  if(caption){const tx=document.createElementNS('http://www.w3.org/2000/svg','text');tx.setAttribute('x',pad);tx.setAttribute('y',pad+18);tx.setAttribute('style','font:600 24px Fraunces,Georgia,serif;fill:#1c2430');tx.textContent=$('#cap').textContent;clone2.appendChild(tx)}
+  const st=document.createElementNS(NS,'style');st.textContent=fonts+'\n'+css;clone2.insertBefore(st,clone2.firstChild);
+  if(bg!=='none'){const r=document.createElementNS(NS,'rect');r.setAttribute('width',w);r.setAttribute('height',h);r.setAttribute('fill',bg==='white'?'#ffffff':'#f6f5f1');clone2.insertBefore(r,st.nextSibling)}
+  if(caption){const tx=document.createElementNS(NS,'text');tx.setAttribute('x',ox);tx.setAttribute('y',oy-cap+26);tx.setAttribute('style','font:600 26px Fraunces,Georgia,serif;fill:#1c2430');tx.textContent=$('#cap').textContent;clone2.appendChild(tx)}
+  const k=Math.min(scale,16000/Math.max(w,h),Math.sqrt(120e6/(w*h)));
   const data=new XMLSerializer().serializeToString(clone2),url=URL.createObjectURL(new Blob([data],{type:'image/svg+xml'}));
-  try{const img=await loadImg(url),cv=document.createElement('canvas');cv.width=Math.round(w*scale);cv.height=Math.round(h*scale);const c=cv.getContext('2d');c.scale(scale,scale);c.drawImage(img,0,0,w,h);
-    cv.toBlob(b=>{if(b){downloadBlob(b,'elderlings-tree.png');status('Image saved.')}else status('The image was too large. Try a smaller scale.')},'image/png')}catch(e){status('Could not make the image.')}finally{URL.revokeObjectURL(url)}}
-function openExport(){openM(`<form class="f"><h2>Export the tree</h2><p class="help">Exports exactly what the tree shows now, at full quality: current filters, story point, selection and view.</p>
+  try{const img=await loadImg(url),cv=document.createElement('canvas');cv.width=Math.round(w*k);cv.height=Math.round(h*k);const c=cv.getContext('2d');c.scale(k,k);c.drawImage(img,0,0,w,h);
+    window.__lastExport={w:cv.width,h:cv.height};
+    cv.toBlob(b=>{if(b){downloadBlob(b,`elderlings-tree-${shape}.png`);status(`Image saved (${cv.width} × ${cv.height}${k<scale?', reduced to fit':''}).`)}else status('The image was too large. Try a smaller quality.')},'image/png')}catch(e){status('Could not make the image.')}finally{URL.revokeObjectURL(url)}}
+function openExport(){openM(`<form class="f"><h2>Export the tree</h2><p class="help">Uses the current filters, story point and selection. For a fixed shape, the tree's groups are rearranged into rows so it fits; relationship lines between groups are left out.</p>
+  <label for="exL">Shape</label><select id="exL" name="l"><option value="16x9" selected>Widescreen 16:9, for video</option><option value="4x5">Portrait 4:5, for social posts</option><option value="page">Poster, portrait (A-size page)</option><option value="pageL">Poster, landscape (A-size page)</option><option value="screen">Just what's on screen now</option><option value="line">Whole tree as it's laid out</option></select>
   <div class="two"><div><label for="exS">Quality</label><select id="exS" name="s"><option value="2">High (2×)</option><option value="3" selected>Very high (3×)</option><option value="4">Maximum (4×)</option></select></div><div><label for="exB">Background</label><select id="exB" name="b"><option value="paper">Warm paper</option><option value="white">White</option><option value="none">Transparent</option></select></div></div>
   <label class="chk"><input type="checkbox" name="c" checked> Include the story-point caption</label>
-  <div class="acts"><button type="button" class="btn" data-act="close">Cancel</button><button class="btn pri">Download PNG</button></div></form>`,async fd=>{closeM();await exportTree(+fd.get('s'),String(fd.get('b')),!!fd.get('c'))})}
+  <div class="acts"><button type="button" class="btn" data-act="close">Cancel</button><button class="btn pri">Download PNG</button></div></form>`,async fd=>{closeM();await exportTree(+fd.get('s'),String(fd.get('b')),!!fd.get('c'),String(fd.get('l')))})}
 function wrapLines(c,text,maxW,maxLines){const words=String(text||'').split(/\s+/),lines=[];let cur='';for(const w of words){const t=cur?cur+' '+w:w;if(c.measureText(t).width>maxW&&cur){lines.push(cur);cur=w;if(lines.length===maxLines)break}else cur=t}if(lines.length<maxLines&&cur)lines.push(cur);if(lines.length===maxLines&&words.join(' ').length>lines.join(' ').length)lines[maxLines-1]=lines[maxLines-1].replace(/\s*\S*$/,'')+'…';return lines}
 function rr(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
 function drawFramed(c,img,im,x,y,bw,bh){const f=frOf(im),iw=img.naturalWidth,ih=img.naturalHeight,s=Math.max(bw/iw,bh/ih);let dw=iw*s,dh=ih*s,dx=(bw-dw)*f.fx/100,dy=(bh-dh)*f.fy/100;const ox=bw*f.fx/100,oy=bh*f.fy/100;dx=ox+(dx-ox)*f.z;dy=oy+(dy-oy)*f.z;dw*=f.z;dh*=f.z;c.drawImage(img,x+dx,y+dy,dw,dh)}
