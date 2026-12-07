@@ -110,6 +110,28 @@ body.clean .pb{opacity:.25;transition:opacity .2s}body.clean .pb:hover{opacity:1
 .crw{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.crp{border:0;background:none;padding:0;cursor:pointer;width:96px;text-align:left}.crp .frame{width:96px;height:120px;border-radius:12px}.crp small{display:block;font-size:12px;color:var(--mut);margin-top:4px;line-height:1.3}
 
 </style>
+<style>
+.subnav{display:inline-flex;gap:4px;background:#ece9e1;border-radius:999px;padding:4px;margin:16px max(3vw,14px) 0;flex-wrap:wrap}.subnav button{border:0;background:none;border-radius:999px;padding:8px 16px;font:600 14px "Plus Jakarta Sans",sans-serif;color:var(--mut);cursor:pointer;min-height:36px}.subnav button[aria-selected=true]{background:var(--pan);color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.vizhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:6px 0 12px}.vizhead h3{font:600 26px Fraunces,Georgia,serif;margin:0}.vizhead .help{margin:0;flex:1 1 300px}.vizhead select{border:1px solid var(--line);border-radius:999px;padding:6px 12px;min-height:38px;font-size:15px;background:var(--pan)}
+.vizbox{overflow-x:auto;background:#f6f3ec;border:1px solid var(--line);border-radius:18px;padding:6px 0;-webkit-overflow-scrolling:touch}.vizbox svg{display:block;max-width:none}
+.mleg{display:flex;flex-wrap:wrap;gap:6px 12px;width:100%;font-size:12.5px;color:var(--mut)}.mleg span{display:inline-flex;align-items:center;gap:5px}.mleg i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.rline{fill:none;stroke:#2a2620;stroke-width:1.6;stroke-linejoin:round}.rbase{stroke:#2a2620;stroke-width:.6;opacity:.35}.rbook{font:600 15px Fraunces,Georgia,serif;fill:#2a2620}.rpk{fill:#2a2620;stroke:#f6f3ec;stroke-width:2}.rpk.on{fill:#c8453b}.rlab{font:600 11.5px "Plus Jakarta Sans",sans-serif;fill:#2a2620;text-anchor:middle;paint-order:stroke;stroke:#f6f3ec;stroke-width:3px}.rhit{fill:transparent;cursor:pointer}.rhit:hover{fill:rgba(255,255,255,.18)}
+.vcard{background:var(--pan);border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin-top:12px;max-width:640px}.vcard h4{font:600 19px Fraunces,Georgia,serif;margin:8px 0 4px}.vcard p{margin:4px 0}.vcard .kp{justify-self:start}
+.thr{fill:none;stroke-linecap:round}.vnode{stroke:#fff;stroke-width:2.2}.vname{font:700 13px "Plus Jakarta Sans",sans-serif}.vname.sm{font-size:11.5px;opacity:.85}.vsurf{fill:none;stroke:#7fa9c4;stroke-width:1.4}.vsl{font:italic 12px Fraunces,Georgia,serif;fill:#4f7a95}.vno{font:700 12px "Plus Jakarta Sans",sans-serif;fill:var(--acc)}.vtt{font:500 11.5px "Plus Jakarta Sans",sans-serif;fill:#3b4452}.vtick{stroke:#cfc8b8;stroke-dasharray:2 4}.vch{cursor:pointer}
+.vbook{margin-bottom:22px}.vbook h4{font:600 20px Fraunces,Georgia,serif;margin:0 0 8px}.vbook h4 small{font:500 13px "Plus Jakarta Sans",sans-serif;color:var(--mut);margin-left:10px}
+.share{display:flex;height:10px;border-radius:999px;overflow:hidden;margin:12px 0 8px;max-width:640px}.sharel{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.sharel i{width:10px;height:10px;border-radius:50%;display:inline-block;margin-right:6px}.sharel small{color:var(--mut);margin-left:6px}
+.rbk{stroke:#cfc8b8;stroke-dasharray:3 5}.rbkt{font:700 11px "Plus Jakarta Sans",sans-serif;fill:var(--mut)}.rstr{fill:none;stroke-width:4;stroke-linecap:round}.rtie{stroke:#2a2620;stroke-width:1;opacity:.25;stroke-dasharray:2 3}.rlbl{font:600 12px "Plus Jakarta Sans",sans-serif;fill:#2a2620;paint-order:stroke;stroke:#f6f3ec;stroke-width:3px}.rch{font:600 10.5px "Plus Jakarta Sans",sans-serif;fill:var(--mut)}.rname{font:700 14px "Plus Jakarta Sans",sans-serif}.rkey{font:italic 12px Fraunces,Georgia,serif;fill:var(--mut)}.rnode{cursor:pointer}.rnode.on .rlbl{fill:#c8453b}.rnode:hover .rtie{opacity:.7}
+.hbk{font:700 11px "Plus Jakarta Sans",sans-serif;fill:var(--mut)}.hrow{font:600 12.5px "Plus Jakarta Sans",sans-serif;fill:#2a2620;cursor:pointer}.hrow:hover{fill:var(--acc)}.hc{cursor:pointer}.hc.z{fill:#e9e4d8;cursor:default}.htot{fill:#b9ad94}
+.bar.inl{padding:0 0 10px}.lnnote{margin:0 0 14px}.lng h4{font:600 17px Fraunces,Georgia,serif;margin:18px 0 8px}.ln{background:var(--pan);border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin-bottom:10px;max-width:820px}
+.ln blockquote{margin:0;font:italic 17px/1.5 Fraunces,Georgia,serif;border-left:3px solid var(--acc);padding-left:14px}.ln .gist{margin:0;font:italic 16px/1.5 Fraunces,Georgia,serif;color:#3b4452}.para{display:inline-block;font-size:11px;font-weight:700;color:#8a7a5a;background:#f1ead9;border-radius:999px;padding:2px 8px;margin-top:6px}
+.lnm{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px}.lk{font-size:12px;font-weight:700;color:var(--acc)}.lby{font-size:11px;font-weight:700;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:2px 8px}.lby.me{color:#8a5fb0;border-color:#d8cdee}.ln .why{margin:8px 0 0;font-size:14.5px;color:#2d3542}.ln .acts{margin-top:8px}
+.tagpick{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13.5px}
+.rbookh{margin:6px 0 16px}.rbookh h3{font:600 22px Fraunces,Georgia,serif;margin:0 0 6px}.rtitles{margin:-4px 0 14px}.pitch{font:italic 16px Fraunces,Georgia,serif;margin:0 0 8px}.tchips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.tchips small{color:var(--mut);margin-right:4px}.tchip{border:1px solid #e3d8be;background:#faf5e8;border-radius:999px;padding:5px 12px;font:600 13px "Plus Jakarta Sans",sans-serif;cursor:pointer;min-height:32px}.tchip:hover{border-color:var(--acc)}
+.rc{background:var(--pan);border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin-bottom:10px;max-width:820px}.rc header{display:flex;gap:10px;align-items:baseline}.rc header b{flex:1;font:600 17px Fraunces,Georgia,serif}.rc header small{color:var(--mut)}.rc .no{font-size:12.5px;font-weight:700;color:var(--acc)}.rc .hook{font-weight:700;margin:8px 0 4px}.rc p{margin:4px 0;line-height:1.55}
+.cpy{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600;cursor:pointer;margin-left:8px;min-height:28px}
+ol.rules{margin:4px 0 8px;padding-left:22px}ol.rules li{margin:5px 0;line-height:1.5}.lnk.sm{font-size:12px;color:var(--mut)}.rulesall{grid-column:1/-1;columns:2 380px;column-gap:28px}.rulesall section{break-inside:avoid;margin-bottom:16px}.rulesall h4{font:600 18px Fraunces,Georgia,serif;margin:0 0 4px}
+@media(max-width:600px){.subnav{margin:12px 12px 0}.subnav button{padding:7px 12px;font-size:13px}.vizhead h3{font-size:22px}}
+</style>
 </head>
 <body>
 
@@ -249,16 +271,20 @@ body.clean .stage{height:100dvh;margin:0;border:0;border-radius:0}
   <div class="wstage"><svg id="world" role="img" aria-label="Map of the Realm of the Elderlings"></svg><span class="wnote">Original fan-drawn map · places are approximate</span><div class="wbar"><div class="wun" id="wUn"></div></div></div>
 </section>
 <section class="view" id="v-timeline" hidden>
+  <div id="tlNav"></div>
   <div class="bar tlf"><select id="tlC" aria-label="Character"></select><label><input type="checkbox" id="tlA" checked> First appearances</label><label><input type="checkbox" id="tlG" checked> Changes</label><label><input type="checkbox" id="tlL"> Connections</label><label><input type="checkbox" id="tlX" checked> Encyclopedia</label></div>
   <div class="wrap" id="tlList"></div>
+  <div class="wrap" id="tlViz" hidden></div>
 </section>
 <section class="view" id="v-codex" hidden>
-  <div class="bar"><input id="xQ" type="search" placeholder="Search the encyclopedia" aria-label="Search the encyclopedia"><select id="xK" aria-label="Kind"><option value="">All kinds</option><option value="place">Places</option><option value="people">Peoples &amp; cultures</option><option value="magic">Magic</option><option value="ship">Ships</option><option value="creature">Creatures</option><option value="object">Objects</option><option value="event">Events</option><option value="concept">Concepts</option></select><select id="xS" aria-label="Sort"><option value="name">A to Z</option><option value="first">First appearance</option><option value="kind">Kind</option></select><button class="btn pri" data-edit data-act="cxNew">+ Entry</button><small id="xCount"></small></div>
+  <div class="bar"><input id="xQ" type="search" placeholder="Search the encyclopedia" aria-label="Search the encyclopedia"><select id="xK" aria-label="Kind"><option value="">All kinds</option><option value="place">Places</option><option value="people">Peoples &amp; cultures</option><option value="magic">Magic</option><option value="ship">Ships</option><option value="creature">Creatures</option><option value="object">Objects</option><option value="event">Events</option><option value="concept">Concepts</option><option value="rules">Rules of magic</option></select><select id="xS" aria-label="Sort"><option value="name">A to Z</option><option value="first">First appearance</option><option value="kind">Kind</option></select><button class="btn pri" data-edit data-act="cxNew">+ Entry</button><small id="xCount"></small></div>
   <div class="wrap"><div class="grid" id="xGrid"></div></div>
 </section>
 <section class="view" id="v-dives" hidden>
+  <div id="dvNav"></div>
   <div class="bar"><input id="dvQ" type="search" placeholder="Search the dives" aria-label="Search the dives"><select id="dvS" aria-label="Show"><option value="">Series, books and chapters</option><option value="series">Series only</option><option value="book">Books only</option><option value="chapter">Chapters only</option></select><select id="dvM" aria-label="Pattern"></select><small id="dvCount"></small></div>
   <div class="wrap" id="dvList"></div>
+  <div class="wrap" id="dvViz" hidden></div>
 </section>
 <section class="view" id="v-credits" hidden>
   <div class="bar" id="crBox"><input id="crQ" type="search" placeholder="Search artists" aria-label="Search artists"><span class="crf" id="crPos"></span><label class="chk" style="display:inline-flex;gap:6px;align-items:center;font-size:14px"><input type="checkbox" id="crM"> Main pictures only</label><button class="btn pri" data-act="crCopy">Copy credits</button><small id="crCount"></small></div>
@@ -307,8 +333,8 @@ footer{display:flex;gap:16px;justify-content:space-between;align-items:center;pa
 const BOOKS=[["Assassin's Apprentice","Farseer"],["Royal Assassin","Farseer"],["Assassin's Quest","Farseer"],["Ship of Magic","Liveship Traders"],["The Mad Ship","Liveship Traders"],["Ship of Destiny","Liveship Traders"],["Fool's Errand","Tawny Man"],["The Golden Fool","Tawny Man"],["Fool's Fate","Tawny Man"],["Dragon Keeper","Rain Wild Chronicles"],["Dragon Haven","Rain Wild Chronicles"],["City of Dragons","Rain Wild Chronicles"],["Blood of Dragons","Rain Wild Chronicles"],["Fool's Assassin","Fitz and the Fool"],["Fool's Quest","Fitz and the Fool"],["Assassin's Fate","Fitz and the Fool"]];
 const REL={family:['Family','#3f78b5'],love:['Romance','#c8457a'],ally:['Friend / ally','#2e8f62'],enemy:['Rival / enemy','#c0392b'],crew:['Crew / service','#b9861f'],bond:['Magic bond','#7c58c8'],mentor:['Mentor','#1c8f9c'],mystery:['Mystery','#808791']};
 const GC=['#3f7d74','#c4643f','#6d63c2','#4f8a4a','#b8892d','#b54f78','#4a74b5','#8a6d4f','#2f8fa0','#a15b8f','#5c7f2e','#c0504d','#556b8a','#9a7b2f'];
-const COLS=['chars','links','chapters','codex','dives'];
-const S={chars:{},links:{},chapters:{},codex:{},dives:{},meta:{}};
+const COLS=['chars','links','chapters','codex','dives','arcs','lines'];
+const S={chars:{},links:{},chapters:{},codex:{},dives:{},arcs:{},lines:{},meta:{}};
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const uid=()=>Math.random().toString(36).slice(2,9)+Date.now().toString(36).slice(-4);
@@ -781,7 +807,7 @@ function renderChapters(){const q=$('#chQ').value.trim().toLowerCase(),fl=$('#ch
 
 /* ---------- encyclopedia ---------- */
 const visSections=e=>(e.sections||[]).filter(s=>posOf(s.at)<=scrub()).sort((a,b)=>posOf(a.at)-posOf(b.at));
-function renderCodex(){const q=$('#xQ').value.trim().toLowerCase(),k=$('#xK').value,so=$('#xS').value,bs=inBookSet();
+function renderCodex(){if($('#xK').value==='rules'){renderRulesList();return}const q=$('#xQ').value.trim().toLowerCase(),k=$('#xK').value,so=$('#xS').value,bs=inBookSet();
   const pool=Object.values(S.codex).filter(e=>!bs||posOf(e.first)<0||String(e.first.book)===bk||Object.values(S.chapters).some(h=>String(h.book)===bk&&(h.codex||[]).includes(e.id)));
   const vis=pool.filter(seen),hid=pool.length-vis.length;
   const list=vis.filter(e=>(!k||kindOf(e)===k)&&(!q||[e.name,e.aka,e.summary,...visSections(e).map(s=>s.heading+' '+s.text)].join(' ').toLowerCase().includes(q)));
@@ -793,7 +819,7 @@ function openCodex(id,aid){const e=S.codex[id];if(!e)return;const k=kindOf(e),se
   const rel=(e.related||[]).map(x=>S.codex[x]).filter(x=>x&&seen(x));const back=Object.values(S.codex).filter(x=>x.id!==id&&seen(x)&&(x.related||[]).includes(id)&&!rel.includes(x));
   openM(`<div class="prof"><div>${artColumn(e,'codex',aid)}</div><div><span class="kp" style="background:${KINDS[k][1]}">${esc(KINDS[k][0])}</span><h2 style="margin-top:8px">${esc(e.name)}</h2>${e.aka?`<p class="aka">${esc(e.aka)}</p>`:''}${posLbl(e.first)?`<p class="meta">First seen ${esc(posLbl(e.first))}</p>`:''}
   ${e.summary?`<p class="lead">${esc(e.summary)}</p>`:''}${secs.map(s=>`<section class="xs"><h4>${esc(s.heading||'Notes')}<small>${posLbl(s.at)?'as of '+esc(posShort(s.at)):''}</small></h4>${String(s.text||'').split(/\n{2,}|\n/).filter(Boolean).map(p=>`<p>${esc(p)}</p>`).join('')}</section>`).join('')}
-  ${later?`<p class="help">${later} more section${later>1?'s':''} unlock${later>1?'':'s'} later in the story.</p>`:''}
+  ${later?`<p class="help">${later} more section${later>1?'s':''} unlock${later>1?'':'s'} later in the story.</p>`:''}${rulesHTML(e)}
   ${(e.chars||[]).some(c=>S.chars[c]&&seen(S.chars[c]))?`<h4>Characters</h4>${chipBtns((e.chars||[]).filter(c=>S.chars[c]&&seen(S.chars[c])))}`:''}
   ${rel.length||back.length?`<h4>Related</h4>${cxChips([...rel,...back].map(x=>x.id))}`:''}
   ${apps.length?`<h4>Appears in</h4><ul>${apps.map(h=>`<li><button class="lnk" data-act="chGo" data-h="${esc(h.id)}">${esc(posLbl(h))}${h.title?': '+esc(h.title):''}</button></li>`).join('')}</ul>`:''}</div></div>
@@ -831,7 +857,7 @@ function renderCredits(){const from=readPosEl('crF'),to=readPosEl('crT'),mainOnl
 const readPosEl=n=>({book:$(`[name="${n}_b"]`)?$(`[name="${n}_b"]`).value:'',ch:$(`[name="${n}_c"]`)?$(`[name="${n}_c"]`).value.trim():''});
 
 /* ---------- timeline ---------- */
-function renderTimeline(){const t=scrub(),bs=inBookSet(),fc=$('#tlC').value,show={ap:$('#tlA').checked,chg:$('#tlG').checked,ln:$('#tlL').checked,cx:$('#tlX').checked};
+function renderTimeline(){if(wrapTimeline())return;const t=scrub(),bs=inBookSet(),fc=$('#tlC').value,show={ap:$('#tlA').checked,chg:$('#tlG').checked,ln:$('#tlL').checked,cx:$('#tlX').checked};
   const cs=$('#tlC'),cur=cs.value;cs.innerHTML='<option value="">Everyone</option>'+allChars().filter(seen).map(c=>`<option value="${esc(c.id)}" ${c.id===cur?'selected':''}>${esc(c.name)}</option>`).join('');
   const ev={};const add=(p,e)=>{const k=posOf(p);if(k<0||k>t)return;if(bs&&String(p.book)!==bk)return;(ev[k]=ev[k]||{p,items:[],ch:null}).items.push(e)};
   Object.values(S.chapters).forEach(h=>{const k=posOf(h);if(k<0||k>t||(bs&&String(h.book)!==bk))return;(ev[k]=ev[k]||{p:h,items:[],ch:null}).ch=h});
@@ -1086,6 +1112,9 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]
   else if(a==='bmAll'){closeM();setMode('all')}
   else if(a==='search')openSearch();
   else if(a==='chGo')goChapter(b.dataset.h);
+  else if(a==='tlMode')setTlMode(b.dataset.m);else if(a==='dvMode')setDvMode(b.dataset.m);else if(a==='moodPick'){moodSel=moodSel===b.dataset.h?null:b.dataset.h;renderMood()}else if(a==='relPick'){relBeat=relBeat===+b.dataset.i?null:+b.dataset.i;renderRel()}
+  else if(a==='lnNew')openLineForm(null);else if(a==='lnEdit')openLineForm(S.lines[b.dataset.l],b.dataset.f);else if(a==='lnDel'){if(arm(b)){closeM();await del('lines',b.dataset.l);status('Line deleted.')}}
+  else if(a==='cpy'){try{await navigator.clipboard.writeText(b.dataset.t);const o=b.textContent;b.textContent='Copied';setTimeout(()=>{b.textContent=o},1200)}catch(err){status('Copy failed.')}}
   else if(a==='dvOpen')openDive(b.dataset.d);else if(a==='dvMotif'){closeM();showView('dives');$('#dvQ').value='';$('#dvS').value='';renderDives();$('#dvM').value=b.dataset.m;renderDives();scrollTo(0,0)}else if(a==='dvClear'){$('#dvQ').value='';$('#dvM').value='';renderDives()}
   else if(a==='dvCopy'){const d=S.dives[b.dataset.d];if(d){try{await navigator.clipboard.writeText(diveText(d));b.textContent='Copied'}catch(err){b.textContent='Copy failed'}}}
   else if(a==='crGo'){closeM();showView('credits');['crF_b','crF_c','crT_b','crT_c'].forEach(n=>{const el=$(`[name="${n}"]`);if(el)el.value=''});$('#crM').checked=false;$('#crQ').value=b.dataset.n;renderCredits()}
@@ -1135,7 +1164,7 @@ function dvLinks(i){const cs=(i.c||[]).filter(x=>S.chars[x]&&seen(S.chars[x])),e
 const dvTags=i=>(i.tags||[]).length?`<div class="dt">${i.tags.map(t=>`<button class="dtg" data-act="dvMotif" data-m="${esc(t)}">${esc(MOTIFS[t]||t)}</button>`).join('')}</div>`:'';
 const dvItemH=i=>`<div class="di"><h5>${esc(i.t||'')}</h5>${String(i.x||'').split(/\n+/).filter(Boolean).map(p=>`<p>${esc(p)}</p>`).join('')}${dvLinks(i)}${dvTags(i)}</div>`;
 const dvScopeLbl={chapter:'Chapter dive',book:'Book dive',series:'Series dive'};
-function renderDives(){const q=$('#dvQ').value.trim().toLowerCase(),sc=$('#dvS').value,m=$('#dvM').value;
+function renderDives(){if(wrapDives())return;const q=$('#dvQ').value.trim().toLowerCase(),sc=$('#dvS').value,m=$('#dvM').value;
   const all=dvList().filter(dvInBook),vis=all.filter(dvSeen),hid=all.length-vis.length;
   $('#dvM').innerHTML=`<option value="">All patterns</option>${Object.entries(MOTIFS).filter(([k])=>vis.some(d=>dvItems(d).some(i=>dvItemSeen(i)&&(i.tags||[]).includes(k)))).map(([k,v])=>`<option value="${k}"${k===m?' selected':''}>${esc(v)}</option>`).join('')}`;
   $('#dvCount').textContent=`${vis.length} dive${vis.length===1?'':'s'}${hid?` · ${hid} hidden by your story point`:''}`;
@@ -1158,11 +1187,158 @@ function openDive(id){const d=S.dives&&S.dives[id];if(!d)return;if(!dvSeen(d)){s
     return `<details class="ds"${k==='core'?' open':''}><summary><span>${esc(lbl)}</span><small>${its.length}</small></summary>${its.map(dvItemH).join('')}</details>`}).join('');
   const src=(d.sources||[]).filter(s=>/^https:\/\//.test(s.u||''));
   openM(`<div class="dive"><div class="dhead"><span class="kp" style="background:${d.scope==='series'?'#6d63c2':'#3f7d74'}">${esc(dvScopeLbl[d.scope])}</span><button class="btn sm" data-act="dvCopy" data-d="${esc(id)}">Copy as notes</button></div>
-    <h2>${esc(dvTitle(d))}</h2>${d.big?`<p class="lead">${esc(d.big)}</p>`:''}<p class="meta">${c.n} point${c.n===1?'':'s'}${c.hid?` · ${c.hid} more unlock later in the story`:''}</p>
+    <h2>${esc(dvTitle(d))}</h2>${d.big?`<p class="lead">${esc(d.big)}</p>`:''}${d.pitch||(d.titles||[]).length?`<div class="rtitles">${d.pitch?`<p class="pitch">${esc(d.pitch)}</p>`:''}${(d.titles||[]).length?`<div class="tchips"><small>Video titles</small>${d.titles.map(t=>`<button class="tchip" data-act="cpy" data-t="${esc(t)}">${esc(t)}</button>`).join('')}</div>`:''}</div>`:''}<p class="meta">${c.n} point${c.n===1?'':'s'}${c.hid?` · ${c.hid} more unlock later in the story`:''}</p>
     ${secs}${src.length?`<details class="ds src"><summary><span>Sources and further reading</span><small>${src.length}</small></summary><ul>${src.map(s=>`<li><a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t||s.u)}</a></li>`).join('')}</ul></details>`:''}${nav}</div>`)}
 function diveText(d){const out=[dvTitle(d),d.big||'',''];DSEC.forEach(([k,lbl])=>{const s=(d.sections||[]).find(x=>x.k===k);const its=s?(s.items||[]).filter(dvItemSeen):[];if(!its.length)return;out.push(lbl.toUpperCase());its.forEach(i=>out.push(`- ${i.t}: ${String(i.x||'').replace(/\n+/g,' ')}`));out.push('')});
   const src=(d.sources||[]);if(src.length){out.push('SOURCES');src.forEach(s=>out.push(`- ${s.t||''} ${s.u||''}`))}return out.join('\n')}
 $('#dvQ').addEventListener('input',renderDives);$('#dvS').addEventListener('change',renderDives);$('#dvM').addEventListener('change',renderDives);
+
+/* ---------- story shape: mood, voices, relationships, pattern map, key lines, recaps, rules ---------- */
+const MOODC={wonder:['Wonder','#3f97ad'],warmth:['Warmth','#e39a3b'],hope:['Hope','#d9b53a'],intrigue:['Intrigue','#8a5fb0'],unease:['Unease','#8f9a55'],dread:['Dread','#3c4a7a'],rage:['Rage','#c8453b'],grief:['Grief','#6f8aa6'],despair:['Despair','#2b2b33']};
+const THREADC=['#c8453b','#2f7f8c','#e39a3b','#6d63c2','#3f8f5a','#b5577e','#4a74b5','#9a6a3a','#d06a2a','#5b6b7a'];
+let tlMode=ls.get('rl-tlm','events'),dvMode=ls.get('rl-dvm','dives'),moodSel=null,relSel=ls.get('rl-rel',''),relBeat=null;
+const visCh=()=>Object.values(S.chapters).filter(h=>chVisible(h)&&(bk===''||String(h.book)===bk)).sort((a,b)=>posOf(a)-posOf(b));
+const chName=h=>`${posShort(h)}${h.title?' · '+h.title:''}`;
+const cname=id=>S.chars[id]?S.chars[id].name:id;
+const sname=id=>{const n=cname(id).split(' ')[0];return n==='FitzChivalry'?'Fitz':n};
+const svgW=el=>{if(!el||!el.clientWidth)return 900;const cs=getComputedStyle(el);return Math.max(320,el.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight)-4)};
+function subnav(id,cur,items){return `<div class="subnav" role="tablist">${items.map(([k,l])=>`<button role="tab" data-act="${id}" data-m="${k}" aria-selected="${k===cur}">${l}</button>`).join('')}</div>`}
+function setTlMode(m){tlMode=m;ls.set('rl-tlm',m);renderTimeline()}
+function setDvMode(m){dvMode=m;ls.set('rl-dvm',m);renderDives()}
+function wrapTimeline(){$('#tlNav').innerHTML=subnav('tlMode',tlMode,[['events','Events'],['mood','Mood'],['voices','Voices'],['rel','Relationships']]);
+  const ev=tlMode==='events';$('#v-timeline .tlf').hidden=!ev;$('#tlList').hidden=!ev;$('#tlViz').hidden=ev;if(ev)return false;
+  ({mood:renderMood,voices:renderVoices,rel:renderRel}[tlMode]||renderMood)();return true}
+function wrapDives(){$('#dvNav').innerHTML=subnav('dvMode',dvMode,[['dives','Dives'],['lines','Key lines'],['heat','Pattern map'],['recaps','Recaps']]);
+  const dv=dvMode==='dives';$('#v-dives .bar').hidden=!dv;$('#dvList').hidden=!dv;$('#dvViz').hidden=dv;if(dv)return false;
+  ({lines:renderLines,heat:renderHeat,recaps:renderRecaps}[dvMode]||renderLines)();return true}
+
+/* mood: stacked ridgelines, one per book, coloured by each chapter's mood */
+function renderMood(){const box=$('#tlViz'),hs=visCh().filter(h=>h.tension),by={};hs.forEach(h=>(by[h.book]=by[h.book]||[]).push(h));const books=Object.keys(by).sort((a,b)=>a-b);
+  if(!books.length){box.innerHTML='<div class="none big">Mood and tension appear here once chapters have them.</div>';return}
+  const bw=svgW(box),narrow=bw<700,W=Math.max(bw-2,340),padL=narrow?52:210,padR=narrow?22:70,RH=narrow?100:118,AMP=narrow?120:150,top=AMP+46,H=top+RH*(books.length-1)+70;let defs='',body='';
+  books.forEach((b,bi)=>{const list=by[b],n=list.length,y0=top+bi*RH,x=j=>padL+(n===1?0.5:j/(n-1))*(W-padL-padR),pts=list.map((h,j)=>[+x(j).toFixed(1),+(y0-(.1+.9*(+h.tension/10))*AMP).toFixed(1)]);
+    const lo=[[x(0)-14,y0],...pts,[x(n-1)+14,y0]],curve=catmull(lo,false),area=curve+` L${x(n-1)+14},${y0+2} L${x(0)-14},${y0+2} Z`,gid='mg'+b;
+    defs+=`<linearGradient id="${gid}" gradientUnits="userSpaceOnUse" x1="${x(0)}" x2="${x(n-1)}" y1="0" y2="0">${list.map((h,j)=>`<stop offset="${n===1?0:(j/(n-1)).toFixed(3)}" stop-color="${(MOODC[h.mood]||MOODC.unease)[1]}"/>`).join('')}</linearGradient><linearGradient id="${gid}v" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#f6f3ec" stop-opacity=".85"/></linearGradient>`;
+    body+=`<g class="ridge"><path d="${area}" fill="#f6f3ec"/><path d="${area}" fill="url(#${gid})" opacity=".88"/><path d="${area}" fill="url(#${gid}v)"/><path d="${curve}" class="rline"/><line x1="${padL-14}" x2="${W-padR+14}" y1="${y0+2}" y2="${y0+2}" class="rbase"/>`;
+    body+=`<text x="14" y="${y0-8}" class="rbook">${esc(narrow?(SHORT[+b]||''):(BOOKS[b]?BOOKS[b][0]:''))}</text>`;
+    const top3=[],placed=[];[...list].sort((a,c)=>c.tension-a.tension).forEach(h=>{if(top3.length>=(narrow?1:3))return;const px=x(list.indexOf(h));if(placed.every(q=>Math.abs(q-px)>130)){top3.push(h.id);placed.push(px)}});
+    list.forEach((h,j)=>{const[px,py]=pts[j];const on=moodSel===h.id;
+      if(top3.includes(h.id)||on)body+=`<circle cx="${px}" cy="${py}" r="${on?6:4}" class="rpk${on?' on':''}"/><text x="${Math.min(W-70,Math.max(padL+40,px))}" y="${py-12}" class="rlab">${esc(trunc(h.beat||h.title||'',narrow?18:28))}</text>`;
+      const cw=(W-padL-padR)/Math.max(1,n-1);body+=`<rect x="${px-cw/2}" y="${y0-AMP-10}" width="${cw}" height="${AMP+16}" class="rhit" data-act="moodPick" data-h="${esc(h.id)}"><title>${esc(chName(h))} — ${esc((MOODC[h.mood]||['',''])[0])}, tension ${h.tension}/10</title></rect>`});
+    body+='</g>'});
+  const sel=moodSel&&S.chapters[moodSel]&&chVisible(S.chapters[moodSel])?S.chapters[moodSel]:null;
+  box.innerHTML=`<div class="vizhead"><h3>The shape of the story</h3><p class="help">Height is tension; colour is the chapter's main mood. Tap a peak or valley.</p><div class="mleg">${Object.entries(MOODC).map(([k,[l,c]])=>`<span><i style="background:${c}"></i>${l}</span>`).join('')}</div></div>
+   <div class="vizbox"><svg class="moodsvg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Tension and mood by chapter"><defs>${defs}</defs>${body}</svg></div>
+   ${sel?`<div class="vcard"><span class="kp" style="background:${(MOODC[sel.mood]||MOODC.unease)[1]}">${esc((MOODC[sel.mood]||['Mood'])[0])} · tension ${sel.tension}/10</span><h4>${esc(chName(sel))}</h4>${sel.recap?`<p><b>${esc(sel.recap.hook)}</b></p>`:''}<div class="acts"><button class="btn sm" data-act="chGo" data-h="${esc(sel.id)}">Chapter notes</button>${S.dives&&S.dives['c-'+sel.id]?`<button class="btn sm" data-act="dvOpen" data-d="c-${esc(sel.id)}">Deep dive</button>`:''}</div></div>`:''}`}
+
+/* voices: a braid of narrators, surfacing when they tell the chapter */
+function chPovs(h){if(Array.isArray(h.povs)&&h.povs.length)return h.povs.filter(id=>S.chars[id]);return +h.book<=2?['f-fitz'].filter(id=>S.chars[id]):[]}
+function renderVoices(){const box=$('#tlViz'),all=visCh();const books=[...new Set(all.map(h=>h.book))].filter(b=>new Set(all.filter(h=>h.book===b).flatMap(chPovs)).size>1);
+  const fb=all.filter(h=>+h.book<=2).length;
+  if(!books.length){box.innerHTML=`<div class="none big">${fb?'The Farseer books are told entirely by Fitz, so there is only one voice to show. ':''}Books with several narrators appear here as a braid.</div>`;return}
+  let html=`<div class="vizhead"><h3>Who tells the story</h3><p class="help">Each thread is a narrator. It rises to the surface for the chapters they tell, and sinks while others speak.${fb?' The Farseer books are all Fitz, so they are left out.':''}</p></div>`;
+  books.sort((a,b)=>a-b).forEach(b=>{const list=all.filter(h=>h.book===b),n=list.length,order=[];list.forEach(h=>chPovs(h).forEach(id=>{if(!order.includes(id))order.push(id)}));
+    const col={};order.forEach((id,i)=>col[id]=THREADC[i%THREADC.length]);const cw=Math.max(110,Math.min(170,(svgW(box)-200)/Math.max(1,n))),padL=160,W=padL+cw*(n-1)+150,SY=118,H=SY+70+order.length*30+40;
+    const ys={};order.forEach(id=>ys[id]=[]);let last={};
+    list.forEach((h,j)=>{const pv=chPovs(h);const deep=order.filter(id=>!pv.includes(id)).sort((a,c)=>(last[c]??-1)-(last[a]??-1));
+      pv.forEach((id,k)=>{ys[id][j]=SY+(k-(pv.length-1)/2)*16;last[id]=j});deep.forEach((id,k)=>{ys[id][j]=SY+64+k*28})});
+    const X=j=>padL+j*cw;let threads='',nodes='',labels='';
+    order.forEach(id=>{const first=list.findIndex(h=>chPovs(h).includes(id));let segs='';
+      for(let j=first;j<n-1;j++){const a=ys[id][j],c=ys[id][j+1],na=chPovs(list[j]).includes(id),nc=chPovs(list[j+1]).includes(id),w=na&&nc?7:na||nc?4.2:2,o=na||nc?1:.38,dx=cw/2;
+        segs+=`<path d="M${X(j)},${a} C${X(j)+dx},${a} ${X(j+1)-dx},${c} ${X(j+1)},${c}" stroke="${col[id]}" stroke-width="${w}" opacity="${o}" class="thr"/>`}
+      if(first===n-1)segs+=`<path d="M${X(first)-18},${ys[id][first]} L${X(first)+18},${ys[id][first]}" stroke="${col[id]}" stroke-width="7" class="thr"/>`;
+      threads+=`<g>${segs}</g>`;
+      list.forEach((h,j)=>{if(chPovs(h).includes(id))nodes+=`<circle cx="${X(j)}" cy="${ys[id][j]}" r="7.5" fill="${col[id]}" class="vnode"><title>${esc(cname(id))} tells ${esc(chName(h))}</title></circle>`});
+      labels+=`<text x="${X(first)-14}" y="${ys[id][first]+4}" class="vname" text-anchor="end" fill="${col[id]}">${esc(sname(id))}</text><text x="${X(n-1)+16}" y="${ys[id][n-1]+4}" class="vname sm" fill="${col[id]}">${esc(sname(id))}</text>`});
+    let sd=`M0,${SY}`;for(let xx=0;xx<W;xx+=40)sd+=' q10,-4 20,0 q10,4 20,0';const surf=`<path d="${sd}" class="vsurf"/>`;
+    const heads=list.map((h,j)=>`<g class="vch" data-act="chGo" data-h="${esc(h.id)}"><text x="${X(j)}" y="34" class="vno" text-anchor="middle">${+h.ch===0?'Prologue':'Ch '+(+h.ch)}</text><text x="${X(j)}" y="52" class="vtt" text-anchor="middle">${esc(trunc(h.title||'',18))}</text><line x1="${X(j)}" x2="${X(j)}" y1="62" y2="${SY-14}" class="vtick"/></g>`).join('');
+    const cnt={};list.forEach(h=>chPovs(h).forEach(id=>cnt[id]=(cnt[id]||0)+1));const tot=Object.values(cnt).reduce((a,c)=>a+c,0);
+    html+=`<section class="vbook"><h4>${esc(BOOKS[b][0])}<small>${n} chapter${n>1?'s':''} so far</small></h4><div class="vizbox"><svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Narrators by chapter"><defs><linearGradient id="deep${b}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#d7e6ec"/><stop offset="1" stop-color="#f6f3ec"/></linearGradient></defs><rect x="0" y="${SY}" width="${W}" height="${H-SY}" fill="url(#deep${b})"/>${surf}<text x="10" y="${SY-9}" class="vsl">the telling</text>${heads}${threads}${nodes}${labels}</svg></div>
+      <div class="share">${order.map(id=>`<span style="flex:${cnt[id]||0};background:${col[id]}" title="${esc(cname(id))}: ${cnt[id]||0}"></span>`).join('')}</div><div class="sharel">${order.map(id=>`<button class="dlc" data-act="profile" data-c="${esc(id)}"><i style="background:${col[id]}"></i>${esc(cname(id))} <b>${cnt[id]||0}</b></button>`).join('')}<small>${tot} narrations</small></div></section>`});
+  box.innerHTML=html}
+
+/* relationships: two strands that draw together when close and pull apart when hostile */
+const relCol=v=>v>=3?'#e39a3b':v>=1?'#d9b53a':v>-1?'#c9c1ad':v>-3?'#7f97b0':'#3c4a7a';
+function renderRel(){const box=$('#tlViz'),arcs=Object.values(S.arcs||{}).filter(a=>S.chars[a.a]&&S.chars[a.b]).map(a=>Object.assign({},a,{vb:(a.beats||[]).filter(x=>posOf(x.at)<=scrub()&&(bk===''||String(x.at.book)===bk))})).filter(a=>a.vb.length);
+  if(!arcs.length){box.innerHTML='<div class="none big">Relationship arcs appear here as the story reaches them.</div>';return}
+  arcs.sort((a,b)=>b.vb.length-a.vb.length);if(!arcs.find(a=>a.id===relSel))relSel=arcs[0].id;const A=arcs.find(a=>a.id===relSel),bs=[...A.vb].sort((x,y)=>posOf(x.at)-posOf(y.at)||(x.o||0)-(y.o||0)),n=bs.length;
+  const cw=Math.max(96,Math.min(150,(svgW(box)-180)/Math.max(1,n))),padL=140,W=padL+cw*(n-1)+120,C=200,H=400,gap=v=>8+(5-Math.max(-5,Math.min(5,+v)))*15,X=j=>padL+j*cw;
+  const ya=bs.map(x=>C-gap(x.v)/2),yb=bs.map(x=>C+gap(x.v)/2);
+  const fwd=ys=>`M${X(0)-50},${ys[0]} L${X(0)},${ys[0]}`+ys.slice(1).map((y,i)=>` C${X(i)+cw/2},${ys[i]} ${X(i+1)-cw/2},${y} ${X(i+1)},${y}`).join('')+` L${X(n-1)+60},${ys[n-1]}`;
+  const pa=fwd(ya),pb=fwd(yb),back=` L${X(n-1)+60},${yb[n-1]} L${X(n-1)},${yb[n-1]}`+[...Array(Math.max(0,n-1)).keys()].reverse().map(i=>` C${X(i+1)-cw/2},${yb[i+1]} ${X(i)+cw/2},${yb[i]} ${X(i)},${yb[i]}`).join('')+` L${X(0)-50},${yb[0]} Z`,area=pa+back;
+  const ca=gcol(S.chars[A.a].group),cb=gcol(S.chars[A.b].group),colA=ca===cb?'#2f7f8c':ca,colB=ca===cb?'#c8453b':cb;
+  let books='';bs.forEach((x,j)=>{if(j===0||x.at.book!==bs[j-1].at.book){const xx=j?X(j)-cw/2:X(0)-40;books+=`<line x1="${xx}" x2="${xx}" y1="24" y2="${H-20}" class="rbk"/><text x="${xx+6}" y="38" class="rbkt">${esc(SHORT[+x.at.book]||'')}</text>`}});
+  const nodes=bs.map((x,j)=>{const up=j%2===0,ly=up?ya[j]-22:yb[j]+30,on=relBeat===j;return `<g class="rnode${on?' on':''}" data-act="relPick" data-i="${j}"><line x1="${X(j)}" x2="${X(j)}" y1="${ya[j]}" y2="${yb[j]}" class="rtie"/><circle cx="${X(j)}" cy="${ya[j]}" r="5.5" fill="${colA}"/><circle cx="${X(j)}" cy="${yb[j]}" r="5.5" fill="${colB}"/><text x="${X(j)}" y="${ly}" class="rlbl" text-anchor="middle">${esc(trunc(x.label,20))}</text><text x="${X(j)}" y="${up?ly-15:ly+15}" class="rch" text-anchor="middle">${esc(posShort(x.at))}</text><rect x="${X(j)-cw/2}" y="20" width="${cw}" height="${H-30}" fill="transparent"/></g>`}).join('');
+  const grad=`<linearGradient id="rg" gradientUnits="userSpaceOnUse" x1="${X(0)}" x2="${X(n-1)||X(0)+1}" y1="0" y2="0">${bs.map((x,j)=>`<stop offset="${n>1?(j/(n-1)).toFixed(3):0}" stop-color="${relCol(x.v)}"/>`).join('')}</linearGradient>`;
+  const sel=relBeat!=null&&bs[relBeat]?bs[relBeat]:null;
+  box.innerHTML=`<div class="vizhead"><h3>Relationships</h3><p class="help">The two threads draw together as the pair grows close, and pull apart when they're at odds. Tap a moment.${W>svgW(box)?' Scroll sideways to follow it through the books.':''}</p>
+    <select id="relS" aria-label="Pair">${arcs.map(a=>`<option value="${esc(a.id)}"${a.id===relSel?' selected':''}>${esc(a.title)} (${a.vb.length})</option>`).join('')}</select></div>
+    <div class="vizbox"><svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(A.title)} over the story"><defs>${grad}</defs>${books}<path d="${area}" fill="url(#rg)" opacity=".45"/><path d="${pa}" class="rstr" stroke="${colA}"/><path d="${pb}" class="rstr" stroke="${colB}"/>
+    <text x="${X(0)-56}" y="${ya[0]+4}" class="rname" text-anchor="end" fill="${colA}">${esc(sname(A.a))}</text><text x="${X(0)-56}" y="${yb[0]+4}" class="rname" text-anchor="end" fill="${colB}">${esc(sname(A.b))}</text>${nodes}
+    <text x="${W-12}" y="${C-80}" class="rkey" text-anchor="end">closer ↑↓ together</text><text x="${W-12}" y="${H-14}" class="rkey" text-anchor="end">apart = at odds</text></svg></div>
+    ${sel?`<div class="vcard"><span class="kp" style="background:${relCol(sel.v)};color:${sel.v>-1&&sel.v<3?'#3a3428':'#fff'}">${sel.v>0?'+':''}${sel.v}</span><h4>${esc(sel.label)}</h4><p>${esc(sel.note||'')}</p><div class="acts"><button class="btn sm" data-act="chGo" data-h="${esc(sel.h)}">${esc(posShort(sel.at))} notes</button></div></div>`:''}`;
+  $('#relS').addEventListener('change',e=>{relSel=e.target.value;relBeat=null;ls.set('rl-rel',relSel);renderRel()})}
+
+/* pattern map: motifs across chapters */
+function renderHeat(){const box=$('#dvViz'),chs=visCh().filter(h=>S.dives&&S.dives['c-'+h.id]),M={};
+  chs.forEach(h=>dvItems(S.dives['c-'+h.id]).filter(dvItemSeen).forEach(i=>(i.tags||[]).forEach(t=>{(M[t]=M[t]||{})[h.id]=((M[t]||{})[h.id]||0)+1})));
+  const rows=Object.keys(M).filter(t=>MOTIFS[t]).map(t=>({t,tot:Object.values(M[t]).reduce((a,c)=>a+c,0)})).sort((a,b)=>b.tot-a.tot);
+  if(!rows.length||!chs.length){box.innerHTML='<div class="none big">The pattern map fills in from the deep dives.</div>';return}
+  const cw=12,ch=22,padL=262,gapB=16;let x=padL,xs={},bx=[];chs.forEach((h,j)=>{if(j&&h.book!==chs[j-1].book){x+=gapB}if(!j||h.book!==chs[j-1].book)bx.push([h.book,x]);xs[h.id]=x;x+=cw});
+  const W=x+70,H=50+rows.length*ch+20,maxT=Math.max(...rows.map(r=>r.tot));
+  let g=bx.map(([b,xx])=>`<text x="${xx}" y="26" class="hbk">${esc(SHORT[+b]||'')}</text>`).join('');
+  rows.forEach((r,i)=>{const y=40+i*ch;g+=`<text x="${padL-10}" y="${y+15}" class="hrow" text-anchor="end" data-act="dvMotif" data-m="${r.t}">${esc(MOTIFS[r.t])}</text>`;
+    chs.forEach(h=>{const v=(M[r.t]||{})[h.id]||0;g+=`<rect x="${xs[h.id]+1}" y="${y+2}" width="${cw-2}" height="${ch-4}" rx="2.5" class="hc${v?'':' z'}" ${v?`style="fill:${r.t in MOODMOT?MOODMOT[r.t]:'#7a4a2a'};opacity:${Math.min(1,.28+v*.28)}" data-act="dvOpen" data-d="c-${esc(h.id)}"`:''}><title>${esc(MOTIFS[r.t])} — ${esc(chName(h))}${v?`: ${v} point${v>1?'s':''}`:''}</title></rect>`});
+    g+=`<rect x="${x+8}" y="${y+6}" width="${Math.max(2,50*r.tot/maxT)}" height="${ch-12}" rx="2" class="htot"/>`});
+  box.innerHTML=`<div class="vizhead"><h3>Pattern map</h3><p class="help">Every deep-dive point tagged with a pattern, chapter by chapter. Darker means the chapter leans on it harder. Tap a square for that chapter's dive, or a pattern name for every point about it.</p></div><div class="vizbox"><svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Patterns by chapter">${g}</svg></div>`}
+const MOODMOT={wit:'#3f8f5a',skill:'#6d63c2',love:'#c8453b',duty:'#4a74b5',family:'#b5577e',power:'#8a5a2a',memory:'#2f7f8c',body:'#9a6a3a',war:'#7a2a2a',secrets:'#3c4a7a',elderlings:'#3f97ad',prophecy:'#8a5fb0',belonging:'#c26a2a',mentors:'#5b6b7a',mountain:'#6f8a4a',women:'#b5577e',names:'#a07a2a',monsters:'#2b2b33',forging:'#4b4b55',freedom:'#d06a2a',trade:'#8a6d4f',gender:'#9b5fa0',home:'#7f6a4a',ships:'#2f6f9a',change:'#5f8a7a',class:'#6a5a4a'};
+
+/* key lines */
+const LKIND={character:'Who they are',reference:'Lore & references',pattern:'Patterns',hint:'Hints & questions',craft:'Great writing'};
+function renderLines(){const box=$('#dvViz'),q=(($('#lnQ')||{}).value||'').trim().toLowerCase(),kf=($('#lnK')||{}).value||'',cf=($('#lnC')||{}).value||'';
+  const all=Object.values(S.lines||{}).filter(l=>{const h=S.chapters[l.ch];return h?chVisible(h)&&(bk===''||String(h.book)===bk):posOf(l.at)<=scrub()});
+  const list=all.filter(l=>(!kf||l.kind===kf)&&(!cf||l.who===cf)&&(!q||[l.text,l.gist,l.why].join(' ').toLowerCase().includes(q))).sort((a,b)=>posOf(a.at)-posOf(b.at));
+  const whos=[...new Set(all.map(l=>l.who))].filter(id=>S.chars[id]).sort((a,b)=>cname(a).localeCompare(cname(b)));
+  const by=[];list.forEach(l=>{const g=by.find(x=>x.ch===l.ch);g?g.ls.push(l):by.push({ch:l.ch,ls:[l]})});
+  box.innerHTML=`<div class="bar inl"><input id="lnQ" type="search" placeholder="Search lines" value="${esc(q)}" aria-label="Search lines"><select id="lnK" aria-label="Kind"><option value="">Every kind</option>${Object.entries(LKIND).map(([k,v])=>`<option value="${k}"${k===kf?' selected':''}>${v}</option>`).join('')}</select><select id="lnC" aria-label="Character"><option value="">Everyone</option>${whos.map(id=>`<option value="${esc(id)}"${id===cf?' selected':''}>${esc(cname(id))}</option>`).join('')}</select><button class="btn pri" data-edit data-act="lnNew">+ Add a line</button><small>${list.length} line${list.length===1?'':'s'}</small></div>
+   <p class="help lnnote">Claude's entries describe each moment in its own words rather than quoting the book. Add the exact wording from your copy with “Add exact words”.</p>
+   ${by.length?by.map(g=>{const h=S.chapters[g.ch];return `<section class="lng"><h4>${h?`<button class="lnk" data-act="chGo" data-h="${esc(h.id)}">${esc(chName(h))}</button>`:''}</h4>${g.ls.map(lineCard).join('')}</section>`}).join(''):'<div class="none big">No lines match.</div>'}`;
+  $('#lnQ').addEventListener('input',()=>{const p=$('#lnQ').selectionStart;renderLines();const e=$('#lnQ');e.focus();try{e.setSelectionRange(p,p)}catch(x){}});$('#lnK').addEventListener('change',renderLines);$('#lnC').addEventListener('change',renderLines)}
+function lineCard(l){return `<article class="ln"><div class="lnq">${l.text?`<blockquote>${esc(l.text)}</blockquote>`:`<p class="gist">${esc(l.gist||'')}</p><span class="para">Paraphrased</span>`}</div>
+  <div class="lnm">${S.chars[l.who]?`<button class="dlc" data-act="profile" data-c="${esc(l.who)}">${esc(cname(l.who))}</button>`:''}<span class="lk">${esc(LKIND[l.kind]||'')}</span>${l.by==='claude'?'<span class="lby">Claude</span>':'<span class="lby me">Yours</span>'}</div>
+  ${l.why?`<p class="why">${esc(l.why)}</p>`:''}${dvTags(l)}<div class="acts" data-edit>${l.text?'':`<button class="btn sm" data-act="lnEdit" data-l="${esc(l.id)}" data-f="text">Add exact words</button>`}<button class="btn sm" data-act="lnEdit" data-l="${esc(l.id)}">Edit</button></div></article>`}
+function openLineForm(l,focus){l=l||{};const isNew=!l.id,chs=Object.values(S.chapters).filter(chVisible).sort((a,b)=>posOf(a)-posOf(b));
+  openM(`<form class="f"><h2>${isNew?'Add a line':'Edit line'}</h2>
+   <label for="lfC">Chapter</label><select id="lfC" name="ch">${chs.map(h=>`<option value="${esc(h.id)}"${h.id===l.ch?' selected':''}>${esc(chName(h))}</option>`).join('')}</select>
+   <label for="lfW">Who says or does it</label><select id="lfW" name="who"><option value="">(narration)</option>${Object.values(S.chars).filter(seen).sort((a,b)=>a.name.localeCompare(b.name)).map(c=>`<option value="${esc(c.id)}"${c.id===l.who?' selected':''}>${esc(c.name)}</option>`).join('')}</select>
+   <label for="lfT">Exact words</label><textarea id="lfT" name="text" rows="3" placeholder="Copy the line from your book">${esc(l.text||'')}</textarea>
+   <label for="lfG">In your own words (optional)</label><textarea id="lfG" name="gist" rows="2">${esc(l.gist||'')}</textarea>
+   <label for="lfY">Why it matters</label><textarea id="lfY" name="why" rows="3">${esc(l.why||'')}</textarea>
+   <div class="two"><div><label for="lfK">Kind</label><select id="lfK" name="kind">${Object.entries(LKIND).map(([k,v])=>`<option value="${k}"${k===(l.kind||'character')?' selected':''}>${v}</option>`).join('')}</select></div><div></div></div>
+   <label>Patterns</label><div class="tagpick">${Object.entries(MOTIFS).map(([k,v])=>`<label class="chk"><input type="checkbox" name="tag" value="${k}"${(l.tags||[]).includes(k)?' checked':''}> ${esc(v)}</label>`).join('')}</div>
+   <div class="acts">${isNew?'':`<button type="button" class="btn danger" data-act="lnDel" data-l="${esc(l.id)}">Delete</button>`}<button type="button" class="btn" data-act="close">Cancel</button><button class="btn pri">Save</button></div></form>`,
+   async fd=>{const ch=String(fd.get('ch')),h=S.chapters[ch];const o=Object.assign({},l,{id:l.id||'ln-'+uid(),ch,at:h?{book:String(h.book),ch:String(h.ch)}:l.at,who:String(fd.get('who')),text:String(fd.get('text')).trim(),gist:String(fd.get('gist')).trim(),why:String(fd.get('why')).trim(),kind:String(fd.get('kind')),tags:fd.getAll('tag').map(String),by:l.by||'me'});
+     if(!o.text&&!o.gist){status('Add the words or a description.');return}closeM();await put('lines',o);status('Line saved.')});
+  if(focus==='text')setTimeout(()=>{const t=$('#lfT');if(t)t.focus()},30)}
+
+/* recaps */
+function recapText(h){return h.recap?`${h.recap.hook}\n\n${h.recap.text}`:''}
+function renderRecaps(){const box=$('#dvViz'),hs=visCh().filter(h=>h.recap),by={};hs.forEach(h=>(by[h.book]=by[h.book]||[]).push(h));
+  if(!hs.length){box.innerHTML='<div class="none big">Recaps appear here as chapters get them.</div>';return}
+  const titles=(id)=>{const d=S.dives&&S.dives[id];return d&&(d.pitch||(d.titles||[]).length)?`<div class="rtitles">${d.pitch?`<p class="pitch">${esc(d.pitch)}<button class="cpy" data-act="cpy" data-t="${esc(d.pitch)}" aria-label="Copy">Copy</button></p>`:''}${(d.titles||[]).length?`<div class="tchips"><small>Video titles</small>${d.titles.map(t=>`<button class="tchip" data-act="cpy" data-t="${esc(t)}" title="Copy">${esc(t)}</button>`).join('')}</div>`:''}</div>`:''};
+  const ser=[['farseer',[0,1,2]],['liveship',[3]]].filter(([k,bs])=>Object.keys(by).some(b=>bs.includes(+b)));
+  box.innerHTML=`<div class="vizhead"><h3>Recaps</h3><p class="help">Short scripts for each chapter: a hook line, then the recap. Each takes about half a minute to read aloud. Tap a title to copy it.</p></div>
+   ${ser.map(([k])=>S.dives&&S.dives['s-'+k]?`<section class="rbookh"><h3>${esc(S.dives['s-'+k].title||'')}</h3>${titles('s-'+k)}</section>`:'').join('')}
+   ${Object.keys(by).sort((a,b)=>a-b).map(b=>`<section class="bk"><h3>${esc(BOOKS[b][0])}</h3>${titles('b-'+b)}${by[b].map(h=>{const w=(recapText(h).split(/\s+/).length),sec=Math.round(w/2.5);
+     return `<article class="rc"><header><span class="no">${+h.ch===0?'Prologue':'Ch '+(+h.ch)}</span><b>${esc(h.title||'')}</b><small>~${sec}s</small><button class="cpy" data-act="cpy" data-t="${esc(recapText(h))}">Copy</button></header><p class="hook">${esc(h.recap.hook)}</p><p>${esc(h.recap.text)}</p></article>`}).join('')}</section>`).join('')}`}
+
+/* rules of magic, kept inside the encyclopedia */
+const visRules=e=>(e.rules||[]).filter(r=>posOf(r.at)<=scrub()).sort((a,b)=>posOf(a.at)-posOf(b.at));
+function rulesHTML(e){const rs=visRules(e),later=(e.rules||[]).length-rs.length;if(!rs.length&&!later)return'';
+  return `<h4>Rules</h4><ol class="rules">${rs.map(r=>`<li>${esc(r.t)}${r.h&&S.chapters[r.h]?` <button class="lnk sm" data-act="chGo" data-h="${esc(r.h)}">${esc(posShort(r.at))}</button>`:''}</li>`).join('')}</ol>${later?`<p class="help">${later} more rule${later>1?'s':''} revealed later in the story.</p>`:''}`}
+function renderRulesList(){const es=Object.values(S.codex).filter(e=>seen(e)&&visRules(e).length).sort((a,b)=>posOf(a.first)-posOf(b.first));
+  $('#xCount').textContent=`${es.reduce((a,e)=>a+visRules(e).length,0)} rules across ${es.length} entries`;
+  $('#xGrid').innerHTML=`<div class="rulesall">${es.length?es.map(e=>`<section><h4><button class="lnk" data-act="cxOpen" data-e="${esc(e.id)}">${esc(e.name)}</button></h4>${rulesHTML(e).replace('<h4>Rules</h4>','')}</section>`).join(''):'<div class="none big">No rules revealed yet.</div>'}</div>`}
 
 /* ---------- start ---------- */
 function goLive(){live=true;renderAll();if(!hadVp&&view==='map')requestAnimationFrame(()=>{fit();hadVp=true})}

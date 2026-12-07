@@ -29,6 +29,8 @@ When you finish a chapter, Claude adds the notes, characters, connections and en
 
 The **Deep dives** tab holds literary analysis by chapter, by book and by series: the heart of each chapter, connections, patterns and motifs, lore, character turns, foreshadowing (hidden until your story point reaches the payoff), what other readers and scholars noticed, and content angles. Pick a pattern to see every point about it in story order. When you finish a chapter, Claude adds that chapter's dive and updates the book and series dives.
 
+**Timeline** has four views: Events, Mood (tension and mood per chapter, drawn as ridgelines), Voices (who narrates each chapter, drawn as a braid) and Relationships (two threads that draw together or apart). **Deep dives** also holds Key lines, a Pattern map and short Recaps with video-title ideas. Rules of magic live inside the encyclopedia entries, with an all-rules view under "Rules of magic".
+
 `claude-content/` holds the scripts Claude uses to generate the encyclopedia and the dives, so a future session can pick up where this one left off.
 
 ## Backups
