@@ -120,8 +120,9 @@ body.clean .pb{opacity:.25;transition:opacity .2s}body.clean .pb:hover{opacity:1
 .tabs button[aria-selected=true]{background:var(--pan);color:var(--ink);box-shadow:0 1px 3px rgba(20,30,40,.12)}
 .sp{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--mut);font-weight:500}
 .sp select,.sp input{border:1px solid var(--line);background:var(--pan);color:var(--ink);border-radius:999px;padding:6px 12px;min-height:38px;font-size:16px}
-.sp select{max-width:200px}.sp input{width:78px}.sp input:disabled{opacity:.45}
+.sp select{max-width:220px}#viewF{max-width:340px}.sp input{width:78px}#spPick{display:inline-flex;gap:8px}#spPick[hidden]{display:none}
 @media(max-width:640px){.tabs{width:100%}.tabs button{flex:none;padding:8px 13px}.sp{margin-left:0;width:100%;flex-wrap:wrap}.sp select{flex:1 1 40%;max-width:none}}
+@media(max-width:640px){#viewF{flex:1 1 calc(100% - 70px);max-width:none}#spPick{flex:1 1 100%}#spPick select{flex:1}}
 </style>
 <header class="top">
   <nav class="tabs" role="tablist">
@@ -134,7 +135,7 @@ body.clean .pb{opacity:.25;transition:opacity .2s}body.clean .pb:hover{opacity:1
     <button role="tab" data-v="dives">Deep dives</button>
     <button role="tab" data-v="credits">Art credits</button>
   </nav>
-  <div class="sp"><label for="bkF">Book</label><select id="bkF"></select><label for="spB">Story so far</label><select id="spB"></select><input id="spC" type="number" min="0" max="998" placeholder="End" aria-label="Up to chapter (0 = prologue)"><button class="ib" id="bmBtn" data-act="bookmark" title="Bookmark: where you're up to"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>Bookmark</span></button><button class="ib" data-act="search" aria-label="Search everything (press /)" title="Search (/)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Search</button></div>
+  <div class="sp"><label for="viewF">Showing</label><select id="viewF"></select><span id="spPick" hidden><select id="spB" aria-label="Up to book"></select><input id="spC" type="number" min="0" max="998" placeholder="End" aria-label="Up to chapter (0 = prologue, empty = end of book)"></span><select id="bkF" hidden aria-hidden="true" tabindex="-1"></select><button class="ib" id="bmBtn" data-act="bookmark" title="Bookmark: where you're up to"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>Bookmark</span></button><button class="ib" data-act="search" aria-label="Search everything (press /)" title="Search (/)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Search</button></div>
 </header>
 
 <style>
@@ -370,9 +371,17 @@ const dataToBlob=d=>{const m=/^data:([^;,]+)?(;base64)?,(.*)$/.exec(d||'');if(!m
 
 /* ---------- story point ---------- */
 const bookOpts=(v,first)=>first+BOOKS.map((b,i)=>`<option value="${i}" ${String(v)===String(i)?'selected':''}>${i+1}. ${esc(b[0])}</option>`).join('');
-function initSp(){$('#spB').innerHTML=bookOpts(sp.book,'<option value="">Everything (no filter)</option>');$('#spC').value=sp.ch;$('#spC').disabled=sp.book==='';$('#bkF').innerHTML=bookOpts(bk,'<option value="">All books</option>')}
-function spChange(){ls.set('rl-sp-own',true);sp={book:$('#spB').value,ch:$('#spC').value.trim()};$('#spC').disabled=sp.book==='';ls.set('rl-sp',sp);renderAll()}
-$('#spB').addEventListener('change',spChange);$('#bkF').addEventListener('change',()=>{bk=$('#bkF').value;ls.set('rl-bk',bk);sel=null;renderAll();renderInsp();requestAnimationFrame(fit)});$('#spC').addEventListener('input',spChange);
+function curMode(){const p=progress(),own=ls.get('rl-sp-own',false);if(bk!=='')return 'b:'+bk;if(sp.book==='')return p?'all':'read';if(!own&&p)return 'read';return 'to'}
+function initSp(){const p=progress(),m=curMode();
+  $('#viewF').innerHTML=`<option value="read">${p?`Everything I've read (to ${esc(posShort(p))})`:'Everything'}</option><optgroup label="Just one book">${BOOKS.map((b,i)=>(!p||i<=+p.book||String(i)===bk||Object.values(S.chapters).some(h=>+h.book===i))?`<option value="b:${i}">${esc(b[0])}${p&&String(p.book)===String(i)&&p.ch!==''?` (to ch ${+p.ch})`:''}</option>`:'').join('')}</optgroup><optgroup label="Other"><option value="to">Up to a chapter I pick…</option>${p?'<option value="all">Everything, including what I haven\'t read</option>':''}</optgroup>`;
+  $('#viewF').value=m;$('#spPick').hidden=m!=='to';$('#spB').innerHTML=bookOpts(sp.book===''?(p?p.book:'0'):sp.book,'');$('#spC').value=sp.ch;
+  $('#bkF').innerHTML=bookOpts(bk,'<option value="">All books</option>')}
+function setMode(m){const p=progress(),bmk=p?{book:p.book,ch:p.ch}:{book:'',ch:''};
+  if(m==='read'){bk='';ls.set('rl-sp-own',false);sp=bmk}else if(m==='all'){bk='';ls.set('rl-sp-own',true);sp={book:'',ch:''}}
+  else if(m==='to'){bk='';ls.set('rl-sp-own',true);if(sp.book==='')sp=p?bmk:{book:'0',ch:''}}else if(/^b:\d+$/.test(m)){bk=m.slice(2);ls.set('rl-sp-own',false);sp=bmk}
+  ls.set('rl-bk',bk);ls.set('rl-sp',sp);sel=null;initSp();renderAll();renderInsp();syncBookmarkBtn();requestAnimationFrame(()=>{if(view==='map')fit()})}
+function spChange(){ls.set('rl-sp-own',true);bk='';ls.set('rl-bk',bk);sp={book:$('#spB').value,ch:$('#spC').value.trim()};ls.set('rl-sp',sp);renderAll();syncBookmarkBtn()}
+$('#viewF').addEventListener('change',e=>setMode(e.target.value));$('#spB').addEventListener('change',spChange);$('#bkF').addEventListener('change',()=>{bk=$('#bkF').value;ls.set('rl-bk',bk);sel=null;renderAll();renderInsp();requestAnimationFrame(fit)});$('#spC').addEventListener('input',spChange);
 
 /* ---------- tree ---------- */
 const W=200,H=60,activeStates=c=>{const t=scrub();return(c.states||[]).filter(s=>s.on&&posOf(s.at)<=t)};
@@ -726,7 +735,7 @@ function applyBookmarkDefault(){const p=progress();if(p&&!ls.get('rl-sp-own',fal
 function openBookmark(){const p=progress();
   openM(`<form class="f"><h2>Bookmark</h2><p class="help">${p?`Reading progress: <b>${esc(posLbl(p))}</b>. With the bookmark on, nothing after this point is shown anywhere on the site.`:'No bookmark yet.'}</p>
   <div data-edit><label>I'm up to</label>${posField('bm',p||{book:sp.book,ch:sp.ch})}<p class="help">Set this to the last chapter you've finished.</p></div>
-  <div class="acts">${p?'<button type="button" class="btn" data-act="bmShow">Hide everything after the bookmark</button>':''}<button type="button" class="btn" data-act="bmAll">Show everything</button><button class="btn pri" data-edit>Save bookmark</button></div></form>`,
+  <div class="acts">${p?'<button type="button" class="btn" data-act="bmShow">Show everything I&#39;ve read</button>':''}<button type="button" class="btn" data-act="bmAll">Show everything, including unread</button><button class="btn pri" data-edit>Save bookmark</button></div></form>`,
   async fd=>{const q=readPos(fd,'bm');if(q.book===''){status('Pick a book.');return}S.meta.progress={id:'progress',book:q.book,ch:q.ch};ls.set('rl-sp-own',false);sp={book:q.book,ch:q.ch};ls.set('rl-sp',sp);initSp();closeM();await persist('meta','progress');renderAll();status('Bookmark saved: '+posLbl(q))})}
 
 /* ---------- search ---------- */
@@ -747,7 +756,7 @@ function renderSearch(raw){const q=raw.trim().toLowerCase(),box=$('#sres');if(!b
     sec('Deep dives',dvs.map(({d,i,f})=>`<button class="sr" data-act="dvOpen" data-d="${esc(d.id)}"><b>${esc(i.t)}</b><small>${esc(dvTitle(d))} · ${snippet(f,q)}</small></button>`).join(''))+
     sec('Artists',[...new Map(arts.map(p=>[p.artist,p])).values()].map(p=>`<button class="sr" data-act="crGo" data-n="${esc(p.artist)}"><b>${esc(p.artist)}</b><small>Art credits</small></button>`).join(''))
     :'<p class="help">Nothing found up to your story point.</p>'}
-function setBk(v){bk=String(v);$('#bkF').value=bk;ls.set('rl-bk',bk)}
+function setBk(v){bk=String(v);ls.set('rl-bk',bk);initSp()}
 function goChapter(id){const h=S.chapters[id];closeM();
   if(!h){status('There are no notes for that chapter yet.');return}
   if(!chVisible(h)){status(`${posLbl(h)} is past your story point. Move "Story so far" forward to see it.`);return}
@@ -1073,8 +1082,8 @@ async function applyUpdates(){let u;try{const r=await fetch('updates.json?v='+Da
 /* ---------- actions for new features ---------- */
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]');if(!b||b.tagName==='INPUT')return;const a=b.dataset.act;
   if(a==='bookmark')openBookmark();
-  else if(a==='bmShow'){const p=progress();if(p){ls.set('rl-sp-own',false);sp={...p};ls.set('rl-sp',sp);initSp();closeM();renderAll();syncBookmarkBtn()}}
-  else if(a==='bmAll'){ls.set('rl-sp-own',true);sp={book:'',ch:''};ls.set('rl-sp',sp);initSp();closeM();renderAll();syncBookmarkBtn()}
+  else if(a==='bmShow'){closeM();setMode('read')}
+  else if(a==='bmAll'){closeM();setMode('all')}
   else if(a==='search')openSearch();
   else if(a==='chGo')goChapter(b.dataset.h);
   else if(a==='dvOpen')openDive(b.dataset.d);else if(a==='dvMotif'){closeM();showView('dives');$('#dvQ').value='';$('#dvS').value='';renderDives();$('#dvM').value=b.dataset.m;renderDives();scrollTo(0,0)}else if(a==='dvClear'){$('#dvQ').value='';$('#dvM').value='';renderDives()}
