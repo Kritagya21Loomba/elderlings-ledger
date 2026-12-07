@@ -114,8 +114,8 @@
        "x-farseers"
       ],
       "map": {
-       "x": 608,
-       "y": 170
+       "x": 690,
+       "y": 186
       }
      }
     },
@@ -161,8 +161,8 @@
        "x-buckkeep"
       ],
       "map": {
-       "x": 626,
-       "y": 190
+       "x": 676,
+       "y": 202
       }
      }
     },
@@ -217,8 +217,8 @@
        "x-red-ship-war"
       ],
       "map": {
-       "x": 648,
-       "y": 122
+       "x": 668,
+       "y": 118
       }
      }
     },
@@ -254,8 +254,8 @@
        "x-six-duchies"
       ],
       "map": {
-       "x": 604,
-       "y": 258
+       "x": 732,
+       "y": 318
       }
      }
     },
@@ -301,8 +301,8 @@
        "x-red-ship-war"
       ],
       "map": {
-       "x": 612,
-       "y": 62
+       "x": 618,
+       "y": 52
       }
      }
     },
@@ -356,8 +356,8 @@
        "x-six-duchies"
       ],
       "map": {
-       "x": 500,
-       "y": 205
+       "x": 548,
+       "y": 228
       }
      }
     },
@@ -402,8 +402,8 @@
        "x-mountain-kingdom"
       ],
       "map": {
-       "x": 392,
-       "y": 252
+       "x": 440,
+       "y": 232
       }
      }
     },
@@ -497,8 +497,8 @@
        "x-mountain-kingdom"
       ],
       "map": {
-       "x": 292,
-       "y": 242
+       "x": 340,
+       "y": 200
       }
      }
     },
@@ -542,8 +542,8 @@
       ],
       "related": [],
       "map": {
-       "x": 424,
-       "y": 266
+       "x": 466,
+       "y": 256
       }
      }
     },
@@ -580,8 +580,8 @@
        "x-red-ship-war"
       ],
       "map": {
-       "x": 632,
-       "y": 232
+       "x": 726,
+       "y": 262
       }
      }
     },
@@ -618,8 +618,8 @@
        "x-skill"
       ],
       "map": {
-       "x": 642,
-       "y": 206
+       "x": 712,
+       "y": 228
       }
      }
     },
@@ -653,8 +653,8 @@
       ],
       "related": [],
       "map": {
-       "x": 586,
-       "y": 150
+       "x": 650,
+       "y": 168
       }
      }
     },
@@ -692,8 +692,8 @@
        "x-skill-pillars"
       ],
       "map": {
-       "x": 112,
-       "y": 146
+       "x": 40,
+       "y": 150
       }
      }
     },
@@ -740,8 +740,8 @@
        "x-skill"
       ],
       "map": {
-       "x": 226,
-       "y": 152
+       "x": 180,
+       "y": 172
       }
      }
     },
@@ -779,7 +779,7 @@
        "x-skill-pillars"
       ],
       "map": {
-       "x": 160,
+       "x": 110,
        "y": 104
       }
      }
@@ -819,8 +819,8 @@
        "x-verity-quest"
       ],
       "map": {
-       "x": 126,
-       "y": 200
+       "x": 60,
+       "y": 216
       }
      }
     },
@@ -923,8 +923,8 @@
        "x-newcomers"
       ],
       "map": {
-       "x": 512,
-       "y": 478
+       "x": 432,
+       "y": 476
       }
      }
     },
@@ -962,8 +962,8 @@
        "x-pirate-isles"
       ],
       "map": {
-       "x": 634,
-       "y": 592
+       "x": 522,
+       "y": 640
       }
      }
     },
@@ -1002,8 +1002,8 @@
        "x-pirate-isles"
       ],
       "map": {
-       "x": 716,
-       "y": 664
+       "x": 642,
+       "y": 762
       }
      }
     },
@@ -3364,6 +3364,240 @@
       "book": "3",
       "ch": "4"
      }
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07-map-layout",
+   "note": "Map pins moved to the new map layout",
+   "ops": [
+    {
+     "op": "merge",
+     "col": "codex",
+     "id": "x-buckkeep",
+     "data": {
+      "map": {
+       "x": 690,
+       "y": 186
+      }
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "codex",
+     "id": "x-buckkeep-town",
+     "data": {
+      "map": {
+       "x": 676,
+       "y": 202
+      }
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "codex",
+     "id": "x-forge",
+     "data": {
+      "map": {
+       "x": 668,
+       "y": 118
+      }
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "codex",
+     "id": "x-rippon",
+     "data": {
+      "map": {
+       "x": 732,
+       "y": 318
+      }
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "codex",
+     "id": "x-bearns",
+     "data": {
+      "map": {
+       "x": 618,
+       "y": 52
+      }
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "codex",
+     "id": "x-tradeford",
+     "data": {
+      "map": {
+       "x": 548,
+       "y": 228
+      }
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "codex",
+     "id": "x-moonseye",
+     "data": {
+      "map": {
+       "x": 440,
+       "y": 232
+      }
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "codex",
+     "id": "x-jhaampe",
+     "data": {
+      "map": {
+       "x": 340,
+       "y": 200
+      }
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "codex",
+     "id": "x-blue-lake",
+     "data": {
+      "map": {
+       "x": 466,
+       "y": 256
+      }
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "codex",
+     "id": "x-neatbay",
+     "data": {
+      "map": {
+       "x": 726,
+       "y": 262
+      }
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "codex",
+     "id": "x-siltbay",
+     "data": {
+      "map": {
+       "x": 712,
+       "y": 228
+      }
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "codex",
+     "id": "x-witness-stones",
+     "data": {
+      "map": {
+       "x": 650,
+       "y": 168
+      }
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "codex",
+     "id": "x-elderling-city",
+     "data": {
+      "map": {
+       "x": 40,
+       "y": 150
+      }
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "codex",
+     "id": "x-skill-road",
+     "data": {
+      "map": {
+       "x": 180,
+       "y": 172
+      }
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "codex",
+     "id": "x-stone-garden",
+     "data": {
+      "map": {
+       "x": 110,
+       "y": 104
+      }
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "codex",
+     "id": "x-quarry",
+     "data": {
+      "map": {
+       "x": 60,
+       "y": 216
+      }
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "codex",
+     "id": "x-bingtown",
+     "data": {
+      "map": {
+       "x": 432,
+       "y": 476
+      }
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "codex",
+     "id": "x-divvytown",
+     "data": {
+      "map": {
+       "x": 522,
+       "y": 640
+      }
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "codex",
+     "id": "x-others-island",
+     "data": {
+      "map": {
+       "x": 642,
+       "y": 762
+      }
+     },
+     "ifMissing": "skip"
     }
    ]
   }

@@ -816,14 +816,14 @@ function blob(cx,cy,r,seed,n=9){let s=seed;const rnd=()=>{s=(s*9301+49297)%23328
 const WX0=-340,WY0=-440,WW=1700,WH=1800;
 const WG=(()=>{let q=1;const seed=n=>{q=n},r=()=>{q=(q*9301+49297)%233280;return q/233280},f=n=>(+n).toFixed(1);
   const wob=(pts,closed,amp,sd)=>{seed(sd);let P=pts;for(const a of[amp,amp*.42]){const out=[],n=closed?P.length:P.length-1;for(let i=0;i<n;i++){const p=P[i],o=P[(i+1)%P.length];out.push(p);const dx=o[0]-p[0],dy=o[1]-p[1],L=Math.hypot(dx,dy)||1,k=Math.max(1,Math.round(L/(a*2.4)));for(let j=1;j<k;j++){const t=j/k,m=(r()-.5)*2*a;out.push([p[0]+dx*t-dy/L*m,p[1]+dy*t+dx/L*m])}}if(!closed)out.push(P[P.length-1]);P=out}return P.map(p=>[+p[0].toFixed(1),+p[1].toFixed(1)])};
-  const coast=[[592,-160],[598,0],[636,36],[624,86],[662,116],[640,150],[612,172],[634,204],[612,236],[652,262],[614,292],[572,302],[588,332],[560,362],[578,402],[542,432],[556,462],[512,480],[472,498],[502,522],[522,562],[494,604],[516,644],[482,690],[500,760],[474,830],[498,900],[470,980],[492,1050],[466,1130],[488,1210],[472,1300],[480,1500]];
-  const cpts=wob(coast,false,7,5),cpath=catmull(cpts,false),landPath=`M-2000,-2000 L592,-2000 L592,-160 ${cpath.replace(/^M[^C]+/,'')} L480,2760 L-2000,2760 Z`;
+  const coast=[[560,-160],[574,-40],[600,14],[640,40],[672,76],[664,110],[698,138],[688,170],[710,190],[736,212],[722,246],[750,280],[730,312],[758,344],[744,378],[712,398],[676,404],[648,420],[612,414],[580,430],[548,424],[520,440],[488,444],[462,438],[440,452],[428,476],[442,502],[424,532],[438,566],[414,600],[428,640],[402,680],[416,722],[394,770],[406,830],[382,890],[396,950],[370,1020],[382,1100],[358,1200],[368,1300],[360,1500]];
+  const cpts=wob(coast,false,7,5),cpath=catmull(cpts,false),landPath=`M-2000,-2000 L560,-2000 L560,-160 ${cpath.replace(/^M[^C]+/,'')} L360,2760 L-2000,2760 Z`;
   // islands: [x,y,r,seed,stretch,angle]
-  const isl=[[806,74,28,7,1.5,-.5],[872,124,22,11,1.3,.3],[828,176,17,5,1.6,-.2],[910,200,20,3,1.2,.8],[762,142,12,13,1.4,0],[950,120,11,41,1.5,-.6],[860,30,13,43,1.3,.4],
-    [590,566,15,17,2.1,1.2],[630,596,16,19,2.4,1.1],[604,636,12,23,2,1.3],[664,624,11,29,1.8,.9],[556,612,9,31,1.6,1.4],[716,664,11,37,1.4,.2],[690,580,8,47,1.7,1],[650,660,9,53,1.9,1.2],[574,676,10,59,1.8,1.3],[560,860,14,61,2,1.2],[600,900,10,67,1.7,1],[548,950,9,71,1.6,1.4],[700,1000,12,73,1.4,.3]];
+  const isl=[[806,70,26,7,1.6,-.5],[872,122,20,11,1.4,.3],[842,26,14,43,1.5,.4],[934,172,22,3,1.3,.7],[790,152,12,13,1.4,0],[962,92,12,41,1.5,-.6],[902,232,10,5,1.6,-.2],[1010,40,15,9,1.4,.2],
+    [472,520,10,17,2.4,1.4],[504,562,13,19,2.9,1.5],[468,612,9,23,2.2,1.35],[522,640,15,29,3,1.45],[478,692,11,31,2.6,1.5],[540,722,12,37,2.4,1.3],[490,768,14,47,3,1.55],[556,808,10,53,2,1.4],[500,850,12,59,2.6,1.45],[594,690,8,61,1.6,1],[642,762,12,67,1.8,.8],[600,548,7,71,1.5,1.2],[460,920,11,73,2.4,1.5],[520,960,9,79,2,1.3]];
   const islPts=isl.map(([x,y,rr,sd,st,an])=>{seed(sd);const n=12,pts=[];for(let i=0;i<n;i++){const a=i/n*Math.PI*2,k=rr*(.74+r()*.42),px=Math.cos(a)*k*st,py=Math.sin(a)*k;pts.push([x+px*Math.cos(an)-py*Math.sin(an),y+px*Math.sin(an)+py*Math.cos(an)])}return wob(pts,true,2.2,sd+1)});
   const islP=islPts.map(p=>catmull(p,true));
-  const rivers=[wob([[424,266],[452,244],[480,214],[510,204],[552,192],[584,184],[612,172]],false,1.6,61),wob([[300,522],[340,512],[382,500],[420,510],[444,512],[472,498]],false,1.6,67),wob([[180,350],[230,372],[262,410],[300,450],[318,500],[322,515]],false,1.6,71)];
+  const rivers=[wob([[470,252],[506,240],[548,226],[596,214],[640,202],[676,190],[694,180]],false,1.6,61),wob([[80,330],[140,350],[200,378],[262,404],[322,428],[374,446],[410,458],[434,468]],false,1.6,67),wob([[560,60],[590,90],[620,112],[652,124],[668,122]],false,1.4,71)];
   return{r,seed,f,cpath,landPath,islP,isl,rivers:rivers.map(p=>catmull(p,false))}})();
 
 function worldWashSVG(R){const{cpath,landPath,islP}=WG,W=Math.round(WW*R),H=Math.round(WH*R),U=`filterUnits="userSpaceOnUse" x="${WX0}" y="${WY0}" width="${WW}" height="${WH}"`;
@@ -842,8 +842,8 @@ function worldWashSVG(R){const{cpath,landPath,islP}=WG,W=Math.round(WW*R),H=Math
   ${stroke(120,'#7fa9cc',.45,'b40')}${stroke(56,'#4f82b3',.55,'b22')}${stroke(20,'#2f6597',.6,'b5')}
   <path d="${landPath}" fill="#f4dfbd"/>${islP.map(d=>`<path d="${d}" fill="#f2d6ae"/>`).join('')}
   <g clip-path="url(#lc)">
-  ${blobs([[520,170,170,190,'#f7e8c8',.9],[480,40,160,90,'#f5e6c6',.8],[500,410,190,110,'#efc58d',.75],[90,470,200,170,'#efd2a4',.8],[300,690,260,120,'#e9cf9c',.7],[840,130,140,110,'#efcf9f',.7],[630,620,130,80,'#e9bb80',.7]],'b40')}
-  ${blobs([[220,130,200,60,'#d18a52',.75],[230,262,170,50,'#d18a52',.6],[90,200,80,90,'#d7a06a',.5],[400,512,130,40,'#8fae5e',.7],[330,650,100,50,'#9bb565',.6],[462,184,40,26,'#9cb862',.7]],'b22')}
+  ${blobs([[600,240,170,190,'#f7e8c8',.9],[620,60,130,80,'#f5e6c6',.8],[490,390,150,70,'#efc58d',.8],[140,520,260,160,'#efd2a4',.8],[250,700,240,120,'#e9cf9c',.7],[880,130,140,110,'#efcf9f',.7],[520,720,90,200,'#e9bb80',.7]],'b40')}
+  ${blobs([[160,140,300,70,'#d18a52',.75],[200,262,240,55,'#d18a52',.6],[-60,200,160,100,'#d7a06a',.5],[320,440,130,40,'#8fae5e',.7],[230,650,100,50,'#9bb565',.6],[500,150,40,26,'#9cb862',.7]],'b22')}
   <rect x="${WX0}" y="${WY0}" width="${WW}" height="${WH}" filter="url(#land1)" opacity=".38"/><rect x="${WX0}" y="${WY0}" width="${WW}" height="${WH}" filter="url(#land2)" opacity=".5"/>
   ${stroke(34,'#c98a52',.35,'b12')}${stroke(9,'#b8743f',.45,'b2')}</g>
   <rect x="${WX0}" y="${WY0}" width="${WW}" height="${WH}" filter="url(#fib)" opacity=".35"/><rect x="${WX0}" y="${WY0}" width="${WW}" height="${WH}" filter="url(#grain)" opacity=".5"/></svg>`}
@@ -866,35 +866,35 @@ const WORLD=(()=>{const{r,seed,f,cpath,landPath,islP,isl,rivers}=WG;
     return o};
   // ranges: dense core plus foothills, drawn back to front
   const peaks=[];seed(7);
-  const core=(x,y)=>Math.max(Math.exp(-(((y-(128-(x-200)*.08))/52)**2)),.85*Math.exp(-(((y-(262+(x-200)*.03))/44)**2)));
-  const inside=(x,y)=>x>20+(y>250?70:0)+Math.sin(y*.07)*12&&x<398-(y-96)*.1&&y>78+Math.sin(x*.05)*10&&y<350-(x<150?25:0)+Math.sin(x*.09)*10;
-  for(let gy=76;gy<360;gy+=14)for(let gx=10;gx<410;gx+=19){const x=gx+(r()-.5)*14+((gy/14)%2)*9,y=gy+(r()-.5)*8;if(!inside(x,y))continue;const c=core(x,y);if(r()>.55+c*.45)continue;peaks.push([x,y,7+c*15+r()*5,1])}
-  seed(17);for(let i=0;i<46;i++){const x=-60+r()*230,y=380+r()*240;if(r()<.4)continue;peaks.push([x,y,5+r()*4,0])}
-  for(let i=0;i<16;i++){peaks.push([430+r()*140,40+r()*60,5+r()*3.5,0])}
-  for(let i=0;i<10;i++){peaks.push([820+r()*80,90+r()*70,4+r()*3,0])}
+  const core=(x,y)=>Math.max(Math.exp(-(((y-(140-(x-200)*.05))/56)**2)),.85*Math.exp(-(((y-(262+(x-200)*.03))/44)**2)));
+  const inside=(x,y)=>x>-260&&x<432-(y-60)*.12+Math.sin(y*.08)*8&&y>58+Math.sin(x*.05)*12&&y<338-(x<60?40:0)+Math.sin(x*.09)*10;
+  for(let gy=50;gy<350;gy+=14)for(let gx=-260;gx<440;gx+=19){const x=gx+(r()-.5)*14+((gy/14)%2)*9,y=gy+(r()-.5)*8;if(!inside(x,y))continue;const c=core(x,y);if(r()>(x<-20?.25:.55)+c*.45)continue;peaks.push([x,y,7+c*15+r()*5,1])}
+  seed(17);for(let i=0;i<60;i++){const x=-120+r()*340,y=390+r()*260;if(r()<.4||(x>200&&y<500))continue;peaks.push([x,y,5+r()*4,0])}
+  for(let i=0;i<14;i++){peaks.push([470+r()*110,30+r()*40,5+r()*3.5,0])}
+  for(let i=0;i<12;i++){peaks.push([800+r()*130,60+r()*110,4+r()*3,0])}
   peaks.sort((a,b)=>a[1]-b[1]);seed(29);let MT='';peaks.forEach(([x,y,h,d])=>{MT+=mtn(x,y,h,d||h>8)});
   // trees
   const tree=(x,y,rr,c)=>`<circle cx="${f(x+rr*.3)}" cy="${f(y+rr*.35)}" r="${f(rr)}" class="tS"/><circle cx="${f(x)}" cy="${f(y)}" r="${f(rr)}" class="t${c}"/><path d="M${f(x)},${f(y+rr)} v${f(rr*.7)}" class="tT"/>`;
   const pine=(x,y,h)=>`<path d="M${f(x)},${f(y-h)} L${f(x+h*.5)},${f(y)} L${f(x-h*.5)},${f(y)}Z" class="pn"/><path d="M${f(x)},${f(y-h)} L${f(x+h*.5)},${f(y)} L${f(x)},${f(y)}Z" class="pnS"/><path d="M${f(x)},${f(y)} v${f(h*.25)}" class="tT"/>`;
   const TL=[];seed(3);
   const wood=(cx,cy,rx,ry,n,rmin,rmax,skip)=>{for(let i=0;i<n;i++){const a=r()*Math.PI*2,k=Math.sqrt(r()),x=cx+Math.cos(a)*k*rx,y=cy+Math.sin(a)*k*ry;if(skip&&skip(x,y))continue;TL.push(['t',x,y,rmin+r()*(rmax-rmin),Math.floor(r()*3)])}};
-  wood(400,500,92,36,170,2.6,4.4,(x,y)=>Math.abs(y-(522-(x-300)*.13))<4||(x>470&&y<498));wood(462,180,36,22,46,2.3,3.8);wood(290,650,95,44,110,2.4,4);wood(560,80,30,14,20,2.2,3.4);wood(30,560,50,30,40,2.4,3.6);wood(560,250,14,9,10,2.2,3);wood(520,110,16,10,12,2.2,3.2);wood(600,120,12,8,8,2.2,3);wood(470,430,14,9,9,2.2,3);wood(780,140,10,8,7,2,2.8);
-  seed(11);for(let i=0;i<60;i++){const y=130+r()*200,x=392-(y-96)*.1+r()*30;TL.push(['p',x,y,6+r()*3])}for(let i=0;i<30;i++)TL.push(['p',170+r()*220,346+r()*30,5.5+r()*2.5]);
+  wood(320,440,110,32,180,2.6,4.4,(x,y)=>Math.abs(y-(404+(x-262)*.42))<4||x>420);wood(500,150,36,22,46,2.3,3.8);wood(230,650,95,44,110,2.4,4);wood(590,74,26,12,18,2.2,3.4);wood(-60,560,50,30,40,2.4,3.6);wood(600,290,16,10,12,2.2,3);wood(540,170,14,9,10,2.2,3.2);wood(690,290,12,8,8,2.2,3);wood(510,380,14,9,9,2.2,3);wood(870,140,10,8,7,2,2.8);wood(640,360,12,8,8,2.2,3);
+  seed(11);for(let i=0;i<60;i++){const y=80+r()*240,x=432-(y-60)*.12+r()*26;TL.push(['p',x,y,6+r()*3])}for(let i=0;i<40;i++)TL.push(['p',40+r()*360,334+r()*30,5.5+r()*2.5]);
   let TR='';TL.sort((a,b)=>a[2]-b[2]).forEach(t=>{TR+=t[0]==='t'?tree(t[1],t[2],t[3],t[4]):pine(t[1],t[2],t[3])});
   // grass, marsh, waves
-  let GR='',MS='';seed(23);for(let i=0;i<46;i++){const x=432+r()*120,y=350+r()*100;if(x>545-(y-340)*.2)continue;GR+=`M${f(x-4)},${f(y)} l1.5,-4 M${f(x)},${f(y)} l0,-5 M${f(x+4)},${f(y)} l-1.5,-4 `}
-  seed(5);for(let i=0;i<34;i++){const x=310+r()*170,y=508+r()*34;MS+=`M${f(x-3.5)},${f(y)} h7 M${f(x-2)},${f(y+2.5)} h4 `}
+  let GR='',MS='';seed(23);for(let i=0;i<50;i++){const x=450+r()*130,y=345+r()*80;if(y>420-(x-450)*.05)continue;GR+=`M${f(x-4)},${f(y)} l1.5,-4 M${f(x)},${f(y)} l0,-5 M${f(x+4)},${f(y)} l-1.5,-4 `}
+  seed(5);for(let i=0;i<34;i++){const x=230+r()*190,y=420+r()*40;if(Math.abs(y-(404+(x-262)*.42))<5)continue;MS+=`M${f(x-3.5)},${f(y)} h7 M${f(x-2)},${f(y+2.5)} h4 `}
   const wave=(x,y,s,fl)=>`<g transform="translate(${x},${y}) scale(${fl?-s:s},${s})"><path d="M-22,6 C-14,6 -10,-2 -2,-8 C5,-13 15,-10 15,-3 C15,3 8,4 6,0 C4,-4 9,-6 11,-3" class="wvF"/><path d="M-22,6 C-14,6 -10,-2 -2,-8 C5,-13 15,-10 15,-3 C15,3 8,4 6,0 C4,-4 9,-6 11,-3" class="wvI"/><path d="M-6,6 C0,4 3,1 8,4 C12,6 18,6 24,5" class="wvI t"/></g>`;
-  const WV=[[760,250,1.5],[1000,420,1.3,1],[880,560,1.6],[1060,700,1.2,1],[700,470,1.3],[1120,170,1.4],[990,40,1.2,1],[800,780,1.5],[1180,520,1.5,1],[690,860,1.3,1]].map(a=>wave(...a)).join('');
+  const WV=[[1080,420,1.4],[990,330,1.2,1],[700,450,1.3],[860,470,1.5],[740,660,1.3,1],[660,880,1.4],[1000,780,1.2,1],[1120,220,1.4],[1160,520,1.4,1],[600,1000,1.3]].map(a=>wave(...a)).join('');
   // compass rose and lines
-  const RX=980,RY=640;let RL='';for(let i=0;i<16;i++){const a=i/16*Math.PI*2;RL+=`M${f(RX+Math.cos(a)*48)},${f(RY+Math.sin(a)*48)} L${f(RX+Math.cos(a)*1200)},${f(RY+Math.sin(a)*1200)} `}
+  const RX=900,RY=610;let RL='';for(let i=0;i<16;i++){const a=i/16*Math.PI*2;RL+=`M${f(RX+Math.cos(a)*48)},${f(RY+Math.sin(a)*48)} L${f(RX+Math.cos(a)*1200)},${f(RY+Math.sin(a)*1200)} `}
   let ROSE='';const pt=(a,L,wd,cls)=>{const c=Math.cos(a),s=Math.sin(a),px=-s,py=c,tip=[c*L,s*L],l=[px*wd,py*wd],rr=[-px*wd,-py*wd];return`<path d="M0,0 L${f(l[0])},${f(l[1])} L${f(tip[0])},${f(tip[1])}Z" class="${cls[0]}"/><path d="M0,0 L${f(rr[0])},${f(rr[1])} L${f(tip[0])},${f(tip[1])}Z" class="${cls[1]}"/>`};
   for(let i=0;i<8;i++)ROSE+=pt(i/8*Math.PI*2+Math.PI/8,24,4.5,['rpL','rpD']);for(let i=0;i<4;i++)ROSE+=pt(i/4*Math.PI*2+Math.PI/4,32,6,['rpL','rpD']);for(let i=0;i<4;i++)ROSE+=pt(i/4*Math.PI*2,44,8,['rpL','rpD']);
   // a small ship and a sea serpent
-  const SHIP=`<g transform="translate(860,500) scale(1.3)" class="ship"><path d="M-30,4 C-22,16 20,16 32,0 L26,1 C14,6 -16,7 -30,4Z" class="hull"/><path d="M-26,6 C-14,11 14,11 28,3" class="inkT"/><path d="M32,0 C38,-4 40,-10 37,-14" class="inkT"/><path d="M-6,4 V-46 M12,3 V-38 M-22,4 V-30" class="mast"/>
+  const SHIP=`<g transform="translate(660,540) scale(1.3)" class="ship"><path d="M-30,4 C-22,16 20,16 32,0 L26,1 C14,6 -16,7 -30,4Z" class="hull"/><path d="M-26,6 C-14,11 14,11 28,3" class="inkT"/><path d="M32,0 C38,-4 40,-10 37,-14" class="inkT"/><path d="M-6,4 V-46 M12,3 V-38 M-22,4 V-30" class="mast"/>
     <path d="M-17,-42 C-8,-40 3,-40 7,-43 C6,-30 6,-20 7,-8 C2,-5 -10,-5 -17,-8 C-16,-20 -16,-30 -17,-42Z" class="sail"/><path d="M4,-34 C10,-33 16,-33 20,-35 C19,-26 19,-18 20,-10 C16,-8 9,-8 4,-10 C5,-18 5,-26 4,-34Z" class="sail"/><path d="M-30,-26 C-26,-25 -20,-25 -15,-27 C-15,-21 -15,-16 -15,-12 C-19,-11 -25,-11 -29,-12Z" class="sail"/>
     <path d="M-6,-46 L4,-50 L-6,-53Z" class="flag"/><path d="M-40,14 q6,-4 12,0 t12,0 M18,13 q6,-4 12,0 t12,0" class="inkT"/></g>`;
-  const SERP=`<g transform="translate(930,300) scale(1.15)" class="serp"><path d="M-48,6 C-46,-12 -30,-12 -28,6 M-18,6 C-16,-16 6,-16 8,6 M18,6 C20,-10 32,-12 36,-4" class="sB"/><path d="M-48,6 C-46,-12 -30,-12 -28,6 M-18,6 C-16,-16 6,-16 8,6 M18,6 C20,-10 32,-12 36,-4" class="sF"/>
+  const SERP=`<g transform="translate(820,380) scale(1.15)" class="serp"><path d="M-48,6 C-46,-12 -30,-12 -28,6 M-18,6 C-16,-16 6,-16 8,6 M18,6 C20,-10 32,-12 36,-4" class="sB"/><path d="M-48,6 C-46,-12 -30,-12 -28,6 M-18,6 C-16,-16 6,-16 8,6 M18,6 C20,-10 32,-12 36,-4" class="sF"/>
     <path d="M34,-6 C38,-14 50,-16 54,-10 C56,-6 50,-3 44,-4 C40,-4 37,-3 34,-6Z" class="sH"/><circle cx="47" cy="-10" r="1.3" class="sE"/><path d="M-56,8 q4,-3 8,0 M-30,8 q4,-3 8,0 M-22,8 q4,-3 8,0 M6,8 q4,-3 8,0 M14,8 q4,-3 8,0" class="inkT"/></g>`;
   const lbl=(x,y,t,c,rot)=>`<text x="${x}" y="${y}" class="${c}"${rot?` transform="rotate(${rot} ${x} ${y})"`:''}>${t}</text>`;
   return `<rect x="-3000" y="-3000" width="7000" height="7000" fill="#c4dbe8"/><path d="${landPath}" fill="#efd6ae"/>${islP.map(d=>`<path d="${d}" fill="#f2dbb6"/>`).join('')}
@@ -902,14 +902,14 @@ const WORLD=(()=>{const{r,seed,f,cpath,landPath,islP,isl,rivers}=WG;
   <clipPath id="seaC"><path clip-rule="evenodd" d="M-3000,-3000 h7000 v7000 h-7000Z ${landPath} ${islP.join(' ')}"/></clipPath><path d="${RL}" class="rl" clip-path="url(#seaC)"/>${WV}
   <path d="${cpath}" class="coast"/>${islP.map(d=>`<path d="${d}" class="coast i"/>`).join('')}
   ${rivers.map((d,i)=>`<path d="${d}" class="rvW${i===1?' g':''}"/><path d="${d}" class="rvI"/>`).join('')}
-  <path d="M424,266 m-22,0 c0,-8 12,-12 24,-11 c13,1 21,6 20,12 c-1,6 -12,9 -24,8 c-12,-1 -20,-4 -20,-9Z" class="lake"/>
+  <path d="M466,256 m-22,0 c0,-8 12,-12 24,-11 c13,1 21,6 20,12 c-1,6 -12,9 -24,8 c-12,-1 -20,-4 -20,-9Z" class="lake"/>
   <path d="${GR}" class="gr"/><path d="${MS}" class="ms"/><g>${TR}</g><g>${MT}</g>
-  <path d="M404,30 C398,120 414,220 420,330 M420,330 C470,322 530,318 582,322 M430,452 C470,448 510,452 548,458" class="border"/>
+  <path d="M448,20 C440,120 452,220 446,328 M446,328 C500,334 560,340 604,360 C618,380 614,400 612,414 M446,328 C400,370 330,380 240,372" class="border"/>
   ${SHIP}${SERP}
   <g transform="translate(${RX},${RY})"><circle r="50" class="rc1"/><circle r="46" class="rc2"/><circle r="38" class="rc3"/>${ROSE}<circle r="3.2" class="rc4"/><text y="-56" class="rn">N</text></g>
-  ${lbl(512,128,'Six Duchies','rg')}${lbl(196,334,'Mountain Kingdom','rg')}${lbl(482,394,'Chalced','rg')}${lbl(380,560,'Rain Wilds','rg md')}${lbl(905,252,'Out Islands','rg md')}${lbl(640,706,'Pirate Isles','rg md')}${lbl(400,742,'toward Jamaillia','rg sm')}
-  ${lbl(548,172,'Buck','dc')}${lbl(520,298,'Shoaks','dc')}${lbl(470,144,'Tilth','dc')}${lbl(468,292,'Farrow','dc')}
-  ${lbl(760,380,'the sea','seal')}${lbl(1120,520,'the open ocean','seal')}`})();
+  ${lbl(590,322,'Six Duchies','rg')}${lbl(250,308,'Mountain Kingdom','rg')}${lbl(512,398,'Chalced','rg')}${lbl(300,494,'Rain Wilds','rg md')}${lbl(900,272,'Out Islands','rg md')}${lbl(614,602,'Pirate Isles','rg md')}${lbl(270,742,'toward Jamaillia','rg sm')}
+  ${lbl(626,150,'Buck','dc')}${lbl(668,388,'Shoaks','dc')}${lbl(492,118,'Tilth','dc')}${lbl(508,290,'Farrow','dc')}
+  ${lbl(790,470,'the sea','seal')}${lbl(1110,640,'the open ocean','seal')}`})();
 (function paper(){try{const n=512,cv=document.createElement('canvas');cv.width=cv.height=n;const c=cv.getContext('2d');let q=41;const r=()=>{q=(q*9301+49297)%233280;return q/233280};
   for(let i=0;i<70;i++){const x=r()*n,y=r()*n,rad=30+r()*120,a=.03+r()*.05;for(const dx of[-n,0,n])for(const dy of[-n,0,n]){const g=c.createRadialGradient(x+dx,y+dy,0,x+dx,y+dy,rad);g.addColorStop(0,`rgba(120,95,55,${a})`);g.addColorStop(1,'rgba(120,95,55,0)');c.fillStyle=g;c.fillRect(x+dx-rad,y+dy-rad,rad*2,rad*2)}}
   const im=c.getImageData(0,0,n,n),d=im.data;for(let i=0;i<d.length;i+=4){const v=(r()-.5)*34;d[i]=Math.max(0,Math.min(255,(d[i]||255)+v));d[i+1]=Math.max(0,Math.min(255,(d[i+1]||255)+v));d[i+2]=Math.max(0,Math.min(255,(d[i+2]||255)+v));d[i+3]=Math.max(d[i+3],22+r()*28)}c.putImageData(im,0,0);
