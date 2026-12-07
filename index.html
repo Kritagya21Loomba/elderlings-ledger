@@ -28,6 +28,73 @@ body.ro [data-edit]{display:none!important}
 </style>
 <script src="config.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.2/dist/umd/supabase.js"></script>
+<style>
+/* top bar additions */
+@media(max-width:600px){.grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.card .im{font-size:40px}.card .tx{padding:10px 12px 12px}.xc .sum{display:none}}
+.ib{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--pan);cursor:pointer;font-weight:600;font-size:13.5px;color:var(--ink);white-space:nowrap}
+.ib svg{width:16px;height:16px;flex:none}.ib:hover{border-color:#c9c5bb}.ib.on{background:var(--acc2);border-color:var(--acc);color:var(--acc)}
+.tabs{max-width:100%}
+@media(max-width:900px){.sp{margin-left:0;width:100%;flex-wrap:wrap}}
+/* shared */
+.kp{display:inline-flex;align-items:center;font-size:11.5px;font-weight:700;color:#fff;padding:3px 10px;border-radius:999px;white-space:nowrap}
+.kt{display:grid!important;place-items:center}.kt svg{width:42%;height:42%;max-width:96px}
+.lead{font-size:16.5px;margin:10px 0 0}.xs{margin-top:16px}.xs h4{display:flex;gap:8px;align-items:baseline;font-size:15px!important;color:var(--ink)!important;margin:0 0 4px!important}.xs h4 small{font-weight:500;color:var(--mut);font-size:12px}.xs p{margin:0 0 8px;font-size:15px}
+.flash{animation:flash 1.8s ease}@keyframes flash{0%,40%{box-shadow:0 0 0 3px var(--acc)}100%{box-shadow:0 0 0 0 transparent}}
+/* artist links */
+.lrows{display:grid;gap:6px}.lrow{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr) 34px;gap:6px;align-items:center}.lrows>.btn{justify-self:start}
+.lrow select,.lrow input{padding:8px 10px!important;border-radius:10px!important}
+/* chapters */
+.rate{display:inline-flex;align-items:center;gap:6px}.stars{display:inline-flex}.st{border:0;background:none;padding:2px;font-size:18px;line-height:1;color:#d9d4c8;cursor:pointer}.st.on{color:#d39b25}.st:disabled{cursor:default}
+.fav{border:0;background:none;padding:2px;cursor:pointer;display:inline-flex}.fav svg{fill:none;stroke:#b9b3a6;stroke-width:2}.fav.on svg{fill:#c8457a;stroke:#c8457a}.fav:disabled{cursor:default}
+.bkl{margin:18px 0 6px;font-size:12.5px;font-weight:700;color:var(--mut)}
+/* encyclopedia */
+.xc .tx{display:grid;gap:3px}.xc .kp{justify-self:start;margin-bottom:4px}.xc .sum{font-size:13.5px;color:#3b4452;line-height:1.45}
+.secrow{border-top:1px solid var(--line);padding-top:10px;margin-top:10px}.secrow:first-child{border-top:0;margin-top:0}
+/* search */
+.srch #sq{font-size:18px!important;padding:14px 16px!important}#sres{margin-top:10px;max-height:60vh;overflow:auto}#sres h4{font-size:12px;color:var(--mut);margin:14px 0 6px}
+.sr{display:block;width:100%;text-align:left;border:1px solid var(--line);background:var(--pan);border-radius:12px;padding:10px 14px;margin-bottom:6px;cursor:pointer}.sr:hover{border-color:var(--acc)}.sr b{display:block;font-size:15px}.sr small{color:var(--mut);font-size:13px}.sr mark{background:#fbe7a6;color:inherit;border-radius:3px;padding:0 1px}
+/* timeline */
+.tlb{font:600 26px/1.1 Fraunces,Georgia,serif;margin:26px 0 12px}.tlb small{font:500 13px "Plus Jakarta Sans",sans-serif;color:var(--mut);margin-left:10px}
+.tl{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid var(--line)}.tl li{position:relative;display:grid;grid-template-columns:86px minmax(0,1fr);gap:12px;padding:10px 0}
+.tl li::before{content:"";position:absolute;left:-25px;top:16px;width:12px;height:12px;border-radius:50%;background:var(--pan);border:2px solid var(--acc)}
+.tlp{font-size:12.5px;font-weight:700;color:var(--acc);padding-top:3px;white-space:nowrap}.tlt{font:600 18px/1.2 Fraunces,Georgia,serif;text-decoration:none;margin-bottom:6px}
+.tle{display:flex;flex-wrap:wrap;gap:6px}.tev{display:inline-flex;align-items:center;gap:7px;font-size:13px;padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:var(--pan);cursor:pointer;color:var(--ink);text-align:left}
+.tev i{width:8px;height:8px;border-radius:50%;flex:none;background:var(--c,#999)}.tev.ap i{background:var(--acc)}.tev.chg i{background:var(--chg)}.tev.cx i{background:#6d63c2}.tev.ln{cursor:default}.tev.end{opacity:.7}
+.tlf{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.tlf label{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:500}
+@media(max-width:560px){.tl li{grid-template-columns:1fr;gap:4px}}
+/* world map */
+.wstage{position:relative;height:clamp(460px,calc(100dvh - 150px),1400px);margin:0 max(3vw,14px) 14px;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:#dce7e6}
+#world{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;user-select:none}
+#world .sea{fill:#d8e5e4}#world .wv{fill:none;stroke:#c3d4d3;stroke-width:1.2;stroke-linecap:round}
+#world .land{fill:#f4efe2}#world .coast{fill:none;stroke:#a89c82;stroke-width:1.6;stroke-linejoin:round}
+#world .mts{fill:none;stroke:#9c8a6a;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}#world .trees circle{fill:#a9bf9b;opacity:.8}
+#world .river{fill:none;stroke:#8fb2b8;stroke-width:2.4;stroke-linecap:round}#world .lake{fill:#bcd3d5;stroke:#8fb2b8;stroke-width:1.2}
+#world .border{fill:none;stroke:#b7a98c;stroke-width:1.4;stroke-dasharray:2 6;stroke-linecap:round}
+#world .rg{font:italic 600 22px Fraunces,Georgia,serif;fill:#7c6d55;text-anchor:middle;letter-spacing:.06em;paint-order:stroke;stroke:#f4efe2;stroke-width:5px;stroke-linejoin:round}#world .rg.sm{font-size:16px}
+#world .dc{font:600 12px "Plus Jakarta Sans",sans-serif;fill:#8f8169;text-anchor:middle;letter-spacing:.04em;paint-order:stroke;stroke:#f4efe2;stroke-width:4px;stroke-linejoin:round}
+.hint2{font-size:13px;color:var(--mut)}#world .seal{font:italic 16px Fraunces,Georgia,serif;fill:#9db4b3;text-anchor:middle}
+#world .rc{fill:rgba(255,255,255,.55);stroke:#b7a98c}#world .rs{fill:#7c6d55}#world .rs2{fill:#b7a98c}#world .rn{font:600 13px Fraunces,serif;fill:#7c6d55}
+.pin{cursor:pointer}.pin .ph{fill:transparent}.pin .pd{fill:var(--acc);stroke:#fff;stroke-width:2.2}.pin:hover .pd{r:7}.pin .pl{font:700 12.5px "Plus Jakarta Sans",sans-serif;fill:#1c2430;paint-order:stroke;stroke:#f4efe2;stroke-width:4px;stroke-linejoin:round}
+.pin.ed{cursor:move}.pin.ed .pd{fill:var(--chg)}
+.wbar{position:absolute;left:14px;right:14px;bottom:14px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;pointer-events:none}.wbar>*{pointer-events:auto}.wbar b{font-weight:600;margin-right:4px}
+.wbar:empty{display:none}.wun{background:color-mix(in srgb,var(--pan) 92%,transparent);padding:8px 10px;border-radius:14px;border:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px;align-items:center}.wun:empty{display:none}
+.wnote{position:absolute;right:14px;top:14px;font-size:12px;color:#7c6d55;background:rgba(255,255,255,.6);padding:5px 10px;border-radius:999px;pointer-events:none}
+/* connection finder + path */
+.chain{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:4px}.chain li{display:grid;gap:2px}.chain b{font-size:16px}.chain span{font-size:13px;color:var(--c);padding-left:14px;border-left:2px solid var(--c);margin:2px 0 2px 6px}
+.xl.path{stroke-width:4;opacity:1}.cd.onpath .cb{stroke:var(--acc);stroke-width:2.5}
+/* playback */
+.pb{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);display:flex;gap:6px;align-items:center;background:var(--pan);border:1px solid var(--line);border-radius:999px;padding:6px 10px;box-shadow:0 10px 30px rgba(20,30,40,.14);z-index:3;max-width:calc(100% - 28px)}
+.pb input[type=range]{width:min(320px,40vw);accent-color:var(--acc)}.pb select{border:1px solid var(--line);border-radius:999px;padding:4px 8px;background:var(--pan)}.pb small{font-size:12px;color:var(--mut);min-width:44px;text-align:center}
+.pbcap{position:absolute;left:24px;top:22px;pointer-events:none;z-index:2}.pbcap:empty{display:none}.pbcap small{display:block;font-size:14px;font-weight:600;color:var(--mut)}.pbcap b{display:block;font:600 clamp(24px,3vw,40px)/1.1 Fraunces,Georgia,serif;color:var(--ink);text-shadow:0 0 12px var(--bg)}
+body.playing .cap{display:none}body.playing #insp{display:none}
+.cd.pop{animation:pop .7s cubic-bezier(.2,.9,.3,1.3) both}@keyframes pop{0%{opacity:0;transform-box:fill-box;scale:.6}100%{opacity:1;scale:1}}
+body.clean .pb{opacity:.25;transition:opacity .2s}body.clean .pb:hover{opacity:1}
+/* credits */
+.crf{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.crf .pf select{max-width:210px}.crf span{font-size:14px;color:var(--mut)}
+.crg{background:var(--pan);border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin-bottom:12px}.crg header{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:baseline}.crg h4{font:600 21px/1.2 Fraunces,Georgia,serif}.crl{font-size:13.5px}.crl a{color:var(--acc);font-weight:600}
+.crw{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.crp{border:0;background:none;padding:0;cursor:pointer;width:96px;text-align:left}.crp .frame{width:96px;height:120px;border-radius:12px}.crp small{display:block;font-size:12px;color:var(--mut);margin-top:4px;line-height:1.3}
+
+</style>
 </head>
 <body>
 
@@ -39,15 +106,19 @@ body.ro [data-edit]{display:none!important}
 .sp{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--mut);font-weight:500}
 .sp select,.sp input{border:1px solid var(--line);background:var(--pan);color:var(--ink);border-radius:999px;padding:6px 12px;min-height:38px;font-size:16px}
 .sp select{max-width:200px}.sp input{width:78px}.sp input:disabled{opacity:.45}
-@media(max-width:640px){.tabs{width:100%}.tabs button{flex:1}.sp{margin-left:0;width:100%;flex-wrap:wrap}.sp select{flex:1 1 40%;max-width:none}}
+@media(max-width:640px){.tabs{width:100%}.tabs button{flex:none;padding:8px 13px}.sp{margin-left:0;width:100%;flex-wrap:wrap}.sp select{flex:1 1 40%;max-width:none}}
 </style>
 <header class="top">
   <nav class="tabs" role="tablist">
     <button role="tab" data-v="map">Tree</button>
+    <button role="tab" data-v="world">Map</button>
+    <button role="tab" data-v="timeline">Timeline</button>
     <button role="tab" data-v="chapters">Chapters</button>
     <button role="tab" data-v="cast">Characters</button>
+    <button role="tab" data-v="codex">Encyclopedia</button>
+    <button role="tab" data-v="credits">Art credits</button>
   </nav>
-  <div class="sp"><label for="bkF">Book</label><select id="bkF"></select><label for="spB">Story so far</label><select id="spB"></select><input id="spC" type="number" min="0" max="998" placeholder="End" aria-label="Up to chapter (0 = prologue)"></div>
+  <div class="sp"><label for="bkF">Book</label><select id="bkF"></select><label for="spB">Story so far</label><select id="spB"></select><input id="spC" type="number" min="0" max="998" placeholder="End" aria-label="Up to chapter (0 = prologue)"><button class="ib" id="bmBtn" data-act="bookmark" title="Bookmark: where you're up to"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>Bookmark</span></button><button class="ib" data-act="search" aria-label="Search everything (press /)" title="Search (/)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Search</button></div>
 </header>
 
 <style>
@@ -98,10 +169,15 @@ body.clean .stage{height:100dvh;margin:0;border:0;border-radius:0}
     <span class="seg" role="group" aria-label="Connections"><button data-sx="sel">Links: selected</button><button data-sx="all">All</button></span>
     <button class="btn" id="fit">Fit</button>
     <button class="btn" id="zi" aria-label="Zoom in">+</button><button class="btn" id="zo" aria-label="Zoom out">−</button>
+    <button class="btn" data-act="finder">How are they connected?</button>
+    <button class="btn" data-act="play">Play story</button>
+    <button class="btn" data-act="export">Export image</button>
     <button class="btn" id="clean">Clean view</button>
   </div>
   <div class="legend" id="legend"></div>
   <div class="stage">
+    <div class="pbcap" id="pbCap"></div>
+    <div class="pb" id="pb" hidden><button class="btn sm" id="pbB" aria-label="Previous chapter">‹</button><button class="btn sm pri" id="pbP" aria-pressed="true">Pause</button><button class="btn sm" id="pbF" aria-label="Next chapter">›</button><input type="range" id="pbR" min="0" max="0" value="0" aria-label="Story position"><small id="pbN"></small><select id="pbS" aria-label="Speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select><button class="btn sm" id="pbX">Stop</button></div>
     <svg id="map" role="img" aria-label="Character tree"></svg>
     <div class="empty" id="mapEmpty" hidden><p>Add characters as you meet them. Give each a group, and choose who they sit under to grow the tree.</p><button class="btn pri" data-edit data-act="newChar">Add your first character</button></div>
     <div class="cap" id="cap"></div>
@@ -124,18 +200,35 @@ body.clean .stage{height:100dvh;margin:0;border:0;border-radius:0}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.chips:empty{display:none}
 .chip{display:inline-flex;align-items:center;font-size:13px;font-weight:600;padding:4px 11px;border-radius:999px;border:1px solid var(--line);background:var(--bg);cursor:pointer;min-height:32px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}
+@media(max-width:600px){.grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.card .im{font-size:40px}.card .tx{padding:10px 12px 12px}.xc .sum{display:none}}
 .card{text-align:left;background:var(--pan);border:1px solid var(--line);border-radius:18px;overflow:hidden;cursor:pointer;padding:0;display:flex;flex-direction:column}.card:hover{border-color:#c9c5bb;box-shadow:0 8px 24px rgba(20,30,40,.08)}
 .card .im{aspect-ratio:4/5;width:100%;object-fit:cover;display:grid;place-items:center;color:#fff;font:600 54px Fraunces,Georgia,serif}
 .card .tx{padding:12px 14px 14px;display:block}.card b{font-size:16px;display:block}.card small{color:var(--mut);display:flex;align-items:center;font-size:12.5px;margin-top:3px}
 .bds{display:flex;flex-wrap:wrap;gap:4px;margin-top:7px}.bds i{font-style:normal;font-size:11.5px;background:var(--chg2);color:var(--chg);padding:2px 9px;border-radius:999px;font-weight:700}
 </style>
 <section class="view" id="v-chapters" hidden>
-  <div class="bar"><input id="chQ" type="search" placeholder="Search notes" aria-label="Search notes"><button class="btn pri" data-edit data-act="newChap">+ Chapter note</button></div>
+  <div class="bar"><input id="chQ" type="search" placeholder="Search notes" aria-label="Search notes"><select id="chF" aria-label="Show"><option value="">All chapters</option><option value="fav">Favourites</option><option value="4">Rated 4★ and up</option><option value="unrated">Not rated yet</option></select><select id="chS" aria-label="Sort"><option value="story">Story order</option><option value="rating">Highest rated</option></select><button class="btn pri" data-edit data-act="newChap">+ Chapter note</button><small id="chCount"></small></div>
   <div class="wrap" id="chList"></div>
 </section>
 <section class="view" id="v-cast" hidden>
   <div class="bar"><input id="cQ" type="search" placeholder="Search characters" aria-label="Search characters"><select id="cG" aria-label="Group"></select><select id="cS" aria-label="Sort"><option value="name">A to Z</option><option value="first">First appearance</option><option value="group">Group</option></select><button class="btn pri" data-edit data-act="newChar">+ Character</button><small id="cCount"></small></div>
   <div class="wrap"><div class="grid" id="cGrid"></div></div>
+</section>
+<section class="view" id="v-world" hidden>
+  <div class="tool"><button class="btn" id="wFit">Whole map</button><button class="btn" id="wZi" aria-label="Zoom in">+</button><button class="btn" id="wZo" aria-label="Zoom out">−</button><button class="btn" data-edit id="wEditBtn" aria-pressed="false">Move pins</button><span class="hint2" id="wHint"></span></div>
+  <div class="wstage"><svg id="world" role="img" aria-label="Map of the Realm of the Elderlings"></svg><span class="wnote">Original fan-drawn map · places are approximate</span><div class="wbar"><div class="wun" id="wUn"></div></div></div>
+</section>
+<section class="view" id="v-timeline" hidden>
+  <div class="bar tlf"><select id="tlC" aria-label="Character"></select><label><input type="checkbox" id="tlA" checked> First appearances</label><label><input type="checkbox" id="tlG" checked> Changes</label><label><input type="checkbox" id="tlL"> Connections</label><label><input type="checkbox" id="tlX" checked> Encyclopedia</label></div>
+  <div class="wrap" id="tlList"></div>
+</section>
+<section class="view" id="v-codex" hidden>
+  <div class="bar"><input id="xQ" type="search" placeholder="Search the encyclopedia" aria-label="Search the encyclopedia"><select id="xK" aria-label="Kind"><option value="">All kinds</option><option value="place">Places</option><option value="people">Peoples &amp; cultures</option><option value="magic">Magic</option><option value="ship">Ships</option><option value="creature">Creatures</option><option value="object">Objects</option><option value="event">Events</option><option value="concept">Concepts</option></select><select id="xS" aria-label="Sort"><option value="name">A to Z</option><option value="first">First appearance</option><option value="kind">Kind</option></select><button class="btn pri" data-edit data-act="cxNew">+ Entry</button><small id="xCount"></small></div>
+  <div class="wrap"><div class="grid" id="xGrid"></div></div>
+</section>
+<section class="view" id="v-credits" hidden>
+  <div class="bar" id="crBox"><input id="crQ" type="search" placeholder="Search artists" aria-label="Search artists"><span class="crf" id="crPos"></span><label class="chk" style="display:inline-flex;gap:6px;align-items:center;font-size:14px"><input type="checkbox" id="crM"> Main pictures only</label><button class="btn pri" data-act="crCopy">Copy credits</button><small id="crCount"></small></div>
+  <div class="wrap" id="crList"></div>
 </section>
 </main>
 
@@ -180,8 +273,8 @@ footer{display:flex;gap:16px;justify-content:space-between;align-items:center;pa
 const BOOKS=[["Assassin's Apprentice","Farseer"],["Royal Assassin","Farseer"],["Assassin's Quest","Farseer"],["Ship of Magic","Liveship Traders"],["The Mad Ship","Liveship Traders"],["Ship of Destiny","Liveship Traders"],["Fool's Errand","Tawny Man"],["The Golden Fool","Tawny Man"],["Fool's Fate","Tawny Man"],["Dragon Keeper","Rain Wild Chronicles"],["Dragon Haven","Rain Wild Chronicles"],["City of Dragons","Rain Wild Chronicles"],["Blood of Dragons","Rain Wild Chronicles"],["Fool's Assassin","Fitz and the Fool"],["Fool's Quest","Fitz and the Fool"],["Assassin's Fate","Fitz and the Fool"]];
 const REL={family:['Family','#3f78b5'],love:['Romance','#c8457a'],ally:['Friend / ally','#2e8f62'],enemy:['Rival / enemy','#c0392b'],crew:['Crew / service','#b9861f'],bond:['Magic bond','#7c58c8'],mentor:['Mentor','#1c8f9c'],mystery:['Mystery','#808791']};
 const GC=['#3f7d74','#c4643f','#6d63c2','#4f8a4a','#b8892d','#b54f78','#4a74b5','#8a6d4f','#2f8fa0','#a15b8f','#5c7f2e','#c0504d','#556b8a','#9a7b2f'];
-const COLS=['chars','links','chapters'];
-const S={chars:{},links:{},chapters:{}};
+const COLS=['chars','links','chapters','codex'];
+const S={chars:{},links:{},chapters:{},codex:{},meta:{}};
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const uid=()=>Math.random().toString(36).slice(2,9)+Date.now().toString(36).slice(-4);
@@ -244,7 +337,7 @@ const dataToBlob=d=>{const m=/^data:([^;,]+)?(;base64)?,(.*)$/.exec(d||'');if(!m
 /* ---------- story point ---------- */
 const bookOpts=(v,first)=>first+BOOKS.map((b,i)=>`<option value="${i}" ${String(v)===String(i)?'selected':''}>${i+1}. ${esc(b[0])}</option>`).join('');
 function initSp(){$('#spB').innerHTML=bookOpts(sp.book,'<option value="">Everything (no filter)</option>');$('#spC').value=sp.ch;$('#spC').disabled=sp.book==='';$('#bkF').innerHTML=bookOpts(bk,'<option value="">All books</option>')}
-function spChange(){sp={book:$('#spB').value,ch:$('#spC').value.trim()};$('#spC').disabled=sp.book==='';ls.set('rl-sp',sp);renderAll()}
+function spChange(){ls.set('rl-sp-own',true);sp={book:$('#spB').value,ch:$('#spC').value.trim()};$('#spC').disabled=sp.book==='';ls.set('rl-sp',sp);renderAll()}
 $('#spB').addEventListener('change',spChange);$('#bkF').addEventListener('change',()=>{bk=$('#bkF').value;ls.set('rl-bk',bk);sel=null;renderAll();renderInsp();requestAnimationFrame(fit)});$('#spC').addEventListener('input',spChange);
 
 /* ---------- tree ---------- */
@@ -311,7 +404,8 @@ function renderMap(){
   const t=scrub(),bs=inBookSet(),V=new Set(Object.values(S.chars).filter(c=>posOf(c.first)<=t&&(!bs||bs.has(c.id))).map(c=>c.id));boxes={};let B='',G='',N='',XP='',XT='',heads=[],empty;
   const lk=Object.values(S.links).filter(l=>V.has(l.a)&&V.has(l.b)&&l.a!==l.b&&!hidden.has(l.type)&&posOf(l.at)<=t);
   const nb=new Set();if(sel&&V.has(sel)){nb.add(sel);lk.forEach(l=>{if(l.a===sel)nb.add(l.b);if(l.b===sel)nb.add(l.a)})}
-  const focus=sel&&V.has(sel),dimC=id=>focus&&!nb.has(id)?' dim':'';
+  if(pathIds){nb.clear();pathIds.forEach(x=>nb.add(x))}
+  const focus=(sel&&V.has(sel))||!!pathIds,dimC=id=>focus&&!nb.has(id)?' dim':'';
   if(tmode==='family'){const F=famLayout();boxes=F.bx;B=F.B.replace(/class="(kin|mar)/g,m=>focus?m+' dim':m);G=F.G.replace(/class="fh/g,m=>focus?m+' dim':m);heads=F.heads;empty=!F.n}
   else{const {groups,P,kids}=layout();
     const edges=(pb,c)=>{const cb=cbox(P[c.id]);boxes[c.id]=cb;B+=`<path class="br${focus&&!(nb.has(c.id))?' dim':''}" d="${branch(pb,cb)}"/>`;(kids[c.id]||[]).forEach(k=>edges(cb,k))};
@@ -321,7 +415,7 @@ function renderMap(){
   Object.keys(boxes).forEach(id=>{const c=S.chars[id],b=boxes[id],st=activeStates(c),s=imgSrc(c.img),g=gcol(c.group);
     const av=s?svgAvatar(s,c.img,12,H/2-19,38):`<text class="ini" x="31" y="${H/2}">${ini(c)}</text>`;
     const sub=st.length?`<text class="cs ch" x="60" y="${H/2+13}">${esc(trunc(st[st.length-1].label,22))}${st.length>1?' +'+(st.length-1):''}</text>`:c.aka?`<text class="cs" x="60" y="${H/2+13}">${esc(trunc(c.aka,24))}</text>`:'';
-    N+=`<g class="cd${dimC(id)}${id===sel?' sel':''}${id===connFrom?' from':''}" data-c="${esc(id)}" transform="translate(${b.x},${b.y})"><rect class="cb" width="${W}" height="${H}" rx="16"/><circle cx="31" cy="${H/2}" r="19" fill="${g}"/>${av}<text class="cn" x="60" y="${sub?H/2-5:H/2+5}">${esc(trunc(c.name,18))}</text>${sub}</g>`});
+    N+=`<g class="cd${dimC(id)}${playing&&!lastShown.has(id)?' pop':''}${pathIds&&pathIds.has(id)?' onpath':''}${id===sel?' sel':''}${id===connFrom?' from':''}" data-c="${esc(id)}" transform="translate(${b.x},${b.y})"><rect class="cb" width="${W}" height="${H}" rx="16"/><circle cx="31" cy="${H/2}" r="19" fill="${g}"/>${av}<text class="cn" x="60" y="${sub?H/2-5:H/2+5}">${esc(trunc(c.name,18))}</text>${sub}</g>`});
   const pairs={};lk.filter(l=>boxes[l.a]&&boxes[l.b]&&!(tmode==='family'&&l.type==='family')).forEach(l=>{const k=[l.a,l.b].sort().join('|');(pairs[k]=pairs[k]||[]).push(l)});
   const bend=tmode==='family'?-1:(across()?1:-1);
   for(const k in pairs)pairs[k].forEach((l,i)=>{const mine=focus&&(l.a===sel||l.b===sel);if(!mine&&showX!=='all')return;
@@ -329,6 +423,8 @@ function renderMap(){
     const mx=(px+qx)/2+nx*off,my=(py+qy)/2+ny*off,d=`M${px},${py} Q${mx},${my} ${qx},${qy}`,r=REL[l.type]||REL.mystery,ended=posOf(l.until)>=0&&posOf(l.until)<=t;
     XP+=`<path class="xl${mine?'':' faint'}${l.type==='mystery'?' mys':''}${ended?' end':''}" d="${d}" stroke="${r[1]}"/>`;
     if(mine){XP+=`<path class="xh" data-l="${esc(l.id)}" d="${d}"/>`;XT+=`<text class="xt" data-l="${esc(l.id)}" x="${(px+qx)/4+mx/2}" y="${(py+qy)/4+my/2}" fill="${r[1]}">${esc(trunc((l.label||r[0])+(ended?' (ended)':''),30))}</text>`}});
+  if(pathEdges)pathEdges.forEach(e=>{const p=boxes[e.a],q=boxes[e.b];if(!p||!q)return;const px=p.x+W/2,py=p.y+H/2,qx=q.x+W/2,qy=q.y+H/2,dx=qx-px,dy=qy-py,len=Math.hypot(dx,dy)||1,off=Math.min(120,30+len*.15),mx=(px+qx)/2-dy/len*off,my=(py+qy)/2+dx/len*off;XP+=`<path class="xl path" d="M${px},${py} Q${mx},${my} ${qx},${qy}" stroke="${e.color}"/>`;XT+=`<text class="xt" x="${(px+qx)/4+mx/2}" y="${(py+qy)/4+my/2}" fill="${e.color}">${esc(trunc(e.label,28))}</text>`});
+  if(playing)lastShown=new Set(Object.keys(boxes));
   svg.innerHTML=`<defs><clipPath id="cc" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5"/></clipPath><clipPath id="av"><circle cx="19" cy="19" r="19"/></clipPath><pattern id="gr" width="28" height="28" patternUnits="userSpaceOnUse"><circle class="dots" cx="2" cy="2" r="1.2"/></pattern></defs><rect width="100%" height="100%" fill="url(#gr)"/><g id="vp" transform="${vpT()}">${B}${XP}${G}${N}${XT}</g>`;
   const all=Object.values(boxes).concat(heads);
   bounds=all.length?all.reduce((a,b)=>({x0:Math.min(a.x0,b.x),y0:Math.min(a.y0,b.y),x1:Math.max(a.x1,b.x+b.w),y1:Math.max(a.y1,b.y+b.h)}),{x0:1e9,y0:1e9,x1:-1e9,y1:-1e9}):null;
@@ -357,7 +453,7 @@ svg.addEventListener('pointerup',()=>{const d=drag;drag=null;if(!d)return;if(d.m
   if(d.kind==='node')nodeClick(d.id);
   else if(d.kind==='group'){collapsed.has(d.id)?collapsed.delete(d.id):collapsed.add(d.id);ls.set('rl-col',[...collapsed]);renderMap()}
   else if(d.kind==='link'){if(!ro&&S.links[d.id])openLink(S.links[d.id])}
-  else if(sel||connFrom){sel=null;if(connMode)setConn(false);renderMap();renderInsp()}});
+  else if(sel||connFrom||pathIds){sel=null;pathIds=null;pathEdges=null;hint('');if(connMode)setConn(false);renderMap();renderInsp()}});
 svg.addEventListener('pointercancel',()=>{drag=null});
 svg.addEventListener('wheel',e=>{e.preventDefault();const r=svg.getBoundingClientRect();if(e.ctrlKey||e.metaKey||Math.abs(e.deltaY)>40&&!e.deltaX)zoomAt(e.clientX-r.left,e.clientY-r.top,Math.exp(-e.deltaY*.0018));else{vp.x-=e.deltaX;vp.y-=e.deltaY;applyVp();ls.set('rl-vp2',vp)}},{passive:false});
 const zc=f=>{const r=svg.getBoundingClientRect();zoomAt(r.width/2,r.height/2,f)};
@@ -399,9 +495,9 @@ const artsOf=c=>Array.isArray(c.art)&&c.art.length?c.art:(c.img?[{id:'a0',img:c.
 const mainArtId=c=>{const a=artsOf(c);return a.some(x=>x.id===c.mainArt)?c.mainArt:(a[0]?a[0].id:'')};
 const parseLinks=t=>String(t||'').split('\n').map(l=>{const i=l.indexOf('|');let lab=i>=0?l.slice(0,i).trim():'',url=(i>=0?l.slice(i+1):l).trim();if(!url)return null;if(!/^https?:\/\//i.test(url))url='https://'+url;url=url.replace(/^http:/i,'https:');return{label:lab||url.replace(/^https:\/\/(www\.)?/i,'').split('/')[0],url}}).filter(Boolean);
 const mirrorMain=o=>{const m=(o.art||[]).find(x=>x.id===o.mainArt)||(o.art||[])[0];o.mainArt=m?m.id:'';o.img=m?m.img:null;o.artist=m?m.artist||'':'';o.alinks=m?m.alinks||[]:[]};
-function syncArt(){artDraft.forEach(a=>{const n=mb.querySelector(`[name="aa_${a.id}"]`),l=mb.querySelector(`[name="al_${a.id}"]`);if(n)a.artist=n.value.trim();if(l)a.alinks=parseLinks(l.value)});const r=mb.querySelector('input[name=mainArt]:checked');if(r)artMainId=r.value}
+function syncArt(keepEmpty){artDraft.forEach(a=>{const n=mb.querySelector(`[name="aa_${a.id}"]`);if(n)a.artist=n.value.trim();readLinkRows(a,keepEmpty)});const r=mb.querySelector('input[name=mainArt]:checked');if(r)artMainId=r.value}
 function renderArtList(){const box=$('#artList');if(!box)return;if(!artDraft.some(a=>a.id===artMainId))artMainId=artDraft[0]?artDraft[0].id:'';
-  box.innerHTML=artDraft.length?artDraft.map(a=>{const src=esc(a.pending?a.pending.data:imgSrc(a.img)),st=frStyle(a.fr),id=esc(a.id),f=a.fr,open=adjOpen.has(a.id);return `<div class="artrow"><span class="frame" style="width:72px;height:90px;border-radius:10px"><img data-fimg="${id}" src="${src}" alt="" style="${st}"></span><div class="f2"><label class="chk"><input type="radio" name="mainArt" value="${id}" ${a.id===artMainId?'checked':''}> Main picture</label><input name="aa_${id}" value="${esc(a.artist)}" placeholder="Artist name" aria-label="Artist name"><textarea name="al_${id}" rows="2" placeholder="Instagram | instagram.com/artist" aria-label="Artist links, one per line">${esc((a.alinks||[]).map(l=>l.label+' | '+l.url).join('\n'))}</textarea></div><div class="abtns"><button type="button" class="btn sm" data-act="artAdj" data-a="${id}" aria-expanded="${open}">${open?'Done':'Adjust'}</button><button type="button" class="btn sm dng" data-act="artDel" data-a="${id}">Remove</button></div>
+  box.innerHTML=artDraft.length?artDraft.map(a=>{const src=esc(a.pending?a.pending.data:imgSrc(a.img)),st=frStyle(a.fr),id=esc(a.id),f=a.fr,open=adjOpen.has(a.id);return `<div class="artrow"><span class="frame" style="width:72px;height:90px;border-radius:10px"><img data-fimg="${id}" src="${src}" alt="" style="${st}"></span><div class="f2"><label class="chk"><input type="radio" name="mainArt" value="${id}" ${a.id===artMainId?'checked':''}> Main picture</label><input name="aa_${id}" value="${esc(a.artist)}" placeholder="Artist name" aria-label="Artist name">${linkRows(a)}</div><div class="abtns"><button type="button" class="btn sm" data-act="artAdj" data-a="${id}" aria-expanded="${open}">${open?'Done':'Adjust'}</button><button type="button" class="btn sm dng" data-act="artDel" data-a="${id}">Remove</button></div>
   ${open?`<div class="adj"><div class="adjbox" data-drag="${id}"><img data-fimg="${id}" data-nat="${id}" src="${src}" alt="" style="${st}"></div><div class="adjc"><span class="adjcirc"><img data-fimg="${id}" src="${src}" alt="" style="${st}"></span><p class="help" style="margin:0">Drag the picture to choose what stays in view. The card shape is how it looks in the directory; the circle is the tree.</p><label style="margin:0">Zoom<input type="range" min="1" max="4" step="0.05" value="${f.z}" data-zoom="${id}"></label><button type="button" class="btn sm" data-act="artReset" data-a="${id}" style="justify-self:start">Reset</button></div></div>`:''}</div>`}).join(''):'<p class="help">No fan art yet.</p>';
   mb.querySelectorAll('img[data-nat]').forEach(im=>{const a=artDraft.find(x=>x.id===im.dataset.nat);const set=()=>{if(a&&!a.fr.w&&im.naturalWidth){a.fr.w=im.naturalWidth;a.fr.h=im.naturalHeight}};if(im.complete)set();else im.addEventListener('load',set,{once:true})})}
 const applyFr=a=>mb.querySelectorAll(`img[data-fimg="${CSS.escape(a.id)}"]`).forEach(i=>{i.style.cssText=frStyle(a.fr)});
@@ -413,7 +509,7 @@ mb.addEventListener('input',e=>{const z=e.target.dataset&&e.target.dataset.zoom;
 function descendants(id){const out=new Set();Object.values(S.chars).forEach(c=>{let cur=c.parent,n=0;while(cur&&n++<200){if(cur===id){out.add(c.id);break}cur=S.chars[cur]&&S.chars[cur].parent}});return out}
 
 function openChar(c){c=c||{};const isNew=!c.id,groups=[...new Set(Object.values(S.chars).map(x=>(x.group||'').trim()).filter(Boolean))].sort(),sts=(c.states||[]).concat([{},{}]);
-  artDraft=clone(artsOf(c)).map(a=>Object.assign(a,{fr:frOf(a.img)}));artMainId=mainArtId(c);adjOpen=new Set();
+  initArtDraft(c);
   const bad=isNew?new Set():descendants(c.id);bad.add(c.id);const pars=allChars().filter(x=>!bad.has(x.id));
   openM(`<form class="f"><h2>${isNew?'New character':'Edit '+esc(c.name)}</h2>
   <div class="two"><div><label for="fn">Name</label><input id="fn" name="name" required value="${esc(c.name)}"></div><div><label for="fa">Also known as</label><input id="fa" name="aka" value="${esc(c.aka)}" placeholder="Titles, nicknames, disguises"></div></div>
@@ -425,15 +521,14 @@ function openChar(c){c=c||{};const isNew=!c.id,groups=[...new Set(Object.values(
   <div><label for="fp2">Other parent</label><select id="fp2" name="par2"><option value="">None / unknown</option>${allChars().filter(x=>x.id!==c.id).map(x=>`<option value="${esc(x.id)}" ${(c.parents||[])[1]===x.id?'selected':''}>${esc(x.name)}</option>`).join('')}</select></div></div>
   <label>Partners (married or together)</label>${chipSel(c.spouses,'sps',c.id)}</fieldset>
   <label for="fd">Who they are</label><textarea id="fd" name="desc" rows="3">${esc(c.desc)}</textarea>
-  <fieldset><legend>Fan art</legend><p class="help">Add as many pieces as you like. The one marked "Main picture" shows in the tree and the directory.</p><div id="artList"></div><label class="btn sm addart">+ Add art<input type="file" id="fimg" accept="image/*" multiple hidden></label></fieldset>
+  ${artFieldset()}
   <fieldset><legend>Changes to track</legend><p class="help">Things that happen to them: a new title, an injury, a secret coming out. Tick "Happened" once it has; add the chapter so the story-so-far filter hides it before then.</p>
   ${sts.map((s,i)=>`<div class="strow"><input type="hidden" name="sid${i}" value="${esc(s.id||'')}"><input name="sl${i}" value="${esc(s.label)}" placeholder="New change" aria-label="Change"><span>${posField('sa'+i,s.at)}</span><label class="chk"><input type="checkbox" name="so${i}" ${s.on?'checked':''}> Happened</label></div>`).join('')}<input type="hidden" name="sn" value="${sts.length}"></fieldset>
   ${acts(isNew?'':'delChar',c.id,'c')}</form>`,
   async fd=>{const o=isNew?{id:uid(),states:[]}:clone(S.chars[c.id]||c);o.name=txt(fd,'name');if(!o.name)return;
     o.aka=txt(fd,'aka');o.group=txt(fd,'group');o.parent=txt(fd,'parent');o.desc=txt(fd,'desc');o.first=readPos(fd,'first');delete o.x;delete o.y;o.parents=[...new Set([txt(fd,'par1'),txt(fd,'par2')].filter(x=>x&&x!==o.id))];const oldSp=new Set(o.spouses||[]);o.spouses=fd.getAll('sps').map(String).filter(x=>x!==o.id);
     const st=[];for(let i=0;i<+fd.get('sn');i++){const l=txt(fd,'sl'+i);if(l)st.push({id:String(fd.get('sid'+i)||'')||uid(),label:l,at:readPos(fd,'sa'+i),on:!!fd.get('so'+i)})}o.states=st;
-    syncArt();const art=[];for(const a of artDraft){let img=a.img;if(a.pending){status('Uploading image…');img=await storeImg(a.pending)}if(img){const f=a.fr||frOf(img);img=Object.assign({},img,{fx:Math.round(f.fx*10)/10,fy:Math.round(f.fy*10)/10,z:Math.round(f.z*100)/100});if(f.w){img.w=f.w;img.h=f.h}art.push({id:a.id,img,artist:a.artist||'',alinks:a.alinks||[]})}}
-    o.art=art;o.mainArt=artMainId;mirrorMain(o);
+    await collectArt(o);
     closeM();sel=o.id;await put('chars',o);
     for(const x of new Set([...oldSp,...o.spouses])){const q=S.chars[x];if(!q)continue;const has=(q.spouses||[]).includes(o.id),want=o.spouses.includes(x);if(has!==want){const z=clone(q);z.spouses=want?[...(z.spouses||[]),o.id]:(z.spouses||[]).filter(y=>y!==o.id);put('chars',z)}}if(!ro)status(sb?'Saved':'Saved in this browser.')});renderArtList()}
 
@@ -454,19 +549,19 @@ function openChap(h){h=h||{};const isNew=!h.id,lb=h.book!=null&&h.book!==''?h.bo
   <label for="hn">What happened, one point per line</label><textarea id="hn" name="notes" rows="7">${esc(h.notes)}</textarea>
   <label for="hq">Questions and mysteries it raised</label><textarea id="hq" name="questions" rows="2">${esc(h.questions)}</textarea>
   <label for="hm">Standout moment</label><textarea id="hm" name="moment" rows="2">${esc(h.moment)}</textarea>
-  <label>Characters in this chapter</label>${chipSel(h.chars)}${acts(isNew?'':'delChap',h.id,'h')}</form>`,
-  async fd=>{const o=Object.assign(isNew?{id:uid()}:clone(S.chapters[h.id]||h),{book:String(fd.get('book')),ch:txt(fd,'ch'),title:txt(fd,'title'),pov:txt(fd,'pov'),notes:txt(fd,'notes'),questions:txt(fd,'questions'),moment:txt(fd,'moment'),chars:fd.getAll('cs').map(String)});
+  <label>Characters in this chapter</label>${chipSel(h.chars)}<label>Encyclopedia entries in this chapter</label>${cxChipSel(h.codex)}${acts(isNew?'':'delChap',h.id,'h')}</form>`,
+  async fd=>{const o=Object.assign(isNew?{id:uid()}:clone(S.chapters[h.id]||h),{book:String(fd.get('book')),ch:txt(fd,'ch'),title:txt(fd,'title'),pov:txt(fd,'pov'),notes:txt(fd,'notes'),questions:txt(fd,'questions'),moment:txt(fd,'moment'),chars:fd.getAll('cs').map(String),codex:fd.getAll('cx').map(String)});
     ls.set('rl-lastbook',o.book);closeM();await put('chapters',o)})}
 
 function openProfile(id,aid){const c=S.chars[id];if(!c)return;const arts=artsOf(c),mid=mainArtId(c),cur=arts.find(a=>a.id===aid)||arts.find(a=>a.id===mid);
   const lk=Object.values(S.links).filter(l=>l.a===id||l.b===id),apps=Object.values(S.chapters).filter(h=>(h.chars||[]).includes(id)).sort((a,b)=>posOf(a)-posOf(b));
   const al=cur?(cur.alinks||[]).filter(l=>/^https:\/\//i.test(l.url||'')):[],shown=cur?{img:cur.img,name:c.name,group:c.group}:c,artist=cur?cur.artist:'';
-  openM(`<div class="prof"><div>${portrait(shown,'pim')}${artist||al.length?`<p class="credit">${artist?'Art by '+esc(artist):'Artist'}${al.length?'<br>'+al.map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label)}</a>`).join(' · '):''}</p>`:(cur?'':'<p class="credit">No fan art yet.</p>')}${cur&&cur.id!==mid?`<button class="btn sm" data-edit data-act="artMain" data-c="${esc(id)}" data-a="${esc(cur.id)}" style="margin-top:8px">Make this the main picture</button>`:''}${arts.length>1?`<div class="thumbs">${arts.map(a=>`<button class="th" data-act="artView" data-c="${esc(id)}" data-a="${esc(a.id)}" aria-pressed="${cur&&a.id===cur.id}" aria-label="Show art${a.artist?' by '+esc(a.artist):''}"><img src="${esc(imgSrc(a.img))}" alt="" style="${frStyle(a.img)}">${a.id===mid?'<i>★</i>':''}</button>`).join('')}</div>`:''}</div>
+  openM(`<div class="prof"><div>${artColumn(c,'chars',aid)}</div>
   <div><h2>${esc(c.name)}</h2>${c.aka?`<p class="aka">${esc(c.aka)}</p>`:''}<p class="meta"><span class="dot" style="background:${gcol(c.group)}"></span>${esc(gname(c))}${posLbl(c.first)?' · first seen '+esc(posLbl(c.first)):''}</p>${c.desc?`<p>${esc(c.desc)}</p>`:''}
   ${famLine(id)?`<h4>Family</h4>${famLine(id)}`:''}<h4>Changes</h4>${(c.states||[]).length?`<ul>${c.states.map(s=>`<li>${s.on?'<b>✓</b> ':'<span class="none">Not yet: </span>'}${esc(s.label)}${posLbl(s.at)?` <span class="none">(${esc(posLbl(s.at))})</span>`:''}</li>`).join('')}</ul>`:'<p class="none">None tracked.</p>'}
   <h4>Connections</h4>${lk.length?`<ul>${lk.map(l=>{const o=S.chars[l.a===id?l.b:l.a],r=REL[l.type]||REL.mystery;return o?`<li><span class="dot" style="background:${r[1]}"></span>${esc(o.name)}: ${esc(l.label||r[0])}${l.note?` <span class="none">· ${esc(l.note)}</span>`:''}</li>`:''}).join('')}</ul>`:'<p class="none">None yet.</p>'}
   <h4>Chapter appearances</h4>${apps.length?`<ul>${apps.map(h=>`<li>${esc(posLbl(h))}${h.title?': '+esc(h.title):''}</li>`).join('')}</ul>`:'<p class="none">Tag them in a chapter note to list appearances here.</p>'}</div></div>
-  <div class="acts"><button class="btn" data-act="onMap" data-c="${esc(id)}">Show in tree</button><button class="btn" data-edit data-act="editChar" data-c="${esc(id)}">Edit</button><button class="btn pri" data-act="close">Close</button></div>`,null)}
+  <div class="acts"><button class="btn" data-act="onMap" data-c="${esc(id)}">Show in tree</button><button class="btn" data-act="cardExp" data-k="chars" data-c="${esc(id)}">Export card</button><button class="btn" data-edit data-act="editChar" data-c="${esc(id)}">Edit</button><button class="btn pri" data-act="close">Close</button></div>`,null)}
 
 function openBackup(){
   openM(`<div class="f"><h2>Backup &amp; restore</h2><p class="help">Everything saves automatically. A backup is an extra copy for safekeeping.</p>
@@ -478,7 +573,7 @@ async function importAll(j){
   for(const k of keys){status(`Uploading fan art ${++n}/${keys.length}…`);try{const b=dataToBlob(imgs[k]);if(!b)throw 0;map[k]=await uploadArt(b,k.replace(/\.(jpe?g|png|webp|gif)$/i,'').replace(/[^\w-]/g,''))}catch(e){bad++}}
   const fix=im=>{if(!im||typeof im!=='object')return im;if(im.assetId){if(!map[im.assetId])return null;const o=Object.assign({},im,{path:map[im.assetId]});delete o.assetId;return o}return im};
   const next={};for(const col of COLS){next[col]={};const src=j[col]&&typeof j[col]==='object'?j[col]:{};for(const[id,o]of Object.entries(src)){if(!o||typeof o!=='object'||!/^[\w.~:@+-]{1,120}$/.test(id))continue;const c=Object.assign(clone(o),{id});
-    if(col==='chars'){if(Array.isArray(c.art))c.art=c.art.map(a=>Object.assign(a,{img:fix(a.img)})).filter(a=>a.img);c.img=fix(c.img);if(c.art){if(!c.art.some(a=>a.id===c.mainArt))c.mainArt=c.art[0]?c.art[0].id:''}}
+    if(col==='chars'||col==='codex'){if(Array.isArray(c.art))c.art=c.art.map(a=>Object.assign(a,{img:fix(a.img)})).filter(a=>a.img);c.img=fix(c.img);if(c.art){if(!c.art.some(a=>a.id===c.mainArt))c.mainArt=c.art[0]?c.art[0].id:''}}
     next[col][id]=c}}
   status('Saving your notes…');
   for(const col of COLS){const gone=Object.keys(S[col]).filter(id=>!next[col][id]);for(let i=0;i<gone.length;i+=100){const{error}=await sb.from('docs').delete().eq('col',col).in('id',gone.slice(i,i+100));if(error){writeErr(error);return}}
@@ -488,13 +583,6 @@ async function importAll(j){
 
 /* ---------- lists ---------- */
 const chipBtns=ids=>`<div class="chips">${(ids||[]).map(id=>S.chars[id]).filter(Boolean).sort(byName).map(c=>`<button class="chip" data-act="profile" data-c="${esc(c.id)}"><span class="dot" style="background:${gcol(c.group)}"></span>${esc(c.name)}</button>`).join('')}</div>`;
-function renderChapters(){const fb=bk,q=$('#chQ').value.trim().toLowerCase();
-  const list=Object.values(S.chapters).filter(h=>(fb===''||String(h.book)===fb)&&(!q||[h.title,h.pov,h.notes,h.questions,h.moment].join(' ').toLowerCase().includes(q))).sort((a,b)=>posOf(a)-posOf(b));
-  if(!list.length){$('#chList').innerHTML=`<div class="none big">${Object.keys(S.chapters).length?'No notes match.':'No chapter notes yet. When you finish a chapter, add a few points about what happened.'}</div>`;return}
-  const by={};list.forEach(h=>(by[h.book]=by[h.book]||[]).push(h));
-  $('#chList').innerHTML=Object.keys(by).sort((a,b)=>a-b).map(bk=>`<section class="bk"><h3>${esc(BOOKS[bk]?BOOKS[bk][0]:'Unsorted')}<small>${esc(BOOKS[bk]?BOOKS[bk][1]:'')} · ${by[bk].length} chapter${by[bk].length>1?'s':''} noted</small></h3>${by[bk].map(h=>{
-    const pts=String(h.notes||'').split('\n').map(s=>s.replace(/^\s*[-•*]\s*/,'').trim()).filter(Boolean);
-    return `<article class="cc"><header><span class="no">${h.ch!==''&&+h.ch===0?'Prologue':'Chapter '+esc(h.ch)}</span><h4>${esc(h.title||'Untitled')}</h4><button class="btn sm" data-edit data-act="editChap" data-h="${esc(h.id)}">Edit</button></header>${h.pov?`<p class="pov">Point of view: ${esc(h.pov)}</p>`:''}${pts.length?`<ul>${pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:''}${h.questions?`<div class="q"><b>Questions:</b> ${esc(h.questions)}</div>`:''}${h.moment?`<p class="mo"><b>Standout moment:</b> ${esc(h.moment)}</p>`:''}${chipBtns(h.chars)}</article>`}).join('')}</section>`).join('')}
 function renderCast(){const q=$('#cQ').value.trim().toLowerCase(),gs=$('#cG'),g=gs.value,so=$('#cS').value,t=scrub();
   const groups=[...new Set(Object.values(S.chars).map(c=>(c.group||'').trim()).filter(Boolean))].sort();
   gs.innerHTML='<option value="">All groups</option>'+groups.map(x=>`<option ${x===g?'selected':''}>${esc(x)}</option>`).join('');
@@ -504,11 +592,11 @@ function renderCast(){const q=$('#cQ').value.trim().toLowerCase(),gs=$('#cG'),g=
   $('#cCount').textContent=`${shown.length} character${shown.length===1?'':'s'}${hid?` · ${hid} hidden by the story-so-far filter`:''}`;
   $('#cGrid').innerHTML=list.length?list.map(c=>{const st=activeStates(c);return `<button class="card" data-act="profile" data-c="${esc(c.id)}">${portrait(c,'im')}<span class="tx"><b>${esc(c.name)}</b>${c.aka?`<small>${esc(c.aka)}</small>`:''}<small><span class="dot" style="background:${gcol(c.group)}"></span>${esc(gname(c))}</small>${posLbl(c.first)?`<small>First seen: ${esc(posLbl(c.first))}</small>`:''}${st.length?`<span class="bds">${st.map(s=>`<i>${esc(s.label)}</i>`).join('')}</span>`:''}${c.artist?`<small>Art: ${esc(c.artist)}</small>`:''}${artsOf(c).length>1?`<small>${artsOf(c).length} pieces of art</small>`:''}</span></button>`}).join(''):`<div class="none big">${Object.keys(S.chars).length?'No characters match.':'Characters you add show up here automatically.'}</div>`}
 ['#chQ'].forEach(s=>$(s).addEventListener('input',renderChapters));['#cQ','#cG','#cS'].forEach(s=>$(s).addEventListener('input',renderCast));
-function renderAll(){buildColors();renderMap();renderInsp();renderChapters();renderCast()}
+function renderAll(){buildColors();renderInsp();syncBookmarkBtn();({map:renderMap,world:renderWorld,timeline:renderTimeline,chapters:renderChapters,cast:renderCast,codex:renderCodex,credits:renderCredits}[view]||renderMap)()}
 
 /* ---------- views + actions ---------- */
-function showView(v){if(!['map','chapters','cast'].includes(v))v='map';view=v;ls.set('rl-view',v);
-  document.querySelectorAll('.view').forEach(s=>s.hidden=s.id!=='v-'+v);document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.v===v)));if(v==='map'){renderMap();if(!hadVp&&live){fit();hadVp=true}}}
+function showView(v){if(!['map','world','timeline','chapters','cast','codex','credits'].includes(v))v='map';view=v;ls.set('rl-view',v);
+  document.querySelectorAll('.view').forEach(s=>s.hidden=s.id!=='v-'+v);document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.v===v)));if(v==='map'){renderMap();if(!hadVp&&live){fit();hadVp=true}}else renderAll()}
 document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>showView(b.dataset.v)));
 const arm=b=>{if(b.dataset.armed)return true;b.dataset.armed='1';b.textContent='Click again to confirm';return false};
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]');if(!b||b.tagName==='INPUT')return;const a=b.dataset.act;
@@ -519,10 +607,10 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]
   else if(a==='editLink'){if(!ro)openLink(S.links[b.dataset.l])}else if(a==='editChap')openChap(S.chapters[b.dataset.h]);
   else if(a==='delChar'){if(!arm(b))return;const id=b.dataset.c;closeM();if(sel===id)sel=null;for(const l of Object.values(S.links))if(l.a===id||l.b===id)del('links',l.id);for(const k of Object.values(S.chars))if(k.parent===id){const o=clone(k);o.parent='';put('chars',o)}del('chars',id)}
   else if(a==='fullDl'){if(b.dataset.busy)return;b.dataset.busy='1';const lbl=b.textContent;try{
-    const ims=new Map();Object.values(S.chars).forEach(c=>{artsOf(c).forEach(x=>{const u=imgSrc(x.img);if(x.img&&x.img.path)ims.set(x.img.path,u)})});
+    const ims=new Map();[...Object.values(S.chars),...Object.values(S.codex)].forEach(c=>{artsOf(c).forEach(x=>{const u=imgSrc(x.img);if(x.img&&x.img.path)ims.set(x.img.path,u)})});
     const images={};let n=0,miss=0;for(const[k,u]of ims){b.textContent=`Collecting fan art ${++n}/${ims.size}…`;try{const r=await fetch(u);if(!r.ok)throw 0;const bl=await r.blob();images[k]=await new Promise((res,rej)=>{const f=new FileReader();f.onload=()=>res(f.result);f.onerror=rej;f.readAsDataURL(bl)})}catch(e){miss++}}
-    const swap=im=>im&&im.path?Object.assign({},im,{assetId:im.path}):im,chars=clone(S.chars);Object.values(chars).forEach(c=>{c.img=swap(c.img);(c.art||[]).forEach(a=>{a.img=swap(a.img)})});
-    const blob=new Blob([JSON.stringify({app:'elderlings-ledger',v:3,exported:new Date().toISOString(),chars,links:S.links,chapters:S.chapters,images})],{type:'application/json'}),a2=document.createElement('a');
+    const swap=im=>im&&im.path?Object.assign({},im,{assetId:im.path}):im,chars=clone(S.chars),codex=clone(S.codex);[...Object.values(chars),...Object.values(codex)].forEach(c=>{c.img=swap(c.img);(c.art||[]).forEach(a=>{a.img=swap(a.img)})});
+    const blob=new Blob([JSON.stringify({app:'elderlings-ledger',v:3,exported:new Date().toISOString(),chars,links:S.links,chapters:S.chapters,codex,images})],{type:'application/json'}),a2=document.createElement('a');
     a2.href=URL.createObjectURL(blob);a2.download='elderlings-ledger-backup.json';document.body.appendChild(a2);a2.click();setTimeout(()=>{URL.revokeObjectURL(a2.href);a2.remove()},2000);
     status(miss?`Backup saved, but ${miss} picture(s) couldn't be included.`:`Backup saved with ${ims.size} pictures.`)}catch(e){status('The backup could not be made. Try again.')}finally{b.textContent=lbl;delete b.dataset.busy}}
   else if(a==='auth'){if(session){await sb.auth.signOut();return}openSignIn()}
@@ -540,22 +628,341 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]
 });
 document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(!ov.hidden){closeM();return}if(connMode){setConn(false);return}if(document.body.classList.contains('clean')){toggleClean();return}if(sel){sel=null;renderMap();renderInsp()}});
 
+/* ---------- shared helpers for new features ---------- */
+const SHORT=['AA','RA','AQ','SoM','MS','SoD','FE','GF','FF','DK','DH','CoD','BoD','FA','FQ','AF'];
+const posShort=p=>posOf(p)<0?'':SHORT[+p.book]+' '+(p.ch===''||p.ch==null?'':+p.ch===0?'prologue':'ch '+(+p.ch));
+const seen=o=>posOf(o&&o.first)<=scrub();
+const chVisible=h=>posOf(h)<=scrub();
+const KINDS={place:['Place','#3f7d74'],people:['Peoples & cultures','#b8892d'],magic:['Magic','#6d63c2'],ship:['Ships','#4a74b5'],creature:['Creatures','#b54f78'],object:['Objects','#8a6d4f'],event:['Events','#c4643f'],concept:['Concepts','#556b8a']};
+const GLYPH={
+  place:'<path d="M12 3l7 6v11H5V9z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M10 20v-5h4v5" fill="none" stroke="#fff" stroke-width="1.8"/>',
+  people:'<circle cx="9" cy="9" r="3" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="16" cy="10" r="2.5" fill="none" stroke="#fff" stroke-width="1.8"/><path d="M3.5 19c.8-3.4 3-5 5.5-5s4.7 1.6 5.5 5M14 14.2c2.6-.4 5 1 5.8 4.8" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>',
+  magic:'<path d="M12 3l1.8 5.4L19 10l-5.2 1.6L12 17l-1.8-5.4L5 10l5.2-1.6z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M18 16l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z" fill="#fff"/>',
+  ship:'<path d="M4 15h16l-2.5 4h-11z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 3v12M12 4l6 9h-6M12 6l-5 7h5" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/>',
+  creature:'<path d="M4 15c2-6 7-9 12-8 2 .4 3.5 1.6 4 3-2.5-.6-4 0-5 1.5 2.5.5 3.5 2 3.5 3.5-3-.8-5.5-.6-7.5.6C8.5 17 6 17 4 15z" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"/><circle cx="16.5" cy="9" r=".9" fill="#fff"/>',
+  object:'<path d="M7 4h10l3 5-8 11L4 9z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 9h16M9.5 4L12 20M14.5 4L12 20" fill="none" stroke="#fff" stroke-width="1.2"/>',
+  event:'<path d="M6 21V4M6 4h11l-2.5 3.5L17 11H6" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>',
+  concept:'<path d="M5 5.5C7.5 4 10 4 12 5.5 14 4 16.5 4 19 5.5V19c-2.5-1.5-5-1.5-7 0-2-1.5-4.5-1.5-7 0z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 5.5V19" stroke="#fff" stroke-width="1.6"/>'};
+const kindOf=e=>KINDS[e&&e.kind]?e.kind:'concept';
+const cxTile=(e,cls)=>{const s=imgSrc(e.img);if(s)return `<span class="${cls} frame"><img src="${esc(s)}" alt="" style="${frStyle(e.img)}"></span>`;const k=kindOf(e);return `<span class="${cls} kt" style="background:${KINDS[k][1]}"><svg viewBox="0 0 24 24" aria-hidden="true">${GLYPH[k]}</svg></span>`};
+const allCodex=()=>Object.values(S.codex).sort(byName);
+const cxChipSel=(ids,nm='cx',skip)=>{const cs=allCodex().filter(c=>c.id!==skip);return cs.length?`<input class="cfilter" type="search" placeholder="Filter entries" aria-label="Filter entries"><div class="chipsel">${cs.map(c=>`<label data-n="${esc((c.name||'').toLowerCase())}"><input type="checkbox" name="${nm}" value="${esc(c.id)}" ${(ids||[]).includes(c.id)?'checked':''}><span class="dot" style="background:${KINDS[kindOf(c)][1]}"></span>${esc(c.name)}</label>`).join('')}</div>`:'<p class="help">Encyclopedia entries you add will show up here to tag.</p>'};
+const cxChips=ids=>`<div class="chips">${(ids||[]).map(id=>S.codex[id]).filter(e=>e&&seen(e)).sort(byName).map(e=>`<button class="chip" data-act="cxOpen" data-e="${esc(e.id)}"><span class="dot" style="background:${KINDS[kindOf(e)][1]}"></span>${esc(e.name)}</button>`).join('')}</div>`;
+const copyText=async(t,b)=>{try{await navigator.clipboard.writeText(t);if(b){const l=b.textContent;b.textContent='Copied';setTimeout(()=>{b.textContent=l},1600)}}catch(e){status('Copy failed. Select the text and copy it manually.')}};
+const downloadBlob=(blob,name)=>{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},3000)};
+
+/* ---------- artist links ---------- */
+const PLAT={instagram:['Instagram','https://www.instagram.com/{u}/'],tumblr:['Tumblr','https://www.tumblr.com/{u}'],x:['X / Twitter','https://x.com/{u}'],bluesky:['Bluesky','https://bsky.app/profile/{u}'],artstation:['ArtStation','https://www.artstation.com/{u}'],deviantart:['DeviantArt','https://www.deviantart.com/{u}'],cara:['Cara','https://cara.app/{u}'],behance:['Behance','https://www.behance.net/{u}'],pixiv:['Pixiv (user number)','https://www.pixiv.net/en/users/{u}'],tiktok:['TikTok','https://www.tiktok.com/@{u}'],youtube:['YouTube','https://www.youtube.com/@{u}'],threads:['Threads','https://www.threads.net/@{u}'],patreon:['Patreon','https://www.patreon.com/{u}'],kofi:['Ko-fi','https://ko-fi.com/{u}'],reddit:['Reddit','https://www.reddit.com/user/{u}'],linktree:['Linktree','https://linktr.ee/{u}'],website:['Website / other link',null]};
+const PLAT_HOSTS=[['instagram','instagram.com'],['tumblr','tumblr.com'],['x','x.com'],['x','twitter.com'],['bluesky','bsky.app'],['artstation','artstation.com'],['deviantart','deviantart.com'],['cara','cara.app'],['behance','behance.net'],['pixiv','pixiv.net'],['tiktok','tiktok.com'],['youtube','youtube.com'],['threads','threads.net'],['patreon','patreon.com'],['kofi','ko-fi.com'],['reddit','reddit.com'],['linktree','linktr.ee']];
+const platFromLabel=l=>{l=String(l||'').toLowerCase().replace(/[^a-z]/g,'');if(!l)return'';if(l.startsWith('devian'))return'deviantart';if(l==='twitter'||l==='x')return'x';if(l==='insta'||l==='ig')return'instagram';if(['portfolio','site','web','website'].includes(l))return'website';return Object.keys(PLAT).find(k=>k===l||PLAT[k][0].toLowerCase().replace(/[^a-z]/g,'')===l)||''};
+const cleanHandle=h=>String(h||'').trim().replace(/^@+/,'').replace(/\/+$/,'').replace(/\s+/g,'');
+function normLink(l){l=l||{};
+  if(l.platform!=null&&l.platform!==undefined&&(l.handle!=null||l.url!=null)&&!('label' in l))return l.platform==='website'?{platform:'website',url:String(l.url||'')}:{platform:String(l.platform||''),handle:cleanHandle(l.handle)};
+  const url=String(l.url||''),lab=String(l.label||'');const m=/^https?:\/\/@(.+)$/i.exec(url);
+  if(m)return{platform:platFromLabel(lab),handle:cleanHandle(m[1])};
+  try{const u=new URL(url),host=u.hostname.replace(/^www\./,''),hit=PLAT_HOSTS.find(([,h])=>host===h||host.endsWith('.'+h));
+    if(hit){const p=hit[0],segs=u.pathname.split('/').filter(Boolean);let h='',deep=segs.length>1;
+      if(p==='tumblr'&&host!=='tumblr.com'){h=host.split('.')[0];deep=segs.length>0}else h=segs[0]||'';
+      if(p==='reddit'||p==='bluesky'||p==='pixiv'){const i=segs.findIndex(s=>['user','u','profile','users'].includes(s));h=i>=0?segs[i+1]||'':'';deep=segs.length>(i>=0?i+2:1)}
+      h=cleanHandle(h);return h&&!deep?{platform:p,handle:h}:{platform:'website',url}}
+    if(/^https:\/\//i.test(url))return{platform:'website',url}}catch(e){}
+  return{platform:platFromLabel(lab),handle:cleanHandle(lab.startsWith('@')?lab:url)}}
+function linkInfo(l){const n=normLink(l);
+  if(n.platform==='website'){const raw=String(n.url||'').trim(),u=/^https:\/\//i.test(raw)?raw:/^http:\/\//i.test(raw)?raw.replace(/^http:/i,'https:'):(/^[\w.-]+\.[a-z]{2,}/i.test(raw)?'https://'+raw:'');let name='Website';try{const h=new URL(u).hostname.replace(/^www\./,''),hit=PLAT_HOSTS.find(([,x])=>h===x||h.endsWith('.'+x));name=hit?PLAT[hit[0]][0]:h}catch(e){}return{name,href:u}}
+  if(!n.platform||!PLAT[n.platform])return{name:n.handle?'@'+n.handle:'',href:''};
+  if(!n.handle)return{name:PLAT[n.platform][0],href:''};
+  let h=n.handle;if(n.platform==='bluesky'&&!h.includes('.'))h+='.bsky.social';
+  return{name:PLAT[n.platform][0],href:PLAT[n.platform][1].replace('{u}',encodeURIComponent(h))}}
+const linksHtml=ls=>(ls||[]).map(linkInfo).filter(x=>x.name).map(x=>x.href?`<a href="${esc(x.href)}" target="_blank" rel="noopener noreferrer">${esc(x.name)}</a>`:`<span>${esc(x.name)}</span>`).join(' · ');
+const platOpts=v=>'<option value="">Choose platform…</option>'+Object.entries(PLAT).map(([k,[n]])=>`<option value="${k}" ${k===v?'selected':''}>${esc(n)}</option>`).join('');
+const linkRows=a=>`<div class="lrows" data-a="${esc(a.id)}">${(a.alinks||[]).map((l,i)=>{const n=normLink(l),w=n.platform==='website';return `<div class="lrow"><select data-lp aria-label="Platform">${platOpts(n.platform)}</select><input data-lh value="${esc(w?n.url:n.handle)}" placeholder="${w?'https://…':'username'}" aria-label="Username or link" autocapitalize="off" spellcheck="false"><button type="button" class="btn sm" data-act="lnkDel" data-a="${esc(a.id)}" data-i="${i}" aria-label="Remove link">×</button></div>`}).join('')}<button type="button" class="btn sm" data-act="lnkAdd" data-a="${esc(a.id)}">+ Add link</button></div>`;
+function readLinkRows(a,keepEmpty){const box=mb.querySelector(`.lrows[data-a="${CSS.escape(a.id)}"]`);if(!box)return;a.alinks=[...box.querySelectorAll('.lrow')].map(r=>{const p=r.querySelector('[data-lp]').value,v=r.querySelector('[data-lh]').value.trim();return p==='website'?{platform:'website',url:v}:{platform:p,handle:cleanHandle(v)}}).filter(x=>keepEmpty||x.url||x.handle)}
+const initArtDraft=o=>{artDraft=clone(artsOf(o)).map(a=>Object.assign(a,{fr:frOf(a.img),alinks:(a.alinks||[]).map(normLink)}));artMainId=mainArtId(o);adjOpen=new Set()};
+async function collectArt(o){syncArt();const art=[];for(const a of artDraft){let img=a.img;if(a.pending){status('Uploading image…');img=await storeImg(a.pending)}if(img){const f=a.fr||frOf(img);img=Object.assign({},img,{fx:Math.round(f.fx*10)/10,fy:Math.round(f.fy*10)/10,z:Math.round(f.z*100)/100});if(f.w){img.w=f.w;img.h=f.h}art.push({id:a.id,img,artist:a.artist||'',alinks:(a.alinks||[]).map(normLink).filter(x=>x.url||x.handle)})}}o.art=art;o.mainArt=artMainId;mirrorMain(o)}
+const artFieldset=()=>'<fieldset><legend>Fan art</legend><p class="help">Add as many pieces as you like. The one marked "Main picture" is used everywhere else. For each artist, pick the platform and type their username: the link builds itself.</p><div id="artList"></div><label class="btn sm addart">+ Add art<input type="file" id="fimg" accept="image/*" multiple hidden></label></fieldset>';
+mb.addEventListener('change',e=>{if(e.target.matches&&e.target.matches('[data-lp]')){const i=e.target.parentElement.querySelector('[data-lh]');if(i)i.placeholder=e.target.value==='website'?'https://…':'username'}});
+function artColumn(o,k,aid){const arts=artsOf(o),mid=mainArtId(o),cur=arts.find(a=>a.id===aid)||arts.find(a=>a.id===mid),id=o.id;
+  const shown=cur?Object.assign({},o,{img:cur.img}):o,lk=cur?linksHtml(cur.alinks):'';
+  return `${k==='codex'?cxTile(shown,'pim'):portrait(shown,'pim')}${cur&&(cur.artist||lk)?`<p class="credit">${cur.artist?'Art by '+esc(cur.artist):'Artist'}${lk?'<br>'+lk:''}</p>`:(cur?'':'<p class="credit">No fan art yet.</p>')}${cur&&cur.id!==mid?`<button class="btn sm" data-edit data-act="artMain2" data-k="${k}" data-c="${esc(id)}" data-a="${esc(cur.id)}" style="margin-top:8px">Make this the main picture</button>`:''}${arts.length>1?`<div class="thumbs">${arts.map(a=>`<button class="th" data-act="artView2" data-k="${k}" data-c="${esc(id)}" data-a="${esc(a.id)}" aria-pressed="${cur&&a.id===cur.id}" aria-label="Show art${a.artist?' by '+esc(a.artist):''}"><img src="${esc(imgSrc(a.img))}" alt="" style="${frStyle(a.img)}">${a.id===mid?'<i>★</i>':''}</button>`).join('')}</div>`:''}`}
+
+/* ---------- bookmark ---------- */
+const progress=()=>{const p=S.meta.progress;return p&&p.book!==''&&p.book!=null?{book:String(p.book),ch:String(p.ch??'')}:null};
+function syncBookmarkBtn(){const p=progress(),b=$('#bmBtn');if(!b)return;b.querySelector('span').textContent=p?posShort(p):'Bookmark';b.classList.toggle('on',!!p&&sp.book===p.book&&String(sp.ch)===String(p.ch))}
+function applyBookmarkDefault(){const p=progress();if(p&&!ls.get('rl-sp-own',false)){sp={book:p.book,ch:p.ch};ls.set('rl-sp',sp);initSp()}syncBookmarkBtn()}
+function openBookmark(){const p=progress();
+  openM(`<form class="f"><h2>Bookmark</h2><p class="help">${p?`Reading progress: <b>${esc(posLbl(p))}</b>. With the bookmark on, nothing after this point is shown anywhere on the site.`:'No bookmark yet.'}</p>
+  <div data-edit><label>I'm up to</label>${posField('bm',p||{book:sp.book,ch:sp.ch})}<p class="help">Set this to the last chapter you've finished.</p></div>
+  <div class="acts">${p?'<button type="button" class="btn" data-act="bmShow">Hide everything after the bookmark</button>':''}<button type="button" class="btn" data-act="bmAll">Show everything</button><button class="btn pri" data-edit>Save bookmark</button></div></form>`,
+  async fd=>{const q=readPos(fd,'bm');if(q.book===''){status('Pick a book.');return}S.meta.progress={id:'progress',book:q.book,ch:q.ch};ls.set('rl-sp-own',false);sp={book:q.book,ch:q.ch};ls.set('rl-sp',sp);initSp();closeM();await persist('meta','progress');renderAll();status('Bookmark saved: '+posLbl(q))})}
+
+/* ---------- search ---------- */
+function openSearch(){openM(`<div class="f srch"><input id="sq" type="search" placeholder="Search characters, chapters, the encyclopedia, artists…" aria-label="Search everything" autocomplete="off"><div id="sres"><p class="help">Results only include what's up to your story point.</p></div></div>`,null);const i=$('#sq');i.focus();i.addEventListener('input',()=>renderSearch(i.value))}
+function snippet(t,q){t=String(t||'');const i=t.toLowerCase().indexOf(q);if(i<0)return esc(trunc(t,110));const a=Math.max(0,i-45),b=Math.min(t.length,i+q.length+65);return (a?'…':'')+esc(t.slice(a,i))+'<mark>'+esc(t.slice(i,i+q.length))+'</mark>'+esc(t.slice(i+q.length,b))+(b<t.length?'…':'')}
+function renderSearch(raw){const q=raw.trim().toLowerCase(),box=$('#sres');if(!box)return;if(q.length<2){box.innerHTML='<p class="help">Type at least two letters.</p>';return}
+  const hit=(fields)=>fields.find(f=>String(f||'').toLowerCase().includes(q));
+  const chars=Object.values(S.chars).filter(seen).map(c=>({c,f:hit([c.name,c.aka,c.group,c.desc])})).filter(x=>x.f).slice(0,12);
+  const cx=Object.values(S.codex).filter(seen).map(e=>({e,f:hit([e.name,e.aka,e.summary,...visSections(e).map(s=>s.heading+' '+s.text)])})).filter(x=>x.f).slice(0,12);
+  const chs=Object.values(S.chapters).filter(chVisible).map(h=>({h,f:hit([h.title,h.notes,h.questions,h.pov,h.moment])})).filter(x=>x.f).sort((a,b)=>posOf(a.h)-posOf(b.h)).slice(0,15);
+  const arts=[];artPieces().forEach(p=>{if(p.subjectSeen&&String(p.artist||'').toLowerCase().includes(q))arts.push(p)});
+  const sec=(t,items)=>items?`<h4>${t}</h4>${items}`:'';
+  box.innerHTML=(chars.length||cx.length||chs.length||arts.length)?
+    sec('Characters',chars.map(({c,f})=>`<button class="sr" data-act="profile" data-c="${esc(c.id)}"><b>${esc(c.name)}</b><small>${snippet(f,q)}</small></button>`).join(''))+
+    sec('Encyclopedia',cx.map(({e,f})=>`<button class="sr" data-act="cxOpen" data-e="${esc(e.id)}"><b>${esc(e.name)}</b><small>${snippet(f,q)}</small></button>`).join(''))+
+    sec('Chapters',chs.map(({h,f})=>`<button class="sr" data-act="chGo" data-h="${esc(h.id)}"><b>${esc(posLbl(h))}${h.title?' · '+esc(h.title):''}</b><small>${snippet(f,q)}</small></button>`).join(''))+
+    sec('Artists',[...new Map(arts.map(p=>[p.artist,p])).values()].map(p=>`<button class="sr" data-act="crGo" data-n="${esc(p.artist)}"><b>${esc(p.artist)}</b><small>Art credits</small></button>`).join(''))
+    :'<p class="help">Nothing found up to your story point.</p>'}
+function goChapter(id){closeM();showView('chapters');requestAnimationFrame(()=>{const el=document.getElementById('ch-'+id);if(el){el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1800)}})}
+
+/* ---------- chapters: ratings + favourites ---------- */
+const stars=h=>{const r=+h.rating||0;return `<span class="stars" role="group" aria-label="Rating ${r} of 5">${[1,2,3,4,5].map(i=>`<button class="st${i<=r?' on':''}" data-act="rate" data-h="${esc(h.id)}" data-v="${i}" aria-label="${i} star${i>1?'s':''}" ${ro?'disabled':''}>★</button>`).join('')}</span><button class="fav${h.fav?' on':''}" data-act="fav" data-h="${esc(h.id)}" aria-pressed="${!!h.fav}" aria-label="Favourite" ${ro?'disabled':''}><svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></button>`};
+function renderChapters(){const q=$('#chQ').value.trim().toLowerCase(),fl=$('#chF').value,so=$('#chS').value;
+  const all=Object.values(S.chapters).filter(h=>bk===''||String(h.book)===bk),vis=all.filter(chVisible),hid=all.length-vis.length;
+  let list=vis.filter(h=>(!q||[h.title,h.pov,h.notes,h.questions,h.moment].join(' ').toLowerCase().includes(q))&&(fl===''||(fl==='fav'&&h.fav)||(fl==='4'&&(+h.rating||0)>=4)||(fl==='unrated'&&!h.rating)));
+  list.sort(so==='rating'?(a,b)=>((+b.rating||0)-(+a.rating||0))||posOf(a)-posOf(b):(a,b)=>posOf(a)-posOf(b));
+  $('#chCount').textContent=hid?`${hid} chapter note${hid>1?'s':''} hidden by your story point`:'';
+  if(!list.length){$('#chList').innerHTML=`<div class="none big">${vis.length?'No notes match.':'No chapter notes yet. When you finish a chapter, add a few points about what happened.'}</div>`;return}
+  const card=h=>{const pts=String(h.notes||'').split('\n').map(s=>s.replace(/^\s*[-•*]\s*/,'').trim()).filter(Boolean);
+    return `<article class="cc" id="ch-${esc(h.id)}"><header><span class="no">${h.ch!==''&&+h.ch===0?'Prologue':'Chapter '+esc(h.ch)}</span><h4>${esc(h.title||'Untitled')}</h4><span class="rate">${stars(h)}</span><button class="btn sm" data-edit data-act="editChap" data-h="${esc(h.id)}">Edit</button></header>${h.pov?`<p class="pov">Point of view: ${esc(h.pov)}</p>`:''}${pts.length?`<ul>${pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:''}${h.questions?`<div class="q"><b>Questions:</b> ${esc(h.questions)}</div>`:''}${h.moment?`<p class="mo"><b>Standout moment:</b> ${esc(h.moment)}</p>`:''}${chipBtns(h.chars)}${cxChips(h.codex)}</article>`};
+  if(so==='rating'){$('#chList').innerHTML=`<section class="bk">${list.map(h=>`<p class="bkl">${esc(BOOKS[h.book]?BOOKS[h.book][0]:'')}</p>${card(h)}`).join('')}</section>`;return}
+  const by={};list.forEach(h=>(by[h.book]=by[h.book]||[]).push(h));
+  $('#chList').innerHTML=Object.keys(by).sort((a,b)=>a-b).map(b=>{const all2=vis.filter(h=>String(h.book)===String(b)),rated=all2.filter(h=>+h.rating),avg=rated.length?(rated.reduce((s,h)=>s+(+h.rating),0)/rated.length).toFixed(1):'',favs=all2.filter(h=>h.fav).length;
+    return `<section class="bk"><h3>${esc(BOOKS[b]?BOOKS[b][0]:'Unsorted')}<small>${esc(BOOKS[b]?BOOKS[b][1]:'')} · ${all2.length} chapter${all2.length>1?'s':''} noted${avg?` · average ★ ${avg}`:''}${favs?` · ${favs} favourite${favs>1?'s':''}`:''}</small></h3>${by[b].map(card).join('')}</section>`}).join('')}
+
+/* ---------- encyclopedia ---------- */
+const visSections=e=>(e.sections||[]).filter(s=>posOf(s.at)<=scrub()).sort((a,b)=>posOf(a.at)-posOf(b.at));
+function renderCodex(){const q=$('#xQ').value.trim().toLowerCase(),k=$('#xK').value,so=$('#xS').value,bs=inBookSet();
+  const pool=Object.values(S.codex).filter(e=>!bs||posOf(e.first)<0||String(e.first.book)===bk||Object.values(S.chapters).some(h=>String(h.book)===bk&&(h.codex||[]).includes(e.id)));
+  const vis=pool.filter(seen),hid=pool.length-vis.length;
+  const list=vis.filter(e=>(!k||kindOf(e)===k)&&(!q||[e.name,e.aka,e.summary,...visSections(e).map(s=>s.heading+' '+s.text)].join(' ').toLowerCase().includes(q)));
+  list.sort(so==='first'?(a,b)=>(posOf(a.first)-posOf(b.first))||byName(a,b):so==='kind'?(a,b)=>kindOf(a).localeCompare(kindOf(b))||byName(a,b):byName);
+  $('#xCount').textContent=`${vis.length} entr${vis.length===1?'y':'ies'}${hid?` · ${hid} hidden by your story point`:''}`;
+  $('#xGrid').innerHTML=list.length?list.map(e=>`<button class="card xc" data-act="cxOpen" data-e="${esc(e.id)}">${cxTile(e,'im')}<span class="tx"><span class="kp" style="background:${KINDS[kindOf(e)][1]}">${esc(KINDS[kindOf(e)][0])}</span><b>${esc(e.name)}</b>${e.aka?`<small>${esc(e.aka)}</small>`:''}${e.summary?`<span class="sum">${esc(trunc(e.summary,120))}</span>`:''}${posLbl(e.first)?`<small>First seen: ${esc(posLbl(e.first))}</small>`:''}</span></button>`).join(''):`<div class="none big">${Object.keys(S.codex).length?'Nothing matches.':'Places, magic, peoples and things of the world will collect here.'}</div>`}
+function openCodex(id,aid){const e=S.codex[id];if(!e)return;const k=kindOf(e),secs=visSections(e),later=(e.sections||[]).length-secs.length;
+  const apps=Object.values(S.chapters).filter(h=>chVisible(h)&&(h.codex||[]).includes(id)).sort((a,b)=>posOf(a)-posOf(b));
+  const rel=(e.related||[]).map(x=>S.codex[x]).filter(x=>x&&seen(x));const back=Object.values(S.codex).filter(x=>x.id!==id&&seen(x)&&(x.related||[]).includes(id)&&!rel.includes(x));
+  openM(`<div class="prof"><div>${artColumn(e,'codex',aid)}</div><div><span class="kp" style="background:${KINDS[k][1]}">${esc(KINDS[k][0])}</span><h2 style="margin-top:8px">${esc(e.name)}</h2>${e.aka?`<p class="aka">${esc(e.aka)}</p>`:''}${posLbl(e.first)?`<p class="meta">First seen ${esc(posLbl(e.first))}</p>`:''}
+  ${e.summary?`<p class="lead">${esc(e.summary)}</p>`:''}${secs.map(s=>`<section class="xs"><h4>${esc(s.heading||'Notes')}<small>${posLbl(s.at)?'as of '+esc(posShort(s.at)):''}</small></h4>${String(s.text||'').split(/\n{2,}|\n/).filter(Boolean).map(p=>`<p>${esc(p)}</p>`).join('')}</section>`).join('')}
+  ${later?`<p class="help">${later} more section${later>1?'s':''} unlock${later>1?'':'s'} later in the story.</p>`:''}
+  ${(e.chars||[]).some(c=>S.chars[c]&&seen(S.chars[c]))?`<h4>Characters</h4>${chipBtns((e.chars||[]).filter(c=>S.chars[c]&&seen(S.chars[c])))}`:''}
+  ${rel.length||back.length?`<h4>Related</h4>${cxChips([...rel,...back].map(x=>x.id))}`:''}
+  ${apps.length?`<h4>Appears in</h4><ul>${apps.map(h=>`<li><button class="lnk" data-act="chGo" data-h="${esc(h.id)}">${esc(posLbl(h))}${h.title?': '+esc(h.title):''}</button></li>`).join('')}</ul>`:''}</div></div>
+  <div class="acts">${k==='place'?`<button class="btn" data-act="worldGo" data-e="${esc(id)}">${e.map?'Show on map':'Place on map'}</button>`:''}<button class="btn" data-act="cardExp" data-k="codex" data-c="${esc(id)}">Export card</button><button class="btn" data-edit data-act="cxEdit" data-e="${esc(id)}">Edit</button><button class="btn pri" data-act="close">Close</button></div>`,null)}
+function openCodexForm(e){e=e||{};const isNew=!e.id,secs=(e.sections||[]).concat([{}]);initArtDraft(e);
+  const secRow=(s,i)=>`<div class="secrow"><input type="hidden" name="xid${i}" value="${esc(s.id||'')}"><div class="two"><div><label>Section heading</label><input name="xh${i}" value="${esc(s.heading)}" placeholder="e.g. History"></div><div><label>Revealed from</label>${posField('xa'+i,s.at)}</div></div><textarea name="xt${i}" rows="4" placeholder="Write this as of the chapter above, so it never spoils later books.">${esc(s.text)}</textarea></div>`;
+  openM(`<form class="f"><h2>${isNew?'New encyclopedia entry':'Edit '+esc(e.name)}</h2>
+  <div class="two"><div><label for="xn">Name</label><input id="xn" name="name" required value="${esc(e.name)}"></div><div><label for="xk">Kind</label><select id="xk" name="kind">${Object.entries(KINDS).map(([k,v])=>`<option value="${k}" ${k===kindOf(e)?'selected':''}>${esc(v[0])}</option>`).join('')}</select></div></div>
+  <div class="two"><div><label for="xa">Also known as</label><input id="xa" name="aka" value="${esc(e.aka)}"></div><div><label>First appears</label>${posField('first',e.first)}</div></div>
+  <label for="xsum">Summary (spoiler-safe as of its first appearance)</label><textarea id="xsum" name="summary" rows="3">${esc(e.summary)}</textarea>
+  <fieldset><legend>Sections</legend><p class="help">Each section only appears once the reader's story point reaches its chapter.</p><div id="secs">${secs.map(secRow).join('')}</div><input type="hidden" name="xn_" value="${secs.length}"><button type="button" class="btn sm" data-act="secAdd">+ Add section</button></fieldset>
+  <label>Characters</label>${chipSel(e.chars,'xc')}
+  <label>Related entries</label>${cxChipSel(e.related,'xr',e.id)}
+  ${artFieldset()}
+  ${acts(isNew?'':'cxDel',e.id,'e')}</form>`,
+  async fd=>{const o=isNew?{id:uid()}:clone(S.codex[e.id]||e);o.name=txt(fd,'name');if(!o.name)return;o.kind=String(fd.get('kind'));o.aka=txt(fd,'aka');o.first=readPos(fd,'first');o.summary=txt(fd,'summary');
+    const n=+fd.get('xn_'),ss=[];for(let i=0;i<n;i++){const h=txt(fd,'xh'+i),t=txt(fd,'xt'+i);if(h||t)ss.push({id:String(fd.get('xid'+i)||'')||uid(),heading:h,text:t,at:readPos(fd,'xa'+i)})}o.sections=ss;
+    o.chars=fd.getAll('xc').map(String);o.related=fd.getAll('xr').map(String);await collectArt(o);closeM();await put('codex',o);status(sb?'Saved':'Saved in this browser.')});renderArtList()}
+
+/* ---------- art pieces (credits, search) ---------- */
+function artPieces(){const out=[];const add=(o,kind)=>artsOf(o).forEach(a=>out.push({artist:(a.artist||'').trim(),alinks:a.alinks||[],img:a.img,main:a.id===mainArtId(o),subject:o,kind,subjectSeen:seen(o)}));Object.values(S.chars).forEach(c=>add(c,'chars'));Object.values(S.codex).forEach(e=>add(e,'codex'));return out.filter(p=>p.img)}
+
+/* ---------- credits ---------- */
+function renderCredits(){const from=readPosEl('crF'),to=readPosEl('crT'),mainOnly=$('#crM').checked,q=$('#crQ').value.trim().toLowerCase();
+  const pf=posOf(from),pt=posOf(to)<0?Infinity:(to.ch===''?(+to.book)*1000+999:posOf(to));
+  const inRange=new Set(),ranged=pf>=0||pt!==Infinity;
+  if(ranged){Object.values(S.chapters).forEach(h=>{const p=posOf(h);if(p>=Math.max(pf,0)&&p<=pt){(h.chars||[]).forEach(x=>inRange.add('chars:'+x));(h.codex||[]).forEach(x=>inRange.add('codex:'+x))}});
+    Object.values(S.chars).forEach(c=>{const p=posOf(c.first);if(p>=Math.max(pf,0)&&p<=pt)inRange.add('chars:'+c.id)});Object.values(S.codex).forEach(e=>{const p=posOf(e.first);if(p>=Math.max(pf,0)&&p<=pt)inRange.add('codex:'+e.id)})}
+  const ps=artPieces().filter(p=>(!mainOnly||p.main)&&(!ranged||inRange.has(p.kind+':'+p.subject.id))&&(!q||(p.artist+' '+p.subject.name).toLowerCase().includes(q)));
+  const by=new Map();ps.forEach(p=>{const k=p.artist||'Unknown artist';if(!by.has(k))by.set(k,{name:k,links:new Map(),items:[]});const g=by.get(k);(p.alinks||[]).forEach(l=>{const i=linkInfo(l);if(i.name)g.links.set(i.href||i.name,i)});g.items.push(p)});
+  const groups=[...by.values()].sort((a,b)=>a.name.localeCompare(b.name));
+  $('#crCount').textContent=`${groups.length} artist${groups.length===1?'':'s'} · ${ps.length} piece${ps.length===1?'':'s'}${ranged?' in this range':''}`;
+  window.__creditsText=groups.map(g=>{const subs=[...new Set(g.items.map(p=>p.subject.name))].join(', '),ls=[...g.links.values()].map(i=>i.href?`${i.name}: ${i.href}`:i.name).join(' | ');return `${g.name}: ${subs}${ls?'\n  '+ls:''}`}).join('\n');
+  $('#crList').innerHTML=groups.length?groups.map(g=>`<article class="crg" data-artist="${esc(g.name)}"><header><h4>${esc(g.name)}</h4><span class="crl">${[...g.links.values()].map(i=>i.href?`<a href="${esc(i.href)}" target="_blank" rel="noopener noreferrer">${esc(i.name)}</a>`:`<span>${esc(i.name)}</span>`).join(' · ')||'<span class="none">No links yet</span>'}</span></header><div class="crw">${g.items.map(p=>`<button class="crp" data-act="${p.kind==='codex'?'cxOpen':'profile'}" data-${p.kind==='codex'?'e':'c'}="${esc(p.subject.id)}"><span class="frame"><img src="${esc(imgSrc(p.img))}" alt="" loading="lazy" style="${frStyle(p.img)}"></span><small>${esc(p.subject.name)}${p.main?'':' (extra)'}</small></button>`).join('')}</div></article>`).join(''):'<div class="none big">No art in this selection yet.</div>'}
+const readPosEl=n=>({book:$(`[name="${n}_b"]`)?$(`[name="${n}_b"]`).value:'',ch:$(`[name="${n}_c"]`)?$(`[name="${n}_c"]`).value.trim():''});
+
+/* ---------- timeline ---------- */
+function renderTimeline(){const t=scrub(),bs=inBookSet(),fc=$('#tlC').value,show={ap:$('#tlA').checked,chg:$('#tlG').checked,ln:$('#tlL').checked,cx:$('#tlX').checked};
+  const cs=$('#tlC'),cur=cs.value;cs.innerHTML='<option value="">Everyone</option>'+allChars().filter(seen).map(c=>`<option value="${esc(c.id)}" ${c.id===cur?'selected':''}>${esc(c.name)}</option>`).join('');
+  const ev={};const add=(p,e)=>{const k=posOf(p);if(k<0||k>t)return;if(bs&&String(p.book)!==bk)return;(ev[k]=ev[k]||{p,items:[],ch:null}).items.push(e)};
+  Object.values(S.chapters).forEach(h=>{const k=posOf(h);if(k<0||k>t||(bs&&String(h.book)!==bk))return;(ev[k]=ev[k]||{p:h,items:[],ch:null}).ch=h});
+  Object.values(S.chars).forEach(c=>{if(show.ap&&(!fc||fc===c.id))add(c.first,{t:'ap',html:`<button class="tev ap" data-act="profile" data-c="${esc(c.id)}"><i></i>${esc(c.name)} first appears</button>`});
+    if(show.chg)(c.states||[]).forEach(s=>{if(s.on&&(!fc||fc===c.id))add(s.at,{t:'chg',html:`<button class="tev chg" data-act="profile" data-c="${esc(c.id)}"><i></i>${esc(c.name)}: ${esc(s.label)}</button>`})})});
+  if(show.ln)Object.values(S.links).forEach(l=>{const A=S.chars[l.a],B=S.chars[l.b];if(!A||!B||(fc&&fc!==l.a&&fc!==l.b))return;const r=REL[l.type]||REL.mystery;add(l.at,{t:'ln',html:`<span class="tev ln" style="--c:${r[1]}"><i></i>${esc(A.name)} & ${esc(B.name)}: ${esc(l.label||r[0])}</span>`});if(posOf(l.until)>=0)add(l.until,{t:'ln',html:`<span class="tev ln end" style="--c:${r[1]}"><i></i>Ends: ${esc(A.name)} & ${esc(B.name)}</span>`})});
+  if(show.cx)Object.values(S.codex).forEach(e=>{if(fc&&!(e.chars||[]).includes(fc))return;add(e.first,{t:'cx',html:`<button class="tev cx" data-act="cxOpen" data-e="${esc(e.id)}"><i></i>${esc(e.name)} (${esc(KINDS[kindOf(e)][0].toLowerCase())})</button>`});(e.sections||[]).forEach(s=>{if(posOf(s.at)>posOf(e.first))add(s.at,{t:'cx',html:`<button class="tev cx" data-act="cxOpen" data-e="${esc(e.id)}"><i></i>New in the encyclopedia: ${esc(e.name)}, ${esc(s.heading||'notes')}</button>`})})});
+  const keys=Object.keys(ev).map(Number).filter(k=>!fc||ev[k].items.length||(ev[k].ch&&(ev[k].ch.chars||[]).includes(fc))).sort((a,b)=>a-b);
+  if(!keys.length){$('#tlList').innerHTML='<div class="none big">Nothing on the timeline yet up to your story point.</div>';return}
+  let out='',lastB=null;keys.forEach(k=>{const e=ev[k],b=Math.floor(k/1000),ch=k%1000;if(b!==lastB){out+=`${lastB!==null?'</ol>':''}<h3 class="tlb">${esc(BOOKS[b][0])}<small>${esc(BOOKS[b][1])}</small></h3><ol class="tl">`;lastB=b}
+    out+=`<li><span class="tlp">${ch===0?'Prologue':'Ch '+ch}</span><div class="tlc">${e.ch?`<button class="lnk tlt" data-act="chGo" data-h="${esc(e.ch.id)}">${esc(e.ch.title||'Untitled')}</button>`:''}<div class="tle">${e.items.map(x=>x.html).join('')}</div></div></li>`});
+  $('#tlList').innerHTML=out+'</ol>'}
+
+/* ---------- world map ---------- */
+let wv=ls.get('rl-wv',{x:0,y:0,w:1000,h:760}),wEdit=false,wPlace=null,wdrag=null;
+function catmull(pts,closed){const P=closed?[pts[pts.length-1],...pts,pts[0],pts[1]]:[pts[0],...pts,pts[pts.length-1]];let d=`M${pts[0][0]},${pts[0][1]}`;for(let i=1;i<P.length-2;i++){const[p0,p1,p2,p3]=[P[i-1],P[i],P[i+1],P[i+2]];d+=` C${(p1[0]+(p2[0]-p0[0])/6).toFixed(1)},${(p1[1]+(p2[1]-p0[1])/6).toFixed(1)} ${(p2[0]-(p3[0]-p1[0])/6).toFixed(1)},${(p2[1]-(p3[1]-p1[1])/6).toFixed(1)} ${p2[0]},${p2[1]}`}return d+(closed?'Z':'')}
+function blob(cx,cy,r,seed,n=9){let s=seed;const rnd=()=>{s=(s*9301+49297)%233280;return s/233280};const pts=[];for(let i=0;i<n;i++){const a=i/n*Math.PI*2,rr=r*(.72+rnd()*.5);pts.push([+(cx+Math.cos(a)*rr*1.25).toFixed(1),+(cy+Math.sin(a)*rr).toFixed(1)])}return catmull(pts,true)}
+const WORLD=(()=>{const coast=[[0,0],[592,-160],[598,0],[636,36],[624,86],[662,116],[640,150],[612,172],[634,204],[612,236],[652,262],[614,292],[572,302],[588,332],[560,362],[578,402],[542,432],[556,462],[512,480],[472,498],[502,522],[522,562],[494,604],[516,644],[482,690],[500,760],[486,960],[0,760]];
+  const cpath=catmull(coast.slice(1,-1),false);const landPath=`M-2000,-2000 L592,-2000 L592,-160 ${cpath.replace(/^M[^C]+/,'')} L486,2760 L-2000,2760 Z`;
+  const isl=[[806,74,26,7],[868,122,22,11],[822,170,18,5],[904,196,20,3],[760,140,12,13],[592,560,16,17],[634,592,18,19],[606,632,14,23],[664,622,12,29],[556,606,10,31],[716,664,11,37]];
+  let mt='';let s=7;const rnd=()=>{s=(s*9301+49297)%233280;return s/233280};for(let y=96;y<330;y+=26)for(let x=150;x<392;x+=30){const jx=x+rnd()*14-7+(y/26%2)*14,jy=y+rnd()*10-5;if(jx>400-(y-96)*.1)continue;const h=7+rnd()*6;mt+=`M${(jx-h).toFixed(1)},${(jy+h*.6).toFixed(1)} L${jx.toFixed(1)},${(jy-h*.7).toFixed(1)} L${(jx+h).toFixed(1)},${(jy+h*.6).toFixed(1)} `}
+  let tr='';s=3;for(let i=0;i<70;i++){const x=330+rnd()*150,y=470+rnd()*60;if(x>470&&y<500)continue;tr+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(2.2+rnd()*2).toFixed(1)}"/>`}
+  const lbl=(x,y,t,c)=>`<text x="${x}" y="${y}" class="${c}">${t}</text>`;
+  return `<defs><pattern id="waves" width="46" height="26" patternUnits="userSpaceOnUse"><path d="M2 14q5-5 10 0t10 0" class="wv"/><path d="M25 3q5-5 10 0t10 0" class="wv"/></pattern></defs>
+  <rect x="-2000" y="-2000" width="5000" height="5000" class="sea"/><rect x="-2000" y="-2000" width="5000" height="5000" fill="url(#waves)"/>
+  <path d="${landPath}" class="land"/>${isl.map(([x,y,r,sd])=>`<path d="${blob(x,y,r,sd)}" class="land"/>`).join('')}
+  <path d="${cpath}" class="coast"/>${isl.map(([x,y,r,sd])=>`<path d="${blob(x,y,r,sd)}" class="coast"/>`).join('')}
+  <path d="${mt}" class="mts"/><g class="trees">${tr}</g>
+  <path d="M430,262 C455,240 478,214 506,206 C548,194 580,186 612,172" class="river"/><ellipse cx="424" cy="266" rx="22" ry="11" class="lake"/>
+  <path d="M300,522 C340,512 380,500 420,510 C440,515 458,505 472,498" class="river"/>
+  <path d="M404,30 C398,120 414,220 420,330" class="border"/><path d="M420,330 C470,322 530,318 582,322" class="border"/><path d="M430,452 C470,448 510,452 548,458" class="border"/>
+  ${lbl(505,124,'Six Duchies','rg')}${lbl(250,212,'Mountain Kingdom','rg')}${lbl(470,392,'Chalced','rg')}${lbl(366,552,'Rain Wilds','rg sm')}${lbl(858,40,'Out Islands','rg sm')}${lbl(640,688,'Pirate Isles','rg sm')}${lbl(410,736,'toward Jamaillia','rg sm')}
+  ${lbl(546,170,'Buck','dc')}${lbl(520,296,'Shoaks','dc')}${lbl(470,150,'Tilth','dc')}${lbl(468,292,'Farrow','dc')}
+  ${lbl(760,330,'the sea','seal')}
+  <g class="rose" transform="translate(900,640)"><circle r="34" class="rc"/><path d="M0,-30 L6,0 L0,30 L-6,0Z" class="rs"/><path d="M-30,0 L0,-6 L30,0 L0,6Z" class="rs2"/><text y="-38" text-anchor="middle" class="rn">N</text></g>`})();
+function renderWorld(){const t=scrub(),el=$('#world');const places=Object.values(S.codex).filter(e=>kindOf(e)==='place'&&seen(e));const placed=places.filter(e=>e.map&&isFinite(e.map.x)),un=places.filter(e=>!e.map&&!e.region);
+  el.setAttribute('viewBox',`${wv.x} ${wv.y} ${wv.w} ${wv.h}`);
+  el.innerHTML=WORLD+placed.map(e=>`<g class="pin${wEdit?' ed':''}" data-pin="${esc(e.id)}" transform="translate(${e.map.x},${e.map.y})"><circle r="11" class="ph"/><circle r="5.5" class="pd"/><text x="9" y="-8" class="pl">${esc(e.name)}</text></g>`).join('');
+  $('#wUn').innerHTML=!ro&&un.length?`<b>Not on the map yet:</b> ${un.map(e=>`<button class="chip" data-act="wPlace" data-e="${esc(e.id)}">${esc(e.name)}</button>`).join('')}`:'';
+  $('#wHint').textContent=wPlace?`Click the map to place ${S.codex[wPlace]?S.codex[wPlace].name:''}`:wEdit?'Drag pins to move them':'';
+  $('#wEditBtn').setAttribute('aria-pressed',String(wEdit))}
+const wPt=e=>{const r=$('#world').getBoundingClientRect(),k=Math.max(wv.w/r.width,wv.h/r.height),ox=(r.width*k-wv.w)/2,oy=(r.height*k-wv.h)/2;return{x:wv.x+(e.clientX-r.left)*k-ox,y:wv.y+(e.clientY-r.top)*k-oy,k}};
+function wZoom(f,cx,cy){const nw=Math.min(1600,Math.max(180,wv.w*f)),s=nw/wv.w;if(cx==null){cx=wv.x+wv.w/2;cy=wv.y+wv.h/2}wv={x:cx-(cx-wv.x)*s,y:cy-(cy-wv.y)*s,w:nw,h:wv.h*s};ls.set('rl-wv',wv);$('#world').setAttribute('viewBox',`${wv.x} ${wv.y} ${wv.w} ${wv.h}`)}
+{const el=$('#world');
+el.addEventListener('pointerdown',e=>{const pin=e.target.closest('.pin'),p=wPt(e);if(wPlace&&!pin){const o=clone(S.codex[wPlace]);o.map={x:Math.round(p.x),y:Math.round(p.y)};wPlace=null;put('codex',o);return}
+  wdrag={pin:pin&&wEdit?pin.dataset.pin:null,click:pin?pin.dataset.pin:null,sx:e.clientX,sy:e.clientY,v:{...wv},moved:false,k:p.k};try{el.setPointerCapture(e.pointerId)}catch(err){}});
+el.addEventListener('pointermove',e=>{if(!wdrag)return;const dx=e.clientX-wdrag.sx,dy=e.clientY-wdrag.sy;if(!wdrag.moved&&Math.hypot(dx,dy)<4)return;wdrag.moved=true;
+  if(wdrag.pin){const p=wPt(e),g=el.querySelector(`[data-pin="${CSS.escape(wdrag.pin)}"]`);if(g)g.setAttribute('transform',`translate(${p.x},${p.y})`);wdrag.at=p}else{wv.x=wdrag.v.x-dx*wdrag.k;wv.y=wdrag.v.y-dy*wdrag.k;el.setAttribute('viewBox',`${wv.x} ${wv.y} ${wv.w} ${wv.h}`)}});
+el.addEventListener('pointerup',()=>{const d=wdrag;wdrag=null;if(!d)return;if(d.pin&&d.moved&&d.at){const o=clone(S.codex[d.pin]);o.map={x:Math.round(d.at.x),y:Math.round(d.at.y)};put('codex',o)}else if(!d.moved&&d.click)openCodex(d.click);else if(d.moved)ls.set('rl-wv',wv)});
+el.addEventListener('wheel',e=>{e.preventDefault();const p=wPt(e);wZoom(Math.exp(e.deltaY*.0015),p.x,p.y)},{passive:false});}
+$('#wZi').addEventListener('click',()=>wZoom(.8));$('#wZo').addEventListener('click',()=>wZoom(1.25));$('#wFit').addEventListener('click',()=>{wv={x:0,y:0,w:1000,h:760};ls.set('rl-wv',wv);renderWorld()});
+$('#wEditBtn').addEventListener('click',()=>{wEdit=!wEdit;wPlace=null;renderWorld()});
+
+/* ---------- connection finder ---------- */
+let pathIds=null,pathEdges=null;
+function graphEdges(){const t=scrub(),E=[];Object.values(S.links).forEach(l=>{if(posOf(l.at)<=t&&S.chars[l.a]&&S.chars[l.b])E.push({a:l.a,b:l.b,label:l.label||(REL[l.type]||REL.mystery)[0],color:(REL[l.type]||REL.mystery)[1]})});
+  Object.values(S.chars).forEach(c=>{(c.parents||[]).forEach(p=>{if(S.chars[p])E.push({a:p,b:c.id,label:'parent of',color:REL.family[1]})});(c.spouses||[]).forEach(p=>{if(S.chars[p]&&c.id<p)E.push({a:c.id,b:p,label:'partners',color:REL.love[1]})})});return E}
+function findPath(a,b){const V=new Set(Object.values(S.chars).filter(seen).map(c=>c.id)),adj={};graphEdges().forEach(e=>{if(!V.has(e.a)||!V.has(e.b))return;(adj[e.a]=adj[e.a]||[]).push({to:e.b,e});(adj[e.b]=adj[e.b]||[]).push({to:e.a,e})});
+  const prev={[a]:null},q=[a];while(q.length){const x=q.shift();if(x===b)break;(adj[x]||[]).forEach(({to,e})=>{if(!(to in prev)){prev[to]={from:x,e};q.push(to)}})}
+  if(!(b in prev))return null;const path=[b],edges=[];let x=b;while(prev[x]){edges.unshift(prev[x].e);x=prev[x].from;path.unshift(x)}return{path,edges}}
+function openFinder(){const cs=allChars().filter(seen),opt=v=>cs.map(c=>`<option value="${esc(c.id)}" ${c.id===v?'selected':''}>${esc(c.name)}</option>`).join('');
+  openM(`<form class="f"><h2>How are they connected?</h2><div class="two"><div><label for="fa1">From</label><select id="fa1" name="a">${opt(sel||(cs[0]&&cs[0].id))}</select></div><div><label for="fa2">To</label><select id="fa2" name="b">${opt(cs[1]&&cs[1].id)}</select></div></div><div id="fres"></div><div class="acts"><button type="button" class="btn" data-act="close">Close</button><button class="btn pri">Find the link</button></div></form>`,
+  async fd=>{const a=String(fd.get('a')),b=String(fd.get('b')),r=$('#fres');if(a===b){r.innerHTML='<p class="help">Pick two different characters.</p>';return}const p=findPath(a,b);
+    if(!p){r.innerHTML='<p class="help">No chain connects them yet, up to your story point.</p>';return}
+    r.innerHTML=`<p class="help">${p.path.length-1} step${p.path.length>2?'s':''}:</p><ol class="chain">${p.path.map((id,i)=>`<li><b>${esc(S.chars[id].name)}</b>${i<p.edges.length?`<span style="--c:${p.edges[i].color}">${esc(p.edges[i].label)}</span>`:''}</li>`).join('')}</ol><div class="acts"><button type="button" class="btn pri" data-act="pathShow" data-p="${esc(p.path.join(','))}">Show in tree</button></div>`;
+    window.__lastPath=p})}
+
+/* ---------- story playback ---------- */
+let playing=false,pbTimer=null,pbSteps=[],pbI=0,pbSaved=null,pbSpeed=1,lastShown=new Set();
+function pbBuild(){const ks=new Set();Object.values(S.chapters).forEach(h=>{const k=posOf(h);if(k>=0&&(bk===''||String(h.book)===bk))ks.add(k)});Object.values(S.chars).forEach(c=>{const k=posOf(c.first);if(k>=0&&(bk===''||String(c.first.book)===bk))ks.add(k)});
+  const lim=pbSaved&&pbSaved.book!==''?(+pbSaved.book)*1000+(pbSaved.ch===''?999:+pbSaved.ch):Infinity;return[...ks].filter(k=>k<=lim).sort((a,b)=>a-b)}
+function pbSet(i){pbI=Math.max(0,Math.min(pbSteps.length-1,i));const k=pbSteps[pbI],b=Math.floor(k/1000),ch=k%1000;sp={book:String(b),ch:String(ch)};initSp();
+  const h=Object.values(S.chapters).find(x=>posOf(x)===k);$('#pbCap').innerHTML=`<small>${esc(BOOKS[b][0])}</small><b>${ch===0?'Prologue':'Chapter '+ch}${h&&h.title?' · '+esc(h.title):''}</b>`;$('#pbR').value=pbI;$('#pbN').textContent=`${pbI+1}/${pbSteps.length}`;renderMap();renderInsp()}
+function pbStart(){if(playing)return;pbSaved={...sp};pbSteps=pbBuild();if(!pbSteps.length){status('Nothing to play yet.');pbSaved=null;return}playing=true;document.body.classList.add('playing');lastShown=new Set();$('#pb').hidden=false;$('#pbR').max=pbSteps.length-1;
+  const end=pbSteps[pbSteps.length-1];sp={book:String(Math.floor(end/1000)),ch:String(end%1000)};renderMap();fit();pbSet(0);pbPlay(true)}
+function pbPlay(on){clearInterval(pbTimer);pbTimer=null;$('#pbP').textContent=on?'Pause':'Play';$('#pbP').setAttribute('aria-pressed',String(!!on));if(on)pbTimer=setInterval(()=>{if(pbI>=pbSteps.length-1){pbPlay(false);return}pbSet(pbI+1)},2600/pbSpeed)}
+function pbStop(){pbPlay(false);playing=false;document.body.classList.remove('playing');$('#pb').hidden=true;$('#pbCap').innerHTML='';if(pbSaved){sp=pbSaved;pbSaved=null;ls.set('rl-sp',sp);initSp()}renderAll()}
+$('#pbP').addEventListener('click',()=>pbPlay(!pbTimer));$('#pbX').addEventListener('click',pbStop);$('#pbR').addEventListener('input',e=>{pbPlay(false);pbSet(+e.target.value)});
+$('#pbB').addEventListener('click',()=>{pbPlay(false);pbSet(pbI-1)});$('#pbF').addEventListener('click',()=>{pbPlay(false);pbSet(pbI+1)});
+$('#pbS').addEventListener('change',e=>{pbSpeed=+e.target.value;if(pbTimer)pbPlay(true)});
+
+/* ---------- export images ---------- */
+let fontCss=null;
+async function embedFonts(){if(fontCss!=null)return fontCss;try{const link=document.querySelector('link[href*="fonts.googleapis"]');const css=await (await fetch(link.href)).text();const urls=[...new Set([...css.matchAll(/url\((https:[^)]+)\)/g)].map(m=>m[1]))];let out=css;
+  for(const u of urls){const b=await (await fetch(u)).blob();const d=await new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result);f.readAsDataURL(b)});out=out.split(u).join(d)}fontCss=out}catch(e){fontCss=''}return fontCss}
+const toDataURL=async u=>{try{const b=await (await fetch(u,{mode:'cors'})).blob();return await new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result);f.readAsDataURL(b)})}catch(e){return null}};
+const loadImg=src=>new Promise((res,rej)=>{const i=new Image();i.crossOrigin='anonymous';i.onload=()=>res(i);i.onerror=rej;i.src=src});
+async function exportTree(scale,bg,caption){if(!bounds){status('Nothing to export yet.');return}status('Preparing image…');
+  const pad=48,cap=caption?70:0,{x0,y0,x1,y1}=bounds,w=x1-x0+pad*2,h=y1-y0+pad*2+cap;
+  const clone2=svg.cloneNode(true);clone2.querySelector('rect[fill="url(#gr)"]')?.remove();const vpG=clone2.querySelector('#vp');vpG.setAttribute('transform',`translate(${pad-x0},${pad-y0+cap})`);
+  clone2.setAttribute('xmlns','http://www.w3.org/2000/svg');clone2.setAttribute('width',w);clone2.setAttribute('height',h);clone2.setAttribute('viewBox',`0 0 ${w} ${h}`);clone2.removeAttribute('style');clone2.removeAttribute('class');
+  for(const im of clone2.querySelectorAll('image')){const u=im.getAttribute('href');if(u&&!u.startsWith('data:')){const d=await toDataURL(u);if(d)im.setAttribute('href',d);else im.remove()}}
+  const css=[...document.querySelectorAll('style')].map(s=>s.textContent).join('\n'),fonts=await embedFonts();
+  const st=document.createElementNS('http://www.w3.org/2000/svg','style');st.textContent=fonts+'\n'+css;clone2.insertBefore(st,clone2.firstChild);
+  if(bg!=='none'){const r=document.createElementNS('http://www.w3.org/2000/svg','rect');r.setAttribute('width',w);r.setAttribute('height',h);r.setAttribute('fill',bg==='white'?'#ffffff':'#f6f5f1');clone2.insertBefore(r,st.nextSibling)}
+  if(caption){const tx=document.createElementNS('http://www.w3.org/2000/svg','text');tx.setAttribute('x',pad);tx.setAttribute('y',pad+18);tx.setAttribute('style','font:600 24px Fraunces,Georgia,serif;fill:#1c2430');tx.textContent=$('#cap').textContent;clone2.appendChild(tx)}
+  const data=new XMLSerializer().serializeToString(clone2),url=URL.createObjectURL(new Blob([data],{type:'image/svg+xml'}));
+  try{const img=await loadImg(url),cv=document.createElement('canvas');cv.width=Math.round(w*scale);cv.height=Math.round(h*scale);const c=cv.getContext('2d');c.scale(scale,scale);c.drawImage(img,0,0,w,h);
+    cv.toBlob(b=>{if(b){downloadBlob(b,'elderlings-tree.png');status('Image saved.')}else status('The image was too large. Try a smaller scale.')},'image/png')}catch(e){status('Could not make the image.')}finally{URL.revokeObjectURL(url)}}
+function openExport(){openM(`<form class="f"><h2>Export the tree</h2><p class="help">Exports exactly what the tree shows now, at full quality: current filters, story point, selection and view.</p>
+  <div class="two"><div><label for="exS">Quality</label><select id="exS" name="s"><option value="2">High (2×)</option><option value="3" selected>Very high (3×)</option><option value="4">Maximum (4×)</option></select></div><div><label for="exB">Background</label><select id="exB" name="b"><option value="paper">Warm paper</option><option value="white">White</option><option value="none">Transparent</option></select></div></div>
+  <label class="chk"><input type="checkbox" name="c" checked> Include the story-point caption</label>
+  <div class="acts"><button type="button" class="btn" data-act="close">Cancel</button><button class="btn pri">Download PNG</button></div></form>`,async fd=>{closeM();await exportTree(+fd.get('s'),String(fd.get('b')),!!fd.get('c'))})}
+function wrapLines(c,text,maxW,maxLines){const words=String(text||'').split(/\s+/),lines=[];let cur='';for(const w of words){const t=cur?cur+' '+w:w;if(c.measureText(t).width>maxW&&cur){lines.push(cur);cur=w;if(lines.length===maxLines)break}else cur=t}if(lines.length<maxLines&&cur)lines.push(cur);if(lines.length===maxLines&&words.join(' ').length>lines.join(' ').length)lines[maxLines-1]=lines[maxLines-1].replace(/\s*\S*$/,'')+'…';return lines}
+function rr(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
+function drawFramed(c,img,im,x,y,bw,bh){const f=frOf(im),iw=img.naturalWidth,ih=img.naturalHeight,s=Math.max(bw/iw,bh/ih);let dw=iw*s,dh=ih*s,dx=(bw-dw)*f.fx/100,dy=(bh-dh)*f.fy/100;const ox=bw*f.fx/100,oy=bh*f.fy/100;dx=ox+(dx-ox)*f.z;dy=oy+(dy-oy)*f.z;dw*=f.z;dh*=f.z;c.drawImage(img,x+dx,y+dy,dw,dh)}
+async function exportCard(k,id,fmt){const o=(k==='codex'?S.codex:S.chars)[id];if(!o)return;status('Preparing card…');await document.fonts.ready;try{await Promise.all(['600 80px Fraunces','400 30px "Plus Jakarta Sans"','600 30px "Plus Jakarta Sans"','italic 400 30px "Plus Jakarta Sans"'].map(f=>document.fonts.load(f)))}catch(e){}
+  const land=fmt==='land',W2=land?1920:1080,H2=land?1080:1350,cv=document.createElement('canvas');cv.width=W2;cv.height=H2;const c=cv.getContext('2d');
+  const accent=k==='codex'?KINDS[kindOf(o)][1]:gcol(o.group);c.fillStyle='#f6f5f1';c.fillRect(0,0,W2,H2);
+  const src=imgSrc(o.img);let img=null;if(src){try{img=await loadImg(src.startsWith('data:')?src:(await toDataURL(src))||src)}catch(e){img=null}}
+  const ix=land?60:60,iy=60,iw=land?820:W2-120,ih=land?H2-120:820;c.save();rr(c,ix,iy,iw,ih,36);c.clip();c.fillStyle=accent;c.fillRect(ix,iy,iw,ih);if(img)drawFramed(c,img,o.img,ix,iy,iw,ih);else{c.fillStyle='rgba(255,255,255,.9)';c.font='600 200px Fraunces';c.textAlign='center';c.textBaseline='middle';c.fillText((o.name||'?').split(/\s+/).map(w=>w[0]).join('').slice(0,2).toUpperCase(),ix+iw/2,iy+ih/2)}c.restore();
+  let tx=land?950:72,ty=land?120:iy+ih+70;const tw=land?W2-tx-90:W2-144;c.textAlign='left';c.textBaseline='alphabetic';
+  const tag=k==='codex'?KINDS[kindOf(o)][0]:gname(o);c.font='600 26px "Plus Jakarta Sans"';const tgw=c.measureText(tag).width+44;c.fillStyle=accent;rr(c,tx,ty-34,tgw,48,24);c.fill();c.fillStyle='#fff';c.fillText(tag,tx+22,ty-1);ty+=land?96:84;
+  c.fillStyle='#1c2430';let fs=land?96:84;c.font=`600 ${fs}px Fraunces`;while(c.measureText(o.name).width>tw&&fs>48){fs-=4;c.font=`600 ${fs}px Fraunces`}c.fillText(o.name,tx,ty);
+  if(o.aka){ty+=land?58:50;c.font='italic 400 32px "Plus Jakarta Sans"';c.fillStyle='#687080';c.fillText(trunc(o.aka,60),tx,ty)}
+  const body=k==='codex'?(o.summary||''):(o.desc||'');if(body){ty+=land?70:60;c.font='400 32px "Plus Jakarta Sans"';c.fillStyle='#2b3442';wrapLines(c,body,tw,land?9:3).forEach(l=>{c.fillText(l,tx,ty);ty+=46})}
+  const a=artsOf(o).find(x=>x.id===mainArtId(o));if(a&&a.artist){c.font='400 24px "Plus Jakarta Sans"';c.fillStyle='#687080';const li=(a.alinks||[]).map(linkInfo).filter(x=>x.name)[0];c.fillText(`Art: ${a.artist}${li?' · '+li.name:''}`,land?tx:72,H2-48)}
+  cv.toBlob(b=>{if(b){downloadBlob(b,`${(o.name||'card').replace(/[^\w-]+/g,'-')}-${land?'16x9':'4x5'}.png`);status('Card saved.')}else status('Could not make the card.')},'image/png')}
+function openCardExport(k,id){openM(`<form class="f"><h2>Export card</h2><p class="help">A designed image of this ${k==='codex'?'entry':'character'} with its main picture, framed the way you set it.</p><label for="cf">Shape</label><select id="cf" name="f"><option value="port">Portrait 4:5 (1080 × 1350), for social posts</option><option value="land">Landscape 16:9 (1920 × 1080), for video</option></select><div class="acts"><button type="button" class="btn" data-act="close">Cancel</button><button class="btn pri">Download PNG</button></div></form>`,async fd=>{const f=String(fd.get('f'));closeM();await exportCard(k,id,f)})}
+
+/* ---------- updates from Claude (updates.json in the repository) ---------- */
+async function applyUpdates(){let u;try{const r=await fetch('updates.json?v='+Date.now(),{cache:'no-store'});if(!r.ok)return;u=await r.json()}catch(e){return}
+  const done=new Set(((S.meta.applied||{}).ids)||[]),todo=(u.updates||[]).filter(x=>x&&x.id&&!done.has(x.id));if(!todo.length)return;const touched=new Set(),ok=k=>/^[\w.~:@+-]{1,120}$/.test(k||'');
+  todo.forEach(x=>(x.ops||[]).forEach(o=>{if(!o||!S[o.col]||!ok(o.id))return;if(o.op==='delete')delete S[o.col][o.id];else if(o.op==='merge'){if(!S[o.col][o.id]&&o.ifMissing==='skip')return;S[o.col][o.id]=Object.assign(S[o.col][o.id]?clone(S[o.col][o.id]):{},clone(o.data||{}),{id:o.id})}else if(o.op==='setIfMissing'){if(!S[o.col][o.id])S[o.col][o.id]=Object.assign(clone(o.data||{}),{id:o.id})}else S[o.col][o.id]=Object.assign(clone(o.data||{}),{id:o.id});touched.add(o.col+'/'+o.id)}));
+  if(!sb){S.meta.applied={id:'applied',ids:[...done,...todo.map(x=>x.id)]};try{localStorage.setItem('rl-data',JSON.stringify(S))}catch(e){}renderAll();return}
+  if(session){status(`Adding ${todo.length} update${todo.length>1?'s':''} from Claude…`);const rows=[],dels=[];touched.forEach(k=>{const i=k.indexOf('/'),col=k.slice(0,i),id=k.slice(i+1);if(S[col][id])rows.push({col,id,data:clone(S[col][id]),updated_at:new Date().toISOString()});else dels.push([col,id])});
+    for(let i=0;i<rows.length;i+=200){const{error}=await sb.from('docs').upsert(rows.slice(i,i+200));if(error){writeErr(error);return}}
+    for(const[c,id]of dels)await sb.from('docs').delete().eq('col',c).eq('id',id);
+    S.meta.applied={id:'applied',ids:[...done,...todo.map(x=>x.id)]};await persist('meta','applied');status(`Added ${todo.length} update${todo.length>1?'s':''} from Claude: ${todo.map(x=>x.note||x.id).join('; ')}`)}
+  applyBookmarkDefault();renderAll()}
+
+/* ---------- actions for new features ---------- */
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]');if(!b||b.tagName==='INPUT')return;const a=b.dataset.act;
+  if(a==='bookmark')openBookmark();
+  else if(a==='bmShow'){const p=progress();if(p){ls.set('rl-sp-own',false);sp={...p};ls.set('rl-sp',sp);initSp();closeM();renderAll();syncBookmarkBtn()}}
+  else if(a==='bmAll'){ls.set('rl-sp-own',true);sp={book:'',ch:''};ls.set('rl-sp',sp);initSp();closeM();renderAll();syncBookmarkBtn()}
+  else if(a==='search')openSearch();
+  else if(a==='chGo')goChapter(b.dataset.h);
+  else if(a==='crGo'){closeM();showView('credits');$('#crQ').value=b.dataset.n;renderCredits()}
+  else if(a==='rate'||a==='fav'){if(ro)return;const h=S.chapters[b.dataset.h];if(!h)return;const o=clone(h);if(a==='rate'){const v=+b.dataset.v;o.rating=(+o.rating===v)?0:v}else o.fav=!o.fav;put('chapters',o)}
+  else if(a==='cxOpen'){openCodex(b.dataset.e)}
+  else if(a==='cxNew')openCodexForm();
+  else if(a==='cxEdit')openCodexForm(S.codex[b.dataset.e]);
+  else if(a==='cxDel'){if(!arm(b))return;const id=b.dataset.e;closeM();Object.values(S.chapters).forEach(h=>{if((h.codex||[]).includes(id)){const o=clone(h);o.codex=o.codex.filter(x=>x!==id);put('chapters',o)}});del('codex',id)}
+  else if(a==='secAdd'){const box=$('#secs'),n=$('[name="xn_"]'),i=+n.value;const d=document.createElement('div');d.className='secrow';d.innerHTML=`<input type="hidden" name="xid${i}" value=""><div class="two"><div><label>Section heading</label><input name="xh${i}" placeholder="e.g. History"></div><div><label>Revealed from</label>${posField('xa'+i,{book:sp.book,ch:sp.ch})}</div></div><textarea name="xt${i}" rows="4"></textarea>`;box.appendChild(d);n.value=i+1;d.querySelector('input:not([type=hidden])').focus()}
+  else if(a==='artView2'){(b.dataset.k==='codex'?openCodex:openProfile)(b.dataset.c,b.dataset.a)}
+  else if(a==='artMain2'){const col=b.dataset.k==='codex'?'codex':'chars',o0=S[col][b.dataset.c];if(o0){const o=clone(o0);o.art=clone(artsOf(o0));o.mainArt=b.dataset.a;mirrorMain(o);put(col,o);(col==='codex'?openCodex:openProfile)(o.id,o.mainArt)}}
+  else if(a==='lnkAdd'){const x=artDraft.find(q=>q.id===b.dataset.a);if(x){syncArt(true);x.alinks=(x.alinks||[]).concat([{platform:'instagram',handle:''}]);renderArtList();const rows=mb.querySelectorAll(`.lrows[data-a="${CSS.escape(x.id)}"] [data-lh]`);if(rows.length)rows[rows.length-1].focus()}}
+  else if(a==='lnkDel'){const x=artDraft.find(q=>q.id===b.dataset.a);if(x){syncArt(true);x.alinks.splice(+b.dataset.i,1);renderArtList()}}
+  else if(a==='worldGo'){const id=b.dataset.e,o=S.codex[id];closeM();showView('world');if(o&&o.map){wv={x:o.map.x-250,y:o.map.y-190,w:500,h:380};ls.set('rl-wv',wv);renderWorld()}else if(!ro){wPlace=id;renderWorld()}}
+  else if(a==='wPlace'){wPlace=b.dataset.e;renderWorld()}
+  else if(a==='finder')openFinder();
+  else if(a==='pathShow'){const p=window.__lastPath;if(!p)return;closeM();showView('map');pathIds=new Set(p.path);pathEdges=p.edges;sel=null;renderMap();renderInsp();hint('Showing the connection. Press Esc or click empty space to clear.')}
+  else if(a==='play')pbStart();
+  else if(a==='export')openExport();
+  else if(a==='cardExp')openCardExport(b.dataset.k,b.dataset.c);
+  else if(a==='crCopy'){copyText(window.__creditsText||'',b)}
+});
+document.addEventListener('keydown',e=>{if(e.key==='/'&&!/input|textarea|select/i.test(document.activeElement.tagName)&&ov.hidden){e.preventDefault();openSearch()}if(e.key==='Escape'){if(playing){pbStop();return}if(pathIds){pathIds=null;pathEdges=null;hint('');renderMap()}}});
+['#xQ','#xK','#xS'].forEach(s=>$(s).addEventListener('input',renderCodex));
+['#tlC','#tlA','#tlG','#tlL','#tlX'].forEach(s=>$(s).addEventListener('input',renderTimeline));
+['#chF','#chS'].forEach(s=>$(s).addEventListener('input',renderChapters));
+$('#crBox').addEventListener('input',renderCredits);$('#crBox').addEventListener('change',renderCredits);
+$('#crPos').innerHTML=`<span>From</span>${posField('crF',{book:'',ch:''})}<span>to</span>${posField('crT',{book:'',ch:''})}`;
+
 /* ---------- start ---------- */
 function goLive(){live=true;renderAll();if(!hadVp&&view==='map')requestAnimationFrame(()=>{fit();hadVp=true})}
 function setSession(se){session=se||null;setRo(!session);const b=$('#authBtn');if(b)b.textContent=session?'Sign out':'Sign in';if(sb)status(session?'Signed in · changes save to your site':'Viewing · sign in to edit')}
 function openSignIn(){openM(`<form class="f"><h2>Sign in</h2><p class="help">Use the email and password you created in Supabase.</p><label for="se">Email</label><input id="se" name="email" type="email" autocomplete="username" required><label for="spw">Password</label><input id="spw" name="pw" type="password" autocomplete="current-password" required><p class="help" id="serr" role="alert"></p><div class="acts"><button type="button" class="btn" data-act="close">Cancel</button><button class="btn pri">Sign in</button></div></form>`,
   async fd=>{const{error}=await sb.auth.signInWithPassword({email:txt(fd,'email'),password:String(fd.get('pw')||'')});if(error){$('#serr').textContent='That email and password did not work.';return}closeM()})}
-async function loadAll(){const next={chars:{},links:{},chapters:{}};for(let i=0;;i+=1000){const{data,error}=await sb.from('docs').select('col,id,data').range(i,i+999);if(error)throw error;data.forEach(r=>{if(next[r.col]&&r.data&&typeof r.data==='object')next[r.col][r.id]=Object.assign(r.data,{id:r.id})});if(data.length<1000)break}
-  for(const k in flight){const x=k.indexOf('/'),col=k.slice(0,x),id=k.slice(x+1);if(next[col]){if(S[col][id])next[col][id]=S[col][id];else delete next[col][id]}}COLS.forEach(c=>{S[c]=next[c]})}
+async function loadAll(){const next={meta:{}};COLS.forEach(c=>{next[c]={}});for(let i=0;;i+=1000){const{data,error}=await sb.from('docs').select('col,id,data').range(i,i+999);if(error)throw error;data.forEach(r=>{if(next[r.col]&&r.data&&typeof r.data==='object')next[r.col][r.id]=Object.assign(r.data,{id:r.id})});if(data.length<1000)break}
+  for(const k in flight){const x=k.indexOf('/'),col=k.slice(0,x),id=k.slice(x+1);if(next[col]){if(S[col][id])next[col][id]=S[col][id];else delete next[col][id]}}COLS.forEach(c=>{S[c]=next[c]});S.meta=next.meta}
 async function boot(){
-  if(!/^https:\/\//.test(SBURL)||!CFG.supabaseKey||!window.supabase){try{const j=JSON.parse(localStorage.getItem('rl-data')||'null');if(j)COLS.forEach(c=>{S[c]=j[c]||{}})}catch(e){}
-    setRo(false);$('#authBtn').hidden=true;status('Not connected to Supabase yet: saving in this browser only. Fill in config.js to connect.');goLive();return}
+  if(!/^https:\/\//.test(SBURL)||!CFG.supabaseKey||!window.supabase){try{const j=JSON.parse(localStorage.getItem('rl-data')||'null');if(j){COLS.forEach(c=>{S[c]=j[c]||{}});S.meta=j.meta||{}}}catch(e){}
+    setRo(false);await applyUpdates();applyBookmarkDefault();$('#authBtn').hidden=true;status('Not connected to Supabase yet: saving in this browser only. Fill in config.js to connect.');goLive();return}
   sb=window.supabase.createClient(SBURL,CFG.supabaseKey);status('Loading…');
   try{const{data}=await sb.auth.getSession();setSession(data.session)}catch(e){setSession(null)}
   sb.auth.onAuthStateChange((ev,se)=>{setSession(se);renderAll()});
   try{await loadAll()}catch(e){status('Your notes could not be loaded. Check your connection and refresh.')}
-  goLive();setSession(session);
-  document.addEventListener('visibilitychange',async()=>{if(document.visibilityState==='visible'&&ov.hidden&&!Object.keys(flight).length){try{await loadAll();renderAll()}catch(e){}}});
+  applyBookmarkDefault();goLive();setSession(session);await applyUpdates();
+  sb.auth.onAuthStateChange((ev)=>{if(ev==='SIGNED_IN')applyUpdates()});
+  document.addEventListener('visibilitychange',async()=>{if(document.visibilityState==='visible'&&ov.hidden&&!Object.keys(flight).length){try{await loadAll();await applyUpdates();renderAll()}catch(e){}}});
 }
 setRo(true);initSp();renderLegend();showView(view);renderAll();boot();
 }

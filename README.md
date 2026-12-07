@@ -21,6 +21,12 @@ Anyone can view the site. Only you can edit, after signing in.
 3. **GitHub Pages:** in the repository, go to **Settings > Pages**, choose **Deploy from a branch**, select **main** and **/ (root)**, and save. The site appears at `https://<your-username>.github.io/<repository-name>/` within a minute or two.
 4. **Sign in** using the link at the bottom of the site, then **Backup & restore > Restore from a backup file** to bring in your tracker.
 
+## How Claude adds content
+
+When you finish a chapter, Claude adds the notes, characters, connections and encyclopedia entries to `updates.json` in this repository. The next time you open the site signed in, it saves them into your Supabase automatically and shows "Added … from Claude" at the bottom. Each update is applied only once, so later edits you make yourself are never overwritten.
+
 ## Backups
 
-**Backup & restore > Download full backup** saves everything, fan art included, in one file. It's worth doing every so often.
+**Backup & restore > Download full backup** saves everything, fan art included, in one file.
+
+A GitHub Action also backs everything up to `backups/` every Sunday, for free. See `backups/README.md`.

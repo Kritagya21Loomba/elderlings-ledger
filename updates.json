@@ -1,0 +1,3371 @@
+{
+ "updates": [
+  {
+   "id": "2026-12-07-encyclopedia",
+   "note": "Encyclopedia for Farseer and Ship of Magic chapters 1–4, and your bookmark",
+   "ops": [
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-six-duchies",
+     "data": {
+      "name": "The Six Duchies",
+      "kind": "place",
+      "first": {
+       "book": "0",
+       "ch": "1"
+      },
+      "summary": "The kingdom ruled by the Farseer line from Buckkeep. Four duchies face the sea (Bearns, Buck, Rippon and Shoaks) and two lie inland (Farrow and Tilth).",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-six-duchies-s0",
+        "heading": "Coast against inland",
+        "at": {
+         "book": "0",
+         "ch": "19"
+        },
+        "text": "As the raids get worse, the kingdom splits along a fault line: the coastal duchies bleed while the inland duchies, safe from the Red Ships, resent paying for a war that isn't theirs. Regal's support comes mostly from the inland side."
+       },
+       {
+        "id": "x-six-duchies-s1",
+        "heading": "A kingdom divided",
+        "at": {
+         "book": "1",
+         "ch": "25"
+        },
+        "text": "With Verity gone and Shrewd failing, Regal strips Buckkeep and moves the court inland to Tradeford, leaving the coast to defend itself."
+       },
+       {
+        "id": "x-six-duchies-s2",
+        "heading": "After the war",
+        "at": {
+         "book": "2",
+         "ch": "41"
+        },
+        "text": "Once the Red-Ship War ends, Kettricken rules on behalf of her son Dutiful, and the duchies slowly rebuild."
+       }
+      ],
+      "chars": [
+       "f-shrewd",
+       "f-verity",
+       "f-regal",
+       "f-kettricken"
+      ],
+      "related": [
+       "x-buckkeep",
+       "x-red-ship-war",
+       "x-farseers"
+      ],
+      "region": true
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-buckkeep",
+     "data": {
+      "name": "Buckkeep",
+      "kind": "place",
+      "first": {
+       "book": "0",
+       "ch": "1"
+      },
+      "summary": "The Farseer castle on the cliffs above the mouth of the Buck River, and the seat of the Six Duchies' kings.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-buckkeep-s0",
+        "heading": "Hidden ways",
+        "at": {
+         "book": "0",
+         "ch": "4"
+        },
+        "text": "Behind its walls runs a maze of secret passages and spy-holes. Chade lives in a hidden room at the top of one stair, and uses the passages to move about unseen."
+       },
+       {
+        "id": "x-buckkeep-s1",
+        "heading": "Abandoned by the court",
+        "at": {
+         "book": "1",
+         "ch": "25"
+        },
+        "text": "Regal announces that the court will move inland to Tradeford. Over the following months Buckkeep is stripped of its stores and treasures."
+       },
+       {
+        "id": "x-buckkeep-s2",
+        "heading": "The queen returns",
+        "at": {
+         "book": "2",
+         "ch": "40"
+        },
+        "text": "Kettricken arrives back at Buckkeep carried by Verity's dragon, and the castle becomes the heart of the kingdom again."
+       }
+      ],
+      "chars": [
+       "f-shrewd",
+       "f-chade",
+       "f-burrich",
+       "f-fitz"
+      ],
+      "related": [
+       "x-buckkeep-town",
+       "x-six-duchies",
+       "x-farseers"
+      ],
+      "map": {
+       "x": 608,
+       "y": 170
+      }
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-buckkeep-town",
+     "data": {
+      "name": "Buckkeep Town",
+      "kind": "place",
+      "first": {
+       "book": "0",
+       "ch": "2"
+      },
+      "summary": "The busy harbour town below Buckkeep, where Fitz runs wild with the town children as a boy and meets Molly.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-buckkeep-town-s0",
+        "heading": "Molly's town",
+        "at": {
+         "book": "0",
+         "ch": "6"
+        },
+        "text": "Molly's family runs a chandlery here, and her drunken father makes her life hard. Fitz slips down to see her whenever he can."
+       },
+       {
+        "id": "x-buckkeep-town-s1",
+        "heading": "The wolf in the cage",
+        "at": {
+         "book": "1",
+         "ch": "4"
+        },
+        "text": "Fitz buys a half-starved wolf cub from a trader who sells animals for fighting. The cub becomes Nighteyes."
+       }
+      ],
+      "chars": [
+       "f-molly",
+       "f-fitz",
+       "f-nighteyes"
+      ],
+      "related": [
+       "x-buckkeep"
+      ],
+      "map": {
+       "x": 626,
+       "y": 190
+      }
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-forge",
+     "data": {
+      "name": "Forge",
+      "kind": "place",
+      "first": {
+       "book": "0",
+       "ch": "9"
+      },
+      "summary": "A small coastal village. It gives its name to the most frightening thing the Red Ships do.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-forge-s0",
+        "heading": "The first Forging",
+        "at": {
+         "book": "0",
+         "ch": "10"
+        },
+        "text": "Raiders seize Forge's people and demand a ransom. Those returned are alive but emptied of all human feeling, and their families can't reach them. 'Forged' becomes a word everyone fears."
+       },
+       {
+        "id": "x-forge-s1",
+        "heading": "Fitz's test",
+        "at": {
+         "book": "0",
+         "ch": "17"
+        },
+        "text": "Galen leaves Fitz near Forge for his final Skill test. He sees Red-Ship raiders using the ruined village to resupply."
+       },
+       {
+        "id": "x-forge-s2",
+        "heading": "Fitz's home",
+        "at": {
+         "book": "2",
+         "ch": "41"
+        },
+        "text": "Years after the war, old Fitz settles quietly near Forge."
+       }
+      ],
+      "chars": [
+       "f-fitz",
+       "f-chade"
+      ],
+      "related": [
+       "x-forging",
+       "x-red-ship-war"
+      ],
+      "map": {
+       "x": 648,
+       "y": 122
+      }
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-rippon",
+     "data": {
+      "name": "Rippon",
+      "kind": "place",
+      "first": {
+       "book": "0",
+       "ch": "7"
+      },
+      "summary": "One of the coastal duchies. Its lord, Kelvar, has let his watchtowers fall into neglect.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-rippon-s0",
+        "heading": "Fitz's first assignment",
+        "at": {
+         "book": "0",
+         "ch": "8"
+        },
+        "text": "Fitz travels to Rippon in Verity's party, secretly charged with killing Kelvar if he proves disloyal. He wins over Kelvar's young wife, Lady Grace, instead, and the towers are manned again."
+       }
+      ],
+      "chars": [
+       "f-kelvar",
+       "f-grace"
+      ],
+      "related": [
+       "x-six-duchies"
+      ],
+      "map": {
+       "x": 604,
+       "y": 258
+      }
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-bearns",
+     "data": {
+      "name": "Bearns",
+      "kind": "place",
+      "first": {
+       "book": "1",
+       "ch": "5"
+      },
+      "summary": "The northernmost coastal duchy, ruled by the hard-bitten Duke Brawndy.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-bearns-s0",
+        "heading": "Insulted and abandoned",
+        "at": {
+         "book": "1",
+         "ch": "20"
+        },
+        "text": "When Brawndy comes to Buckkeep asking for help against the Raiders, Regal slights him on purpose, and the crown gives him nothing."
+       },
+       {
+        "id": "x-bearns-s1",
+        "heading": "The fall of Bearns",
+        "at": {
+         "book": "2",
+         "ch": "8"
+        },
+        "text": "Fitz dreams of Bearns falling to the Red Ships, and of Brawndy's daughters Faith and Celerity fighting on to the end."
+       }
+      ],
+      "chars": [
+       "f-brawndy",
+       "f-celerity",
+       "f-faith"
+      ],
+      "related": [
+       "x-red-ship-war"
+      ],
+      "map": {
+       "x": 612,
+       "y": 62
+      }
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-tradeford",
+     "data": {
+      "name": "Tradeford",
+      "kind": "place",
+      "first": {
+       "book": "1",
+       "ch": "25"
+      },
+      "summary": "An inland river town on the Buck River, far from the raided coast.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-tradeford-s0",
+        "heading": "Regal's court",
+        "at": {
+         "book": "1",
+         "ch": "25"
+        },
+        "text": "Regal moves the royal court here, out of reach of the Red Ships."
+       },
+       {
+        "id": "x-tradeford-s1",
+        "heading": "The King's Circle",
+        "at": {
+         "book": "2",
+         "ch": "8"
+        },
+        "text": "When Fitz arrives, Regal has built a grand palace and a 'King's Circle' where the accused fight beasts or each other as the king's justice."
+       },
+       {
+        "id": "x-tradeford-s2",
+        "heading": "After Regal",
+        "at": {
+         "book": "2",
+         "ch": "41"
+        },
+        "text": "Patience ends up running Tradeford, and it becomes a thriving farming centre."
+       }
+      ],
+      "chars": [
+       "f-regal",
+       "f-patience"
+      ],
+      "related": [
+       "x-six-duchies"
+      ],
+      "map": {
+       "x": 500,
+       "y": 205
+      }
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-moonseye",
+     "data": {
+      "name": "Moonseye",
+      "kind": "place",
+      "first": {
+       "book": "0",
+       "ch": "1"
+      },
+      "summary": "A garrison town near the Mountain Kingdom border. Fitz's story begins here.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-moonseye-s0",
+        "heading": "Where it began",
+        "at": {
+         "book": "0",
+         "ch": "1"
+        },
+        "text": "Fitz's maternal grandfather hands him over to the soldiers at Moonseye, saying he is Prince Chivalry's son."
+       },
+       {
+        "id": "x-moonseye-s1",
+        "heading": "Prisoner",
+        "at": {
+         "book": "2",
+         "ch": "18"
+        },
+        "text": "Years later, Fitz is held in a guarded cell at Moonseye before escaping as fires spread through the town."
+       }
+      ],
+      "chars": [
+       "f-fitz",
+       "f-verity"
+      ],
+      "related": [
+       "x-mountain-kingdom"
+      ],
+      "map": {
+       "x": 392,
+       "y": 252
+      }
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-mountain-kingdom",
+     "data": {
+      "name": "The Mountain Kingdom",
+      "kind": "place",
+      "first": {
+       "book": "0",
+       "ch": "18"
+      },
+      "summary": "The mountain realm west of the Six Duchies, ruled from Jhaampe. Kettricken's homeland.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-mountain-kingdom-s0",
+        "heading": "Ruled by a Sacrifice",
+        "at": {
+         "book": "0",
+         "ch": "20"
+        },
+        "text": "Its rulers think of themselves as servants of their people rather than masters. The royal family wait on their own guests, which startles the Six Duchies party."
+       },
+       {
+        "id": "x-mountain-kingdom-s1",
+        "heading": "Refuge",
+        "at": {
+         "book": "2",
+         "ch": "20"
+        },
+        "text": "Kettricken flees back here after Shrewd's death, and Fitz arrives half-dead with an arrowhead in his back."
+       }
+      ],
+      "chars": [
+       "f-eyod",
+       "f-kettricken",
+       "f-rurisk",
+       "f-jonqui"
+      ],
+      "related": [
+       "x-jhaampe",
+       "x-mountain-folk"
+      ],
+      "region": true
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-jhaampe",
+     "data": {
+      "name": "Jhaampe",
+      "kind": "place",
+      "first": {
+       "book": "0",
+       "ch": "19"
+      },
+      "summary": "The capital of the Mountain Kingdom, built to sit lightly among the forest rather than dominate it.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-jhaampe-s0",
+        "heading": "A wedding and a poisoning",
+        "at": {
+         "book": "0",
+         "ch": "20"
+        },
+        "text": "Fitz is poisoned here soon after arriving, by Kettricken herself, who takes him for an assassin."
+       },
+       {
+        "id": "x-jhaampe-s1",
+        "heading": "Rurisk's death",
+        "at": {
+         "book": "0",
+         "ch": "22"
+        },
+        "text": "Regal's plot kills Prince Rurisk and nearly kills Fitz. Verity's Skill and Burrich's loyalty save him."
+       }
+      ],
+      "chars": [
+       "f-kettricken",
+       "f-rurisk",
+       "f-eyod",
+       "f-jonqui",
+       "f-regal"
+      ],
+      "related": [
+       "x-mountain-kingdom"
+      ],
+      "map": {
+       "x": 292,
+       "y": 242
+      }
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-blue-lake",
+     "data": {
+      "name": "Blue Lake",
+      "kind": "place",
+      "first": {
+       "book": "1",
+       "ch": "22"
+      },
+      "summary": "A large inland lake on the road west toward the mountains.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-blue-lake-s0",
+        "heading": "Ambush",
+        "at": {
+         "book": "1",
+         "ch": "22"
+        },
+        "text": "Verity's party is attacked near Blue Lake by suspiciously well-armed 'bandits', and Burrich comes home wounded."
+       },
+       {
+        "id": "x-blue-lake-s1",
+        "heading": "Crossing",
+        "at": {
+         "book": "2",
+         "ch": "13"
+        },
+        "text": "Fitz reaches the lake town hoping for passage, and learns Regal is personally hunting him."
+       }
+      ],
+      "chars": [
+       "f-verity",
+       "f-burrich",
+       "f-fitz"
+      ],
+      "related": [],
+      "map": {
+       "x": 424,
+       "y": 266
+      }
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-neatbay",
+     "data": {
+      "name": "Neatbay",
+      "kind": "place",
+      "first": {
+       "book": "1",
+       "ch": "24"
+      },
+      "summary": "A coastal town under siege by Raiders.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-neatbay-s0",
+        "heading": "The battle",
+        "at": {
+         "book": "1",
+         "ch": "24"
+        },
+        "text": "Fitz and Burrich ride to Neatbay's defence. Fitz fights in a berserk rage and only comes back to himself afterwards."
+       }
+      ],
+      "chars": [
+       "f-fitz",
+       "f-burrich",
+       "f-grace"
+      ],
+      "related": [
+       "x-red-ship-war"
+      ],
+      "map": {
+       "x": 632,
+       "y": 232
+      }
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-siltbay",
+     "data": {
+      "name": "Siltbay",
+      "kind": "place",
+      "first": {
+       "book": "1",
+       "ch": "1"
+      },
+      "summary": "A coastal town raided by the Red Ships.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-siltbay-s0",
+        "heading": "Seen through Shrewd's eyes",
+        "at": {
+         "book": "1",
+         "ch": "1"
+        },
+        "text": "Fitz, far away in the mountains, finds himself inside King Shrewd's mind as news of the attack on Siltbay arrives."
+       }
+      ],
+      "chars": [
+       "f-shrewd",
+       "f-fitz"
+      ],
+      "related": [
+       "x-red-ship-war",
+       "x-skill"
+      ],
+      "map": {
+       "x": 642,
+       "y": 206
+      }
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-witness-stones",
+     "data": {
+      "name": "The Witness Stones",
+      "kind": "place",
+      "first": {
+       "book": "0",
+       "ch": "14"
+      },
+      "summary": "Standing stones near Buckkeep where a quarrel can be settled by combat, and the outcome is held to be just.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-witness-stones-s0",
+        "heading": "Burrich and Galen",
+        "at": {
+         "book": "0",
+         "ch": "15"
+        },
+        "text": "After Galen beats Fitz half to death, Burrich challenges him at the Witness Stones and wins, forcing Galen to take Fitz back into his lessons."
+       }
+      ],
+      "chars": [
+       "f-burrich",
+       "f-galen"
+      ],
+      "related": [],
+      "map": {
+       "x": 586,
+       "y": 150
+      }
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-elderling-city",
+     "data": {
+      "name": "The Elderling city",
+      "kind": "place",
+      "first": {
+       "book": "2",
+       "ch": "27"
+      },
+      "summary": "An ancient, empty city beyond the mountains, reached by a road soaked in Skill.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-elderling-city-s0",
+        "heading": "Echoes",
+        "at": {
+         "book": "2",
+         "ch": "27"
+        },
+        "text": "Its stones hold memories of the people who once lived there. Walking its streets drags Fitz into visions, and he finds a map Verity must have followed."
+       }
+      ],
+      "chars": [
+       "f-fitz",
+       "f-verity"
+      ],
+      "related": [
+       "x-skill-road",
+       "x-elderlings",
+       "x-skill-pillars"
+      ],
+      "map": {
+       "x": 112,
+       "y": 146
+      }
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-skill-road",
+     "data": {
+      "name": "The Skill road",
+      "kind": "place",
+      "first": {
+       "book": "2",
+       "ch": "24"
+      },
+      "summary": "An old road through the mountains, built by Elderlings and so steeped in Skill that a Skilled traveller can lose himself walking it.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-skill-road-s0",
+        "heading": "Losing the way",
+        "at": {
+         "book": "2",
+         "ch": "24"
+        },
+        "text": "Fitz drifts on the road for hours and sees visions. Kettle keeps pace with him and won't camp on it."
+       },
+       {
+        "id": "x-skill-road-s1",
+        "heading": "Anchors",
+        "at": {
+         "book": "2",
+         "ch": "26"
+        },
+        "text": "Nighteyes and the others have to keep pulling Fitz back to himself as the land forces them onto the road."
+       }
+      ],
+      "chars": [
+       "f-fitz",
+       "f-kettle",
+       "f-nighteyes"
+      ],
+      "related": [
+       "x-elderling-city",
+       "x-skill"
+      ],
+      "map": {
+       "x": 226,
+       "y": 152
+      }
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-stone-garden",
+     "data": {
+      "name": "The stone garden",
+      "kind": "place",
+      "first": {
+       "book": "2",
+       "ch": "30"
+      },
+      "summary": "A place in the mountains full of carved stone dragons, so lifelike that Fitz senses something alive in them.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-stone-garden-s0",
+        "heading": "Waking the dragons",
+        "at": {
+         "book": "2",
+         "ch": "39"
+        },
+        "text": "Blood and the Wit wake the stone dragons, and they rise to fly east against the Red Ships."
+       }
+      ],
+      "chars": [
+       "f-fitz",
+       "f-nighteyes",
+       "f-fool"
+      ],
+      "related": [
+       "x-dragons",
+       "x-skill-pillars"
+      ],
+      "map": {
+       "x": 160,
+       "y": 104
+      }
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-quarry",
+     "data": {
+      "name": "The dragon quarry",
+      "kind": "place",
+      "first": {
+       "book": "2",
+       "ch": "33"
+      },
+      "summary": "The quarry where the party finally finds Verity, carving a dragon out of black stone.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-quarry-s0",
+        "heading": "Verity's dragon",
+        "at": {
+         "book": "2",
+         "ch": "33"
+        },
+        "text": "Verity has been working himself to the bone, carving and pouring his memories into the stone. Kettle helps him finish it."
+       }
+      ],
+      "chars": [
+       "f-verity",
+       "f-kettle",
+       "f-kettricken",
+       "f-girldragon"
+      ],
+      "related": [
+       "x-dragons",
+       "x-verity-quest"
+      ],
+      "map": {
+       "x": 126,
+       "y": 200
+      }
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-out-islands",
+     "data": {
+      "name": "The Out Islands",
+      "kind": "place",
+      "first": {
+       "book": "0",
+       "ch": "7"
+      },
+      "summary": "A cold chain of islands across the sea from the Six Duchies, home of the Outislanders and the Red-Ship Raiders.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-out-islands-s0",
+        "heading": "Old enemies",
+        "at": {
+         "book": "2",
+         "ch": "36"
+        },
+        "text": "The two peoples have a long history of raiding and trading. The present war is led by Kebal Rawbread."
+       }
+      ],
+      "chars": [
+       "f-rawbread"
+      ],
+      "related": [
+       "x-outislanders",
+       "x-red-ship-war"
+      ],
+      "region": true
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-chalced",
+     "data": {
+      "name": "Chalced",
+      "kind": "place",
+      "first": {
+       "book": "2",
+       "ch": "1"
+      },
+      "summary": "A slave-holding land to the south of the Six Duchies.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-chalced-s0",
+        "heading": "Slavery",
+        "at": {
+         "book": "2",
+         "ch": "1"
+        },
+        "text": "Chalced is known for its slave trade, and Burrich's trick to get Fitz out of the dungeons leans on that grim reputation."
+       }
+      ],
+      "chars": [],
+      "related": [],
+      "region": true
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-bingtown",
+     "data": {
+      "name": "Bingtown",
+      "kind": "place",
+      "first": {
+       "book": "3",
+       "ch": "2"
+      },
+      "summary": "A trading city of old merchant families, the Bingtown Traders, and home port of the liveships.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-bingtown-s0",
+        "heading": "Changing times",
+        "at": {
+         "book": "3",
+         "ch": "3"
+        },
+        "text": "Ronica sees Bingtown changing for the worse: women pushed out of running family estates, newcomers buying in, and a growing trade in slaves. Many blame the Satrap who rules over Bingtown."
+       }
+      ],
+      "chars": [
+       "ronica",
+       "davad",
+       "mingsley",
+       "althea"
+      ],
+      "related": [
+       "x-bingtown-traders",
+       "x-liveships",
+       "x-newcomers"
+      ],
+      "map": {
+       "x": 512,
+       "y": 478
+      }
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-divvytown",
+     "data": {
+      "name": "Divvytown",
+      "kind": "place",
+      "first": {
+       "book": "3",
+       "ch": "4"
+      },
+      "summary": "A ramshackle pirate settlement in the Pirate Isles, with docks, brothels and a tattoo artist.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-divvytown-s0",
+        "heading": "Pirate custom",
+        "at": {
+         "book": "3",
+         "ch": "4"
+        },
+        "text": "Captains here offer to buy their crew's shares of the plunder. Some sailors accept and some don't, and everyone treats that as how things are done."
+       }
+      ],
+      "chars": [
+       "kennit",
+       "sorcor",
+       "etta",
+       "ivro"
+      ],
+      "related": [
+       "x-pirate-isles"
+      ],
+      "map": {
+       "x": 634,
+       "y": 592
+      }
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-others-island",
+     "data": {
+      "name": "Others' Island",
+      "kind": "place",
+      "first": {
+       "book": "3",
+       "ch": "1"
+      },
+      "summary": "A strange island where odd treasures wash up on the beach and the Others give prophecies, at a price.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-others-island-s0",
+        "heading": "Kennit's visit",
+        "at": {
+         "book": "3",
+         "ch": "1"
+        },
+        "text": "Kennit and Gankis go ashore. Kennit outwits an Other who tries to bewitch him, gets his answer, and leaves in a hurry when his charm warns him."
+       }
+      ],
+      "chars": [
+       "kennit",
+       "gankis",
+       "others",
+       "charm"
+      ],
+      "related": [
+       "x-the-others",
+       "x-pirate-isles"
+      ],
+      "map": {
+       "x": 716,
+       "y": 664
+      }
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-pirate-isles",
+     "data": {
+      "name": "The Pirate Isles",
+      "kind": "place",
+      "first": {
+       "book": "3",
+       "ch": "1"
+      },
+      "summary": "A scatter of islands to the south where pirates live outside any king's law.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-pirate-isles-s0",
+        "heading": "Kennit's ambition",
+        "at": {
+         "book": "3",
+         "ch": "4"
+        },
+        "text": "Kennit wants to rule them. His first mate Sorcor thinks the pirates only want to be free."
+       }
+      ],
+      "chars": [
+       "kennit",
+       "sorcor"
+      ],
+      "related": [
+       "x-divvytown",
+       "x-others-island"
+      ],
+      "region": true
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-farseers",
+     "data": {
+      "name": "The Farseers",
+      "kind": "people",
+      "first": {
+       "book": "0",
+       "ch": "1"
+      },
+      "summary": "The royal line of the Six Duchies. Royal children are named for a virtue the family hopes they'll grow into.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-farseers-s0",
+        "heading": "Names and bastards",
+        "at": {
+         "book": "0",
+         "ch": "1"
+        },
+        "text": "A bastard gets the plain name 'Fitz', marking his birth. Fitz's clothes carry the Farseer buck crossed with a red bar for the same reason."
+       },
+       {
+        "id": "x-farseers-s1",
+        "heading": "The Skill",
+        "at": {
+         "book": "0",
+         "ch": "12"
+        },
+        "text": "The Skill runs strongly in the Farseer blood, and it has long been taught to royal children and a few chosen others."
+       },
+       {
+        "id": "x-farseers-s2",
+        "heading": "The heir",
+        "at": {
+         "book": "2",
+         "ch": "41"
+        },
+        "text": "Kettricken's son Dutiful carries the line forward."
+       }
+      ],
+      "chars": [
+       "f-shrewd",
+       "f-chivalry",
+       "f-verity",
+       "f-regal",
+       "f-fitz",
+       "f-chade",
+       "f-dutiful"
+      ],
+      "related": [
+       "x-skill",
+       "x-buckkeep",
+       "x-king-in-waiting"
+      ]
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-outislanders",
+     "data": {
+      "name": "Outislanders and the Red Ships",
+      "kind": "people",
+      "first": {
+       "book": "0",
+       "ch": "7"
+      },
+      "summary": "The raiders from the Out Islands who strike the Six Duchies' coast in red-hulled ships.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-outislanders-s0",
+        "heading": "Terror, not plunder",
+        "at": {
+         "book": "1",
+         "ch": "20"
+        },
+        "text": "Chade notes that the Red Ships seem to want terror more than loot."
+       },
+       {
+        "id": "x-outislanders-s1",
+        "heading": "Their leader",
+        "at": {
+         "book": "2",
+         "ch": "36"
+        },
+        "text": "The war is led by Kebal Rawbread."
+       }
+      ],
+      "chars": [
+       "f-rawbread"
+      ],
+      "related": [
+       "x-red-ship-war",
+       "x-forging",
+       "x-out-islands"
+      ]
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-mountain-folk",
+     "data": {
+      "name": "Mountain folk and the Sacrifice",
+      "kind": "people",
+      "first": {
+       "book": "0",
+       "ch": "20"
+      },
+      "summary": "The people of the Mountain Kingdom, whose ruler is called the Sacrifice and lives to serve them.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-mountain-folk-s0",
+        "heading": "Kettricken's upbringing",
+        "at": {
+         "book": "0",
+         "ch": "23"
+        },
+        "text": "Kettricken was raised to serve rather than be served, which makes her an unusual and unsettling queen at Buckkeep."
+       }
+      ],
+      "chars": [
+       "f-eyod",
+       "f-kettricken",
+       "f-rurisk",
+       "f-jonqui"
+      ],
+      "related": [
+       "x-mountain-kingdom"
+      ]
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-old-blood",
+     "data": {
+      "name": "The Old Blood",
+      "kind": "people",
+      "first": {
+       "book": "2",
+       "ch": "6"
+      },
+      "summary": "What Witted people call themselves: families who live openly bonded with animals, in hiding from those who hang them for it.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-old-blood-s0",
+        "heading": "Hunted",
+        "at": {
+         "book": "2",
+         "ch": "7"
+        },
+        "text": "Regal begins hunting the Old Blood, and they warn Fitz through a hawk."
+       },
+       {
+        "id": "x-old-blood-s1",
+        "heading": "Their ways",
+        "at": {
+         "book": "2",
+         "ch": "6"
+        },
+        "text": "Black Rolf teaches Fitz that the Wit has customs and dangers, and that bonding so young, as Fitz did, is risky."
+       }
+      ],
+      "chars": [
+       "f-rolf",
+       "f-holly",
+       "f-hilda",
+       "f-sleet",
+       "f-fitz"
+      ],
+      "related": [
+       "x-wit"
+      ]
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-bingtown-traders",
+     "data": {
+      "name": "The Bingtown Traders",
+      "kind": "people",
+      "first": {
+       "book": "3",
+       "ch": "2"
+      },
+      "summary": "The old merchant families of Bingtown. The oldest and richest own liveships.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-bingtown-traders-s0",
+        "heading": "Old families",
+        "at": {
+         "book": "3",
+         "ch": "2"
+        },
+        "text": "A Trader family's liveship is its pride and its fortune. Brashen comes from a leading Trader family that disowned him."
+       },
+       {
+        "id": "x-bingtown-traders-s1",
+        "heading": "Under pressure",
+        "at": {
+         "book": "3",
+         "ch": "3"
+        },
+        "text": "Ronica clings to the old Trader traditions while Davad argues that those ways are finished."
+       }
+      ],
+      "chars": [
+       "ephron",
+       "ronica",
+       "althea",
+       "keffria",
+       "davad",
+       "brashen"
+      ],
+      "related": [
+       "x-bingtown",
+       "x-liveships",
+       "x-newcomers"
+      ]
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-newcomers",
+     "data": {
+      "name": "Newcomers",
+      "kind": "people",
+      "first": {
+       "book": "3",
+       "ch": "2"
+      },
+      "summary": "Outsiders settling in Bingtown and buying their way in. Mingsley is one of them.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-newcomers-s0",
+        "heading": "Blamed on the Satrap",
+        "at": {
+         "book": "3",
+         "ch": "3"
+        },
+        "text": "Bingtown's old families, like Ronica and Davad, blame the Satrap for the changes the newcomers are bringing."
+       }
+      ],
+      "chars": [
+       "mingsley"
+      ],
+      "related": [
+       "x-bingtown",
+       "x-bingtown-traders"
+      ]
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-the-others",
+     "data": {
+      "name": "The Others",
+      "kind": "creature",
+      "first": {
+       "book": "3",
+       "ch": "1"
+      },
+      "summary": "Strange beings who give their island its name. They trade prophecies, and try to bewitch whoever comes to them.",
+      "aka": "",
+      "sections": [],
+      "chars": [
+       "others",
+       "kennit"
+      ],
+      "related": [
+       "x-others-island"
+      ]
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-skill",
+     "data": {
+      "name": "The Skill",
+      "kind": "magic",
+      "first": {
+       "book": "0",
+       "ch": "12"
+      },
+      "summary": "The Farseers' mind magic, used to reach and influence other minds at a distance. Using it brings a dangerous pleasure that can swallow the user.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-skill-s0",
+        "heading": "Galen's lessons",
+        "at": {
+         "book": "0",
+         "ch": "14"
+        },
+        "text": "Galen teaches the Skill through cruelty and humiliation, and seems determined that Fitz will fail."
+       },
+       {
+        "id": "x-skill-s1",
+        "heading": "Verity's war",
+        "at": {
+         "book": "0",
+         "ch": "18"
+        },
+        "text": "Verity uses the Skill to cloud the Red Ships' minds and turn them from the coast. It is wearing him out, and Fitz lends him strength."
+       },
+       {
+        "id": "x-skill-s2",
+        "heading": "The Skill-link",
+        "at": {
+         "book": "0",
+         "ch": "23"
+        },
+        "text": "Fitz and Verity become bound through the Skill. Verity can see through Fitz's eyes and, in a crisis, act through him."
+       },
+       {
+        "id": "x-skill-s3",
+        "heading": "Drained",
+        "at": {
+         "book": "1",
+         "ch": "29"
+        },
+        "text": "Serene and Justin secretly drain Shrewd's strength through the Skill until it kills him."
+       },
+       {
+        "id": "x-skill-s4",
+        "heading": "The river",
+        "at": {
+         "book": "2",
+         "ch": "22"
+        },
+        "text": "Fitz glimpses what Verity has found: a vast river of raw Skill that can drown anyone who touches it unprepared."
+       },
+       {
+        "id": "x-skill-s5",
+        "heading": "Stone and memory",
+        "at": {
+         "book": "2",
+         "ch": "37"
+        },
+        "text": "Dragons are carved and then fed with memories and feeling through the Skill."
+       }
+      ],
+      "chars": [
+       "f-verity",
+       "f-galen",
+       "f-fitz",
+       "f-shrewd",
+       "f-will",
+       "f-kettle"
+      ],
+      "related": [
+       "x-coteries",
+       "x-elfbark",
+       "x-skill-pillars",
+       "x-farseers"
+      ]
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-wit",
+     "data": {
+      "name": "The Wit",
+      "kind": "magic",
+      "first": {
+       "book": "0",
+       "ch": "2"
+      },
+      "summary": "The ability to bond with an animal and share its senses and feelings. Most people in the Six Duchies despise it and kill the Witted.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-wit-s0",
+        "heading": "Burrich's horror",
+        "at": {
+         "book": "0",
+         "ch": "2"
+        },
+        "text": "When Burrich realises Fitz has been sharing a puppy's mind, he is horrified and takes the puppy away."
+       },
+       {
+        "id": "x-wit-s1",
+        "heading": "Smithy",
+        "at": {
+         "book": "0",
+         "ch": "17"
+        },
+        "text": "Fitz feels his dog Smithy die through their bond."
+       },
+       {
+        "id": "x-wit-s2",
+        "heading": "Brothers",
+        "at": {
+         "book": "1",
+         "ch": "11"
+        },
+        "text": "Fitz and the wolf Nighteyes bond fully. The Wit lets them hunt and fight as one."
+       },
+       {
+        "id": "x-wit-s3",
+        "heading": "Escape into the wolf",
+        "at": {
+         "book": "1",
+         "ch": "32"
+        },
+        "text": "As his body dies in Regal's dungeon, Fitz lets his mind pass into Nighteyes and lives as a wolf."
+       },
+       {
+        "id": "x-wit-s4",
+        "heading": "Waking dragons",
+        "at": {
+         "book": "2",
+         "ch": "39"
+        },
+        "text": "Blood and the Wit turn out to be what wakes the stone dragons."
+       }
+      ],
+      "chars": [
+       "f-fitz",
+       "f-burrich",
+       "f-nighteyes",
+       "f-rolf",
+       "f-nosy",
+       "f-smithy"
+      ],
+      "related": [
+       "x-old-blood"
+      ]
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-forging",
+     "data": {
+      "name": "Forging",
+      "kind": "magic",
+      "first": {
+       "book": "0",
+       "ch": "10"
+      },
+      "summary": "What the Red Ships do to their captives: they return them alive but stripped of feeling, conscience and family bonds.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-forging-s0",
+        "heading": "Empty to the Wit",
+        "at": {
+         "book": "0",
+         "ch": "10"
+        },
+        "text": "Fitz can't sense the Forged with his Wit at all, as if they were no longer quite alive."
+       },
+       {
+        "id": "x-forging-s1",
+        "heading": "Drifting to Buckkeep",
+        "at": {
+         "book": "1",
+         "ch": "6"
+        },
+        "text": "Forged Ones begin gathering around Buckkeep, and Verity asks Fitz to quietly kill them."
+       },
+       {
+        "id": "x-forging-s2",
+        "heading": "Desperate measures",
+        "at": {
+         "book": "0",
+         "ch": "19"
+        },
+        "text": "Some coastal people start carrying poison so they can't be taken and Forged."
+       }
+      ],
+      "chars": [
+       "f-fitz",
+       "f-chade",
+       "f-verity"
+      ],
+      "related": [
+       "x-forge",
+       "x-red-ship-war",
+       "x-outislanders"
+      ]
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-coteries",
+     "data": {
+      "name": "Coteries",
+      "kind": "magic",
+      "first": {
+       "book": "0",
+       "ch": "16"
+      },
+      "summary": "Small groups of Skill-users trained to work together, and to lend their strength to a king.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-coteries-s0",
+        "heading": "Galen's coterie",
+        "at": {
+         "book": "0",
+         "ch": "16"
+        },
+        "text": "Galen's surviving students form a coterie loyal to him, and through him to Regal."
+       },
+       {
+        "id": "x-coteries-s1",
+        "heading": "An older coterie",
+        "at": {
+         "book": "2",
+         "ch": "35"
+        },
+        "text": "Kettle reveals she belonged to a coterie long ago, and was punished for killing one of its members through the Skill."
+       },
+       {
+        "id": "x-coteries-s2",
+        "heading": "Dragon-making",
+        "at": {
+         "book": "2",
+         "ch": "35"
+        },
+        "text": "Coteries of old carved dragons together and poured themselves into the stone."
+       }
+      ],
+      "chars": [
+       "f-galen",
+       "f-serene",
+       "f-justin",
+       "f-will",
+       "f-carrod",
+       "f-burl",
+       "f-august",
+       "f-kettle"
+      ],
+      "related": [
+       "x-skill"
+      ]
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-skill-pillars",
+     "data": {
+      "name": "Skill pillars",
+      "kind": "magic",
+      "first": {
+       "book": "2",
+       "ch": "27"
+      },
+      "summary": "Carved standing stones that move a Skill-user from one place to another in a single step.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-skill-pillars-s0",
+        "heading": "Through the stone",
+        "at": {
+         "book": "2",
+         "ch": "36"
+        },
+        "text": "Verity sends Fitz through a pillar to the garden of stone dragons."
+       },
+       {
+        "id": "x-skill-pillars-s1",
+        "heading": "Dragged through",
+        "at": {
+         "book": "2",
+         "ch": "39"
+        },
+        "text": "Will flees through a pillar and drags Fitz and Nighteyes after him."
+       }
+      ],
+      "chars": [
+       "f-fitz",
+       "f-verity",
+       "f-will"
+      ],
+      "related": [
+       "x-skill",
+       "x-elderling-city"
+      ]
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-wizardwood",
+     "data": {
+      "name": "Wizardwood",
+      "kind": "magic",
+      "first": {
+       "book": "3",
+       "ch": "1"
+      },
+      "summary": "A rare wood with some kind of life of its own. Liveships are built from it, and so is Kennit's talking charm.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-wizardwood-s0",
+        "heading": "A charm that speaks",
+        "at": {
+         "book": "3",
+         "ch": "1"
+        },
+        "text": "Kennit's wrist charm, carved in his own likeness, talks to him and warns him off Others' Island."
+       },
+       {
+        "id": "x-wizardwood-s1",
+        "heading": "Ships that wake",
+        "at": {
+         "book": "3",
+         "ch": "2"
+        },
+        "text": "A ship built of wizardwood eventually quickens and comes alive."
+       }
+      ],
+      "chars": [
+       "charm",
+       "kennit",
+       "vivacia",
+       "paragon"
+      ],
+      "related": [
+       "x-liveships"
+      ]
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-liveships",
+     "data": {
+      "name": "Liveships",
+      "kind": "ship",
+      "first": {
+       "book": "3",
+       "ch": "2"
+      },
+      "summary": "Trading ships built of wizardwood that come alive once three generations of their family have died aboard. The figurehead wakes and can speak.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-liveships-s0",
+        "heading": "The Vivacia",
+        "at": {
+         "book": "3",
+         "ch": "2"
+        },
+        "text": "The Vestrit family's liveship is close to waking: Ephron would be the third generation."
+       },
+       {
+        "id": "x-liveships-s1",
+        "heading": "The mad ship",
+        "at": {
+         "book": "3",
+         "ch": "2"
+        },
+        "text": "Paragon is a liveship that went wrong: blinded, beached and blamed for the deaths of his crews."
+       }
+      ],
+      "chars": [
+       "vivacia",
+       "paragon",
+       "ephron",
+       "althea"
+      ],
+      "related": [
+       "x-wizardwood",
+       "x-bingtown-traders"
+      ]
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-marietta",
+     "data": {
+      "name": "The Marietta",
+      "kind": "ship",
+      "first": {
+       "book": "3",
+       "ch": "1"
+      },
+      "summary": "Kennit's pirate ship. Sorcor is her first mate.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-marietta-s0",
+        "heading": "Into Divvytown",
+        "at": {
+         "book": "3",
+         "ch": "4"
+        },
+        "text": "Kennit brings the Marietta into Divvytown and sells off most of her plunder."
+       }
+      ],
+      "chars": [
+       "kennit",
+       "sorcor",
+       "gankis"
+      ],
+      "related": [
+       "x-divvytown"
+      ]
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-elfbark",
+     "data": {
+      "name": "Elfbark",
+      "kind": "object",
+      "first": {
+       "book": "2",
+       "ch": "5"
+      },
+      "summary": "A bitter bark brewed into a tea. It eases Skill pain and exhaustion, but dulls the Skill, and in Chalced it's used to keep slaves docile.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-elfbark-s0",
+        "heading": "Giving it up",
+        "at": {
+         "book": "2",
+         "ch": "31"
+        },
+        "text": "Kettle discovers how long Fitz and Verity have been using it. Fitz stops, and suffers for it."
+       }
+      ],
+      "chars": [
+       "f-fitz",
+       "f-verity",
+       "f-kettle"
+      ],
+      "related": [
+       "x-skill",
+       "x-chalced"
+      ]
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-carris-seed",
+     "data": {
+      "name": "Carris seed",
+      "kind": "object",
+      "first": {
+       "book": "0",
+       "ch": "10"
+      },
+      "summary": "A dangerous stimulant that gives great energy, followed by a crash.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-carris-seed-s0",
+        "heading": "Chade's habit",
+        "at": {
+         "book": "0",
+         "ch": "10"
+        },
+        "text": "Chade rides through the night on carris seed, and Fitz scolds him for it."
+       }
+      ],
+      "chars": [
+       "f-chade",
+       "f-fitz"
+      ],
+      "related": []
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-earring",
+     "data": {
+      "name": "Chivalry's earring",
+      "kind": "object",
+      "first": {
+       "book": "0",
+       "ch": "19"
+      },
+      "summary": "An earring Patience puts in Fitz's ear before he leaves for the mountains, reminding him who his father was.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-earring-s0",
+        "heading": "Burrich's",
+        "at": {
+         "book": "0",
+         "ch": "23"
+        },
+        "text": "Burrich recognises the earring and is badly shaken by it."
+       },
+       {
+        "id": "x-earring-s1",
+        "heading": "Its history",
+        "at": {
+         "book": "2",
+         "ch": "4"
+        },
+        "text": "The earring had belonged to Burrich before Chivalry; Fitz keeps it even after losing nearly everything else."
+       },
+       {
+        "id": "x-earring-s2",
+        "heading": "Not for sale",
+        "at": {
+         "book": "2",
+         "ch": "10"
+        },
+        "text": "Someone offers Fitz gold for the earring and its story. He refuses."
+       }
+      ],
+      "chars": [
+       "f-patience",
+       "f-fitz",
+       "f-burrich",
+       "f-chivalry"
+      ],
+      "related": []
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-shrewds-pin",
+     "data": {
+      "name": "Shrewd's silver pin",
+      "kind": "object",
+      "first": {
+       "book": "0",
+       "ch": "3"
+      },
+      "summary": "The pin King Shrewd gives Fitz when Fitz swears himself to the king's service.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-shrewds-pin-s0",
+        "heading": "Lost",
+        "at": {
+         "book": "2",
+         "ch": "4"
+        },
+        "text": "Fitz realises he lost the pin to a Forged One he killed on the river road."
+       }
+      ],
+      "chars": [
+       "f-shrewd",
+       "f-fitz"
+      ],
+      "related": []
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-sea-serpents",
+     "data": {
+      "name": "Sea serpents",
+      "kind": "creature",
+      "first": {
+       "book": "3",
+       "ch": "0"
+      },
+      "summary": "Huge serpents of the open sea. In their own speech the sea is 'the Plenty' and the air above it 'the Lack'.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-sea-serpents-s0",
+        "heading": "The tangle",
+        "at": {
+         "book": "3",
+         "ch": "0"
+        },
+        "text": "A group of serpents travelling together is a tangle. Maulkin, whose golden false-eyes mark him as a keeper of old memories, leads his north."
+       },
+       {
+        "id": "x-sea-serpents-s1",
+        "heading": "A strange pull",
+        "at": {
+         "book": "3",
+         "ch": "2"
+        },
+        "text": "Brashen remembers the first serpent he saw, and the odd pull it seemed to have on him."
+       }
+      ],
+      "chars": [
+       "maulkin",
+       "brashen"
+      ],
+      "related": []
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-dragons",
+     "data": {
+      "name": "Dragons",
+      "kind": "creature",
+      "first": {
+       "book": "2",
+       "ch": "27"
+      },
+      "summary": "In the Six Duchies, dragons are the stuff of carvings and old stories.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-dragons-s0",
+        "heading": "Stone dragons",
+        "at": {
+         "book": "2",
+         "ch": "30"
+        },
+        "text": "In the mountains, the party finds carved stone dragons that feel strangely alive."
+       },
+       {
+        "id": "x-dragons-s1",
+        "heading": "Made, not born",
+        "at": {
+         "book": "2",
+         "ch": "35"
+        },
+        "text": "These dragons were made: carved by coteries of old and filled with their memories."
+       },
+       {
+        "id": "x-dragons-s2",
+        "heading": "They fly",
+        "at": {
+         "book": "2",
+         "ch": "39"
+        },
+        "text": "Verity's dragon wakes, and blood and the Wit rouse the others to fly against the Red Ships."
+       }
+      ],
+      "chars": [
+       "f-verity",
+       "f-girldragon",
+       "f-kettle"
+      ],
+      "related": [
+       "x-quarry",
+       "x-stone-garden",
+       "x-elderlings"
+      ]
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-elderlings",
+     "data": {
+      "name": "The Elderlings",
+      "kind": "people",
+      "first": {
+       "book": "1",
+       "ch": "3"
+      },
+      "summary": "A legendary people said to have helped King Wisdom defend the Six Duchies long ago.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-elderlings-s0",
+        "heading": "A desperate hope",
+        "at": {
+         "book": "1",
+         "ch": "18"
+        },
+        "text": "Kettricken suggests seeking the Elderlings' help again, and Verity leaves to find them."
+       },
+       {
+        "id": "x-elderlings-s1",
+        "heading": "What they really were",
+        "at": {
+         "book": "2",
+         "ch": "39"
+        },
+        "text": "The Elderlings of the old stories turn out to have been dragons: stone carved and filled by Skill-users who gave themselves up to make them."
+       }
+      ],
+      "chars": [
+       "f-verity",
+       "f-kettricken"
+      ],
+      "related": [
+       "x-verity-quest",
+       "x-dragons",
+       "x-elderling-city"
+      ]
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-red-ship-war",
+     "data": {
+      "name": "The Red-Ship War",
+      "kind": "event",
+      "first": {
+       "book": "0",
+       "ch": "7"
+      },
+      "summary": "The war of raids the Outislanders wage on the Six Duchies' coast, marked by burned towns and Forged captives.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-red-ship-war-s0",
+        "heading": "Ships of our own",
+        "at": {
+         "book": "1",
+         "ch": "16"
+        },
+        "text": "Verity launches warships to fight back. Fitz serves on the Rurisk and fights at Antler Island."
+       },
+       {
+        "id": "x-red-ship-war-s1",
+        "heading": "The coast abandoned",
+        "at": {
+         "book": "1",
+         "ch": "25"
+        },
+        "text": "Regal withdraws the court inland, leaving the coastal duchies to fight alone."
+       },
+       {
+        "id": "x-red-ship-war-s2",
+        "heading": "Dragons",
+        "at": {
+         "book": "2",
+         "ch": "40"
+        },
+        "text": "Verity and the waking dragons fall on the Red Ships and break them."
+       },
+       {
+        "id": "x-red-ship-war-s3",
+        "heading": "The end",
+        "at": {
+         "book": "2",
+         "ch": "41"
+        },
+        "text": "Old Fitz looks back on how the war ended."
+       }
+      ],
+      "chars": [
+       "f-verity",
+       "f-shrewd",
+       "f-regal",
+       "f-rawbread"
+      ],
+      "related": [
+       "x-outislanders",
+       "x-forging",
+       "x-six-duchies"
+      ]
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-verity-quest",
+     "data": {
+      "name": "Verity's quest",
+      "kind": "event",
+      "first": {
+       "book": "1",
+       "ch": "18"
+      },
+      "summary": "Verity's journey into the mountains to find the Elderlings and bring them back to save the kingdom.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-verity-quest-s0",
+        "heading": "Departure",
+        "at": {
+         "book": "1",
+         "ch": "19"
+        },
+        "text": "Verity sets out with a party. Regal mocks the idea and sees a rival leaving."
+       },
+       {
+        "id": "x-verity-quest-s1",
+        "heading": "Reported dead",
+        "at": {
+         "book": "1",
+         "ch": "25"
+        },
+        "text": "Word comes that Verity is dead. Fitz and Burrich suspect Regal is behind the story."
+       },
+       {
+        "id": "x-verity-quest-s2",
+        "heading": "Found",
+        "at": {
+         "book": "2",
+         "ch": "33"
+        },
+        "text": "Fitz, Kettricken and the others find Verity at the quarry, carving a dragon."
+       },
+       {
+        "id": "x-verity-quest-s3",
+        "heading": "The last of Verity",
+        "at": {
+         "book": "2",
+         "ch": "39"
+        },
+        "text": "Verity gives himself to his dragon and flies to war."
+       }
+      ],
+      "chars": [
+       "f-verity",
+       "f-kettricken",
+       "f-fitz",
+       "f-kettle",
+       "f-fool",
+       "f-starling"
+      ],
+      "related": [
+       "x-elderlings",
+       "x-quarry"
+      ]
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-regals-seizure",
+     "data": {
+      "name": "Regal's seizure of the crown",
+      "kind": "event",
+      "first": {
+       "book": "1",
+       "ch": "29"
+      },
+      "summary": "The night Regal becomes King-in-Waiting, Shrewd dies, and Fitz is taken prisoner.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-regals-seizure-s0",
+        "heading": "One night",
+        "at": {
+         "book": "1",
+         "ch": "29"
+        },
+        "text": "Regal is invested as King-in-Waiting. Shrewd dies while Skilling through Fitz, drained by Serene and Justin. Fitz kills them both and is captured."
+       },
+       {
+        "id": "x-regals-seizure-s1",
+        "heading": "The dungeon",
+        "at": {
+         "book": "1",
+         "ch": "31"
+        },
+        "text": "Regal tortures Fitz and charges him with using the Wit."
+       },
+       {
+        "id": "x-regals-seizure-s2",
+        "heading": "King Regal",
+        "at": {
+         "book": "1",
+         "ch": "33"
+        },
+        "text": "Regal is crowned and takes power."
+       }
+      ],
+      "chars": [
+       "f-regal",
+       "f-shrewd",
+       "f-fitz",
+       "f-serene",
+       "f-justin",
+       "f-kettricken"
+      ],
+      "related": [
+       "x-six-duchies"
+      ]
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-white-prophet",
+     "data": {
+      "name": "The White Prophet and the Catalyst",
+      "kind": "concept",
+      "first": {
+       "book": "1",
+       "ch": "15"
+      },
+      "summary": "The Fool believes he is a White Prophet, born to steer the world onto a better path, and that Fitz is the Catalyst who makes change possible.",
+      "aka": "",
+      "sections": [],
+      "chars": [
+       "f-fool",
+       "f-fitz"
+      ],
+      "related": []
+     }
+    },
+    {
+     "op": "set",
+     "col": "codex",
+     "id": "x-king-in-waiting",
+     "data": {
+      "name": "King-in-Waiting",
+      "kind": "concept",
+      "first": {
+       "book": "0",
+       "ch": "1"
+      },
+      "summary": "The title of the heir to the Six Duchies' throne.",
+      "aka": "",
+      "sections": [
+       {
+        "id": "x-king-in-waiting-s0",
+        "heading": "Chivalry steps down",
+        "at": {
+         "book": "0",
+         "ch": "1"
+        },
+        "text": "Chivalry gives up being King-in-Waiting in shame over his bastard, and the title passes to Verity."
+       },
+       {
+        "id": "x-king-in-waiting-s1",
+        "heading": "Regal takes it",
+        "at": {
+         "book": "1",
+         "ch": "29"
+        },
+        "text": "With Verity reported dead, Regal has himself named King-in-Waiting."
+       }
+      ],
+      "chars": [
+       "f-chivalry",
+       "f-verity",
+       "f-regal"
+      ],
+      "related": [
+       "x-farseers"
+      ]
+     }
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fa01",
+     "data": {
+      "codex": [
+       "x-six-duchies",
+       "x-buckkeep",
+       "x-moonseye",
+       "x-farseers",
+       "x-king-in-waiting"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fa02",
+     "data": {
+      "codex": [
+       "x-six-duchies",
+       "x-buckkeep",
+       "x-buckkeep-town",
+       "x-wit"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fa03",
+     "data": {
+      "codex": [
+       "x-buckkeep",
+       "x-shrewds-pin"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fa04",
+     "data": {
+      "codex": [
+       "x-buckkeep",
+       "x-farseers"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fa06",
+     "data": {
+      "codex": [
+       "x-buckkeep-town"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fa07",
+     "data": {
+      "codex": [
+       "x-rippon",
+       "x-out-islands",
+       "x-outislanders",
+       "x-red-ship-war"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fa08",
+     "data": {
+      "codex": [
+       "x-rippon"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fa09",
+     "data": {
+      "codex": [
+       "x-forge",
+       "x-rippon"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fa10",
+     "data": {
+      "codex": [
+       "x-forge",
+       "x-outislanders",
+       "x-forging",
+       "x-carris-seed",
+       "x-red-ship-war"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fa11",
+     "data": {
+      "codex": [
+       "x-buckkeep-town",
+       "x-forge",
+       "x-rippon",
+       "x-forging"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fa12",
+     "data": {
+      "codex": [
+       "x-farseers",
+       "x-skill"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fa13",
+     "data": {
+      "codex": [
+       "x-wit"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fa14",
+     "data": {
+      "codex": [
+       "x-witness-stones",
+       "x-skill"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fa15",
+     "data": {
+      "codex": [
+       "x-witness-stones",
+       "x-skill"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fa16",
+     "data": {
+      "codex": [
+       "x-skill",
+       "x-coteries"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fa17",
+     "data": {
+      "codex": [
+       "x-forge",
+       "x-wit",
+       "x-forging",
+       "x-coteries"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fa18",
+     "data": {
+      "codex": [
+       "x-mountain-kingdom",
+       "x-skill",
+       "x-forging"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fa19",
+     "data": {
+      "codex": [
+       "x-six-duchies",
+       "x-mountain-kingdom",
+       "x-jhaampe",
+       "x-earring"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fa20",
+     "data": {
+      "codex": [
+       "x-mountain-kingdom",
+       "x-jhaampe",
+       "x-mountain-folk"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fa21",
+     "data": {
+      "codex": [
+       "x-jhaampe"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fa22",
+     "data": {
+      "codex": [
+       "x-jhaampe"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fa23",
+     "data": {
+      "codex": [
+       "x-jhaampe",
+       "x-skill",
+       "x-earring"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fa24",
+     "data": {
+      "codex": [
+       "x-jhaampe"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq01",
+     "data": {
+      "codex": [
+       "x-chalced"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq04",
+     "data": {
+      "codex": [
+       "x-forging",
+       "x-earring",
+       "x-shrewds-pin"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq05",
+     "data": {
+      "codex": [
+       "x-elfbark"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq06",
+     "data": {
+      "codex": [
+       "x-old-blood",
+       "x-wit"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq07",
+     "data": {
+      "codex": [
+       "x-old-blood",
+       "x-elfbark"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq08",
+     "data": {
+      "codex": [
+       "x-six-duchies",
+       "x-bearns",
+       "x-tradeford",
+       "x-red-ship-war"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq09",
+     "data": {
+      "codex": [
+       "x-tradeford",
+       "x-skill"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq10",
+     "data": {
+      "codex": [
+       "x-tradeford",
+       "x-earring"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq13",
+     "data": {
+      "codex": [
+       "x-blue-lake"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq14",
+     "data": {
+      "codex": [
+       "x-blue-lake"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq17",
+     "data": {
+      "codex": [
+       "x-moonseye",
+       "x-elfbark"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq18",
+     "data": {
+      "codex": [
+       "x-moonseye"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq20",
+     "data": {
+      "codex": [
+       "x-mountain-kingdom",
+       "x-jhaampe"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq21",
+     "data": {
+      "codex": [
+       "x-jhaampe",
+       "x-white-prophet"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq22",
+     "data": {
+      "codex": [
+       "x-jhaampe",
+       "x-skill",
+       "x-elfbark"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq23",
+     "data": {
+      "codex": [
+       "x-mountain-kingdom",
+       "x-verity-quest"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq24",
+     "data": {
+      "codex": [
+       "x-skill-road",
+       "x-skill"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq25",
+     "data": {
+      "codex": [
+       "x-skill-road"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq26",
+     "data": {
+      "codex": [
+       "x-skill-road"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq27",
+     "data": {
+      "codex": [
+       "x-elderling-city",
+       "x-skill-pillars",
+       "x-dragons",
+       "x-elderlings"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq28",
+     "data": {
+      "codex": [
+       "x-elderling-city",
+       "x-coteries",
+       "x-elfbark"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq29",
+     "data": {
+      "codex": [
+       "x-elderling-city"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq30",
+     "data": {
+      "codex": [
+       "x-stone-garden",
+       "x-dragons"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq31",
+     "data": {
+      "codex": [
+       "x-elfbark"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq33",
+     "data": {
+      "codex": [
+       "x-quarry",
+       "x-dragons",
+       "x-verity-quest"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq34",
+     "data": {
+      "codex": [
+       "x-quarry",
+       "x-dragons"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq35",
+     "data": {
+      "codex": [
+       "x-quarry",
+       "x-skill",
+       "x-coteries"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq36",
+     "data": {
+      "codex": [
+       "x-stone-garden",
+       "x-out-islands",
+       "x-outislanders",
+       "x-skill-pillars",
+       "x-red-ship-war"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq37",
+     "data": {
+      "codex": [
+       "x-quarry",
+       "x-dragons"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq38",
+     "data": {
+      "codex": [
+       "x-quarry"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq39",
+     "data": {
+      "codex": [
+       "x-stone-garden",
+       "x-quarry",
+       "x-wit",
+       "x-skill-pillars",
+       "x-dragons",
+       "x-elderlings",
+       "x-verity-quest"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq40",
+     "data": {
+      "codex": [
+       "x-buckkeep",
+       "x-outislanders",
+       "x-dragons",
+       "x-red-ship-war"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fq41",
+     "data": {
+      "codex": [
+       "x-six-duchies",
+       "x-forge",
+       "x-tradeford",
+       "x-red-ship-war"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fr01",
+     "data": {
+      "codex": [
+       "x-siltbay",
+       "x-skill",
+       "x-king-in-waiting"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fr02",
+     "data": {
+      "codex": [
+       "x-buckkeep"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fr03",
+     "data": {
+      "codex": [
+       "x-buckkeep-town",
+       "x-elderlings"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fr04",
+     "data": {
+      "codex": [
+       "x-buckkeep-town"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fr05",
+     "data": {
+      "codex": [
+       "x-bearns"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fr06",
+     "data": {
+      "codex": [
+       "x-forging"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fr08",
+     "data": {
+      "codex": [
+       "x-mountain-folk"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fr11",
+     "data": {
+      "codex": [
+       "x-wit"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fr13",
+     "data": {
+      "codex": [
+       "x-forging"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fr15",
+     "data": {
+      "codex": [
+       "x-white-prophet"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fr16",
+     "data": {
+      "codex": [
+       "x-outislanders",
+       "x-red-ship-war"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fr18",
+     "data": {
+      "codex": [
+       "x-elderlings",
+       "x-verity-quest"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fr19",
+     "data": {
+      "codex": [
+       "x-elderlings",
+       "x-verity-quest"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fr20",
+     "data": {
+      "codex": [
+       "x-bearns"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fr21",
+     "data": {
+      "codex": [
+       "x-bearns",
+       "x-coteries"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fr22",
+     "data": {
+      "codex": [
+       "x-blue-lake",
+       "x-coteries",
+       "x-verity-quest"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fr24",
+     "data": {
+      "codex": [
+       "x-neatbay",
+       "x-outislanders",
+       "x-red-ship-war"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fr25",
+     "data": {
+      "codex": [
+       "x-six-duchies",
+       "x-buckkeep",
+       "x-tradeford",
+       "x-verity-quest"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fr26",
+     "data": {
+      "codex": [
+       "x-skill"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fr28",
+     "data": {
+      "codex": [
+       "x-bearns"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fr29",
+     "data": {
+      "codex": [
+       "x-buckkeep",
+       "x-regals-seizure",
+       "x-king-in-waiting"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fr30",
+     "data": {
+      "codex": [
+       "x-regals-seizure"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fr31",
+     "data": {
+      "codex": [
+       "x-regals-seizure"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fr32",
+     "data": {
+      "codex": [
+       "x-wit",
+       "x-regals-seizure"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "fr33",
+     "data": {
+      "codex": [
+       "x-wit",
+       "x-regals-seizure"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "som00",
+     "data": {
+      "codex": [
+       "x-sea-serpents"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "som01",
+     "data": {
+      "codex": [
+       "x-others-island",
+       "x-pirate-isles",
+       "x-the-others",
+       "x-wizardwood",
+       "x-marietta"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "som02",
+     "data": {
+      "codex": [
+       "x-bingtown",
+       "x-bingtown-traders",
+       "x-newcomers",
+       "x-wizardwood",
+       "x-liveships",
+       "x-sea-serpents"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "som03",
+     "data": {
+      "codex": [
+       "x-bingtown",
+       "x-bingtown-traders",
+       "x-newcomers",
+       "x-liveships"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "merge",
+     "col": "chapters",
+     "id": "som04",
+     "data": {
+      "codex": [
+       "x-divvytown",
+       "x-pirate-isles",
+       "x-wizardwood",
+       "x-marietta"
+      ]
+     },
+     "ifMissing": "skip"
+    },
+    {
+     "op": "set",
+     "col": "meta",
+     "id": "progress",
+     "data": {
+      "book": "3",
+      "ch": "4"
+     }
+    }
+   ]
+  }
+ ]
+}
