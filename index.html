@@ -1070,7 +1070,7 @@ function openCardExport(k,id){openM(`<form class="f"><h2>Export card</h2><p clas
 
 /* ---------- updates from Claude (updates.json in the repository) ---------- */
 async function applyUpdates(){let u;try{const r=await fetch('updates.json?v='+Date.now(),{cache:'no-store'});if(!r.ok)return;u=await r.json()}catch(e){return}
-  const done=new Set(((S.meta.applied||{}).ids)||[]),todo=(u.updates||[]).filter(x=>x&&x.id&&!done.has(x.id));if(!todo.length)return;const touched=new Set(),ok=k=>/^[\w.~:@+-]{1,120}$/.test(k||'');
+  const done=new Set(((S.meta.applied||{}).ids)||[]),todo=(u.updates||[]).filter(x=>x&&x.id&&!done.has(x.id)&&(x.ops||[]).every(o=>!o||S[o.col]));if(!todo.length)return;const touched=new Set(),ok=k=>/^[\w.~:@+-]{1,120}$/.test(k||'');
   todo.forEach(x=>(x.ops||[]).forEach(o=>{if(!o||!S[o.col]||!ok(o.id))return;if(o.op==='delete')delete S[o.col][o.id];else if(o.op==='merge'){if(!S[o.col][o.id]&&o.ifMissing==='skip')return;S[o.col][o.id]=Object.assign(S[o.col][o.id]?clone(S[o.col][o.id]):{},clone(o.data||{}),{id:o.id})}else if(o.op==='setIfMissing'){if(!S[o.col][o.id])S[o.col][o.id]=Object.assign(clone(o.data||{}),{id:o.id})}else S[o.col][o.id]=Object.assign(clone(o.data||{}),{id:o.id});touched.add(o.col+'/'+o.id)}));
   if(!sb){S.meta.applied={id:'applied',ids:[...done,...todo.map(x=>x.id)]};try{localStorage.setItem('rl-data',JSON.stringify(S))}catch(e){}renderAll();return}
   if(session){status(`Adding ${todo.length} update${todo.length>1?'s':''} from Claude…`);const rows=[],dels=[];touched.forEach(k=>{const i=k.indexOf('/'),col=k.slice(0,i),id=k.slice(i+1);if(S[col][id])rows.push({col,id,data:clone(S[col][id]),updated_at:new Date().toISOString()});else dels.push([col,id])});
