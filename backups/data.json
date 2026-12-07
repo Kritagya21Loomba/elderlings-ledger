@@ -1,0 +1,6477 @@
+{
+ "app": "elderlings-ledger",
+ "v": 3,
+ "exported": "2026-12-07T00:51:11.427Z",
+ "chars": {
+  "althea": {
+   "id": "althea",
+   "aka": "",
+   "art": [
+    {
+     "id": "a0",
+     "img": {
+      "z": 1,
+      "fx": 50,
+      "fy": 50,
+      "path": "b58b83b2a943b4ca5439772bbfbd67f0.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://www.artstation.com/hannah77",
+       "label": "ArtStation"
+      }
+     ],
+     "artist": "Hannah Elizabeth"
+    },
+    {
+     "id": "cfn09wp6149",
+     "img": {
+      "h": 640,
+      "w": 330,
+      "z": 1.3,
+      "fx": 17.5,
+      "fy": 4.3,
+      "path": "483406e6a27fb88fdc0341a8c025821e.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://www.tumblr.com/facelessfrey/616410064952197120/brashen-and-althea-from-liveship-traders",
+       "label": "Tumblr"
+      }
+     ],
+     "artist": "facelessfrey"
+    }
+   ],
+   "img": {
+    "h": 640,
+    "w": 330,
+    "z": 1.3,
+    "fx": 17.5,
+    "fy": 4.3,
+    "path": "483406e6a27fb88fdc0341a8c025821e.jpg"
+   },
+   "desc": "Ephron's younger daughter. Grew up aboard the Vivacia and expects to inherit her. Clashes with Kyle, who wants her off the ship.",
+   "name": "Althea Vestrit",
+   "first": {
+    "ch": "2",
+    "book": "3"
+   },
+   "group": "Vestrit family",
+   "alinks": [
+    {
+     "url": "https://www.tumblr.com/facelessfrey/616410064952197120/brashen-and-althea-from-liveship-traders",
+     "label": "Tumblr"
+    }
+   ],
+   "artist": "facelessfrey",
+   "parent": "ephron",
+   "states": [
+    {
+     "at": {
+      "ch": "2",
+      "book": "3"
+     },
+     "id": "a1",
+     "on": true,
+     "label": "Confined to quarters by Kyle"
+    }
+   ],
+   "mainArt": "cfn09wp6149",
+   "parents": [
+    "ephron",
+    "ronica"
+   ]
+  },
+  "berandol": {
+   "x": -470,
+   "y": 210,
+   "id": "berandol",
+   "desc": "Priest at Wintrow's monastery and his teacher. Tells Wintrow he has been called home.",
+   "name": "Berandol",
+   "first": {
+    "ch": "1",
+    "book": "3"
+   },
+   "group": "Priests of Sa",
+   "states": []
+  },
+  "brashen": {
+   "id": "brashen",
+   "aka": "",
+   "art": [
+    {
+     "id": "9xbwqq4bxan",
+     "img": {
+      "h": 640,
+      "w": 385,
+      "z": 1.35,
+      "fx": 50,
+      "fy": 0,
+      "path": "40ef5d28b33a1f37a746829a56fa738b.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://www.tumblr.com/facelessfrey/616410064952197120/brashen-and-althea-from-liveship-traders",
+       "label": "Tumblr"
+      }
+     ],
+     "artist": "facelessfrey"
+    }
+   ],
+   "img": {
+    "h": 640,
+    "w": 385,
+    "z": 1.35,
+    "fx": 50,
+    "fy": 0,
+    "path": "40ef5d28b33a1f37a746829a56fa738b.jpg"
+   },
+   "desc": "Son of a leading Trader family who was disowned for his wild ways. Ephron took him on. Dreams of sea serpents and once felt one pull at him.",
+   "name": "Brashen Trell",
+   "first": {
+    "ch": "2",
+    "book": "3"
+   },
+   "group": "Vivacia crew",
+   "alinks": [
+    {
+     "url": "https://www.tumblr.com/facelessfrey/616410064952197120/brashen-and-althea-from-liveship-traders",
+     "label": "Tumblr"
+    }
+   ],
+   "artist": "facelessfrey",
+   "parent": "vivacia",
+   "states": [
+    {
+     "at": {
+      "ch": "2",
+      "book": "3"
+     },
+     "id": "b1",
+     "on": true,
+     "label": "Demoted to second mate"
+    }
+   ],
+   "mainArt": "9xbwqq4bxan"
+  },
+  "charm": {
+   "x": -470,
+   "y": -250,
+   "id": "charm",
+   "aka": "Kennit's wrist charm",
+   "desc": "A charm carved with Kennit's own face from wizardwood, the same material as the liveships. It speaks, and warned Kennit back to his ship. Whose side is it on?",
+   "name": "Wizardwood charm",
+   "first": {
+    "ch": "1",
+    "book": "3"
+   },
+   "group": "Wizardwood",
+   "parent": "kennit",
+   "states": []
+  },
+  "davad": {
+   "x": 440,
+   "y": 410,
+   "id": "davad",
+   "desc": "Established Bingtown Trader and an old friend of Ronica Vestrit. Brokering Paragon's sale, and offering to buy some of the Vestrit holdings. Thinks the old Bingtown ways are finished.",
+   "name": "Davad Restart",
+   "first": {
+    "ch": "2",
+    "book": "3"
+   },
+   "group": "Bingtown Traders",
+   "states": []
+  },
+  "ephron": {
+   "id": "ephron",
+   "aka": "",
+   "art": [
+    {
+     "id": "pucxj55gayl",
+     "img": {
+      "h": 379,
+      "w": 354,
+      "z": 1,
+      "fx": 50,
+      "fy": 50,
+      "path": "64c3f398d8426d2adb5ae156a0d3d4f0.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@arthionelf",
+       "label": "Tumblr"
+      }
+     ],
+     "artist": "arthionelf"
+    }
+   ],
+   "img": {
+    "h": 379,
+    "w": 354,
+    "z": 1,
+    "fx": 50,
+    "fy": 50,
+    "path": "64c3f398d8426d2adb5ae156a0d3d4f0.jpg"
+   },
+   "desc": "Captain of the Vivacia and head of the Vestrit family. Father of Keffria and Althea, grandfather of Wintrow. Gave Brashen a second chance.",
+   "name": "Ephron Vestrit",
+   "first": {
+    "ch": "2",
+    "book": "3"
+   },
+   "group": "Vestrit family",
+   "alinks": [
+    {
+     "url": "https://@arthionelf",
+     "label": "Tumblr"
+    }
+   ],
+   "artist": "arthionelf",
+   "parent": "",
+   "states": [
+    {
+     "at": {
+      "ch": "2",
+      "book": "3"
+     },
+     "id": "e1",
+     "on": true,
+     "label": "Gravely ill"
+    }
+   ],
+   "mainArt": "pucxj55gayl",
+   "spouses": [
+    "ronica"
+   ]
+  },
+  "etta": {
+   "id": "etta",
+   "aka": "",
+   "art": [
+    {
+     "id": "8qhnce8noge",
+     "img": {
+      "h": 640,
+      "w": 374,
+      "z": 1.2,
+      "fx": 100,
+      "fy": 16.7,
+      "path": "8de9d13735c18c4c6cc5264ffb96192f.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@starling-illu",
+       "label": "Tumblr"
+      }
+     ],
+     "artist": "starling-illu"
+    }
+   ],
+   "img": {
+    "h": 640,
+    "w": 374,
+    "z": 1.2,
+    "fx": 100,
+    "fy": 16.7,
+    "path": "8de9d13735c18c4c6cc5264ffb96192f.jpg"
+   },
+   "desc": "A woman at a Divvytown brothel and Kennit's favourite whenever he's in port. He gave her the ruby earring from Others' Island.",
+   "name": "Etta",
+   "first": {
+    "ch": "4",
+    "book": "3"
+   },
+   "group": "Divvytown",
+   "alinks": [
+    {
+     "url": "https://@starling-illu",
+     "label": "Tumblr"
+    }
+   ],
+   "artist": "starling-illu",
+   "parent": "",
+   "states": [
+    {
+     "at": {
+      "ch": "4",
+      "book": "3"
+     },
+     "id": "et1",
+     "on": true,
+     "label": "Has Kennit's ruby earring"
+    }
+   ],
+   "mainArt": "8qhnce8noge",
+   "parents": [],
+   "spouses": []
+  },
+  "f-august": {
+   "id": "f-august",
+   "desc": "Fitz's cousin and one of Galen's students. Used as Regal's Skill messenger in the Mountain Kingdom.",
+   "name": "August",
+   "first": {
+    "ch": "14",
+    "book": "0"
+   },
+   "group": "Galen's coterie",
+   "parent": "f-galen",
+   "states": [
+    {
+     "at": {
+      "ch": "24",
+      "book": "0"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Skill burned out"
+    }
+   ]
+  },
+  "f-brawndy": {
+   "id": "f-brawndy",
+   "desc": "Duke of Bearns, a hard coastal duke abandoned by Regal's crown. Offers Fitz his fealty.",
+   "name": "Duke Brawndy",
+   "first": {
+    "ch": "5",
+    "book": "1"
+   },
+   "group": "Six Duchies nobles",
+   "parent": "",
+   "states": [
+    {
+     "at": {
+      "ch": "8",
+      "book": "2"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Dead (fall of Bearns)"
+    }
+   ]
+  },
+  "f-burl": {
+   "id": "f-burl",
+   "desc": "A Skilled man who studied with Fitz under Galen. Captures him at the river and later stalks the party.",
+   "name": "Burl",
+   "first": {
+    "ch": "17",
+    "book": "2"
+   },
+   "group": "Galen's coterie",
+   "parent": "f-galen",
+   "states": [
+    {
+     "at": {
+      "ch": "39",
+      "book": "2"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Dead (killed by Nighteyes)"
+    }
+   ]
+  },
+  "f-burrich": {
+   "id": "f-burrich",
+   "aka": "",
+   "art": [
+    {
+     "id": "3hslsim6ekh",
+     "img": {
+      "h": 640,
+      "w": 432,
+      "z": 2,
+      "fx": 73.3,
+      "fy": 16.3,
+      "path": "60da8d217cd64deec6e631b4f0f4fdbc.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://www.instagram.com/magali_villeneuve/?hl=en",
+       "label": "Instagram"
+      }
+     ],
+     "artist": "Magali Villeneuve"
+    }
+   ],
+   "img": {
+    "h": 640,
+    "w": 432,
+    "z": 2,
+    "fx": 73.3,
+    "fy": 16.3,
+    "path": "60da8d217cd64deec6e631b4f0f4fdbc.jpg"
+   },
+   "desc": "Chivalry's stablemaster, who raises Fitz in the stables. Gruff, loyal, secretly Witted himself and fiercely against it. Beats Galen at the Witness Stones, digs Fitz out of his grave, and later raises Nettle with Molly.",
+   "name": "Burrich",
+   "first": {
+    "ch": "1",
+    "book": "0"
+   },
+   "group": "Buckkeep",
+   "alinks": [
+    {
+     "url": "https://www.instagram.com/magali_villeneuve/?hl=en",
+     "label": "Instagram"
+    }
+   ],
+   "artist": "Magali Villeneuve",
+   "parent": "",
+   "states": [
+    {
+     "at": {
+      "ch": "15",
+      "book": "0"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Beat Galen at the Witness Stones"
+    },
+    {
+     "at": {
+      "ch": "33",
+      "book": "1"
+     },
+     "id": "s2",
+     "on": true,
+     "label": "Dug Fitz out of the grave"
+    },
+    {
+     "at": {
+      "ch": "13",
+      "book": "2"
+     },
+     "id": "s3",
+     "on": true,
+     "label": "Living with Molly and Nettle"
+    }
+   ],
+   "mainArt": "3hslsim6ekh",
+   "spouses": [
+    "f-molly"
+   ]
+  },
+  "f-carrod": {
+   "id": "f-carrod",
+   "desc": "One of Regal's coterie who hunts Verity in the mountains.",
+   "name": "Carrod",
+   "first": {
+    "ch": "19",
+    "book": "2"
+   },
+   "group": "Galen's coterie",
+   "parent": "f-galen",
+   "states": [
+    {
+     "at": {
+      "ch": "33",
+      "book": "2"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Dead (found at the quarry)"
+    }
+   ]
+  },
+  "f-celerity": {
+   "id": "f-celerity",
+   "aka": "",
+   "art": [
+    {
+     "id": "z667xi47glv",
+     "img": {
+      "h": 421,
+      "w": 393,
+      "z": 1,
+      "fx": 50,
+      "fy": 50,
+      "path": "4490ec25fdc0ac73274daa38527ee450.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@sirguyofnothing",
+       "label": "Tumblr"
+      }
+     ],
+     "artist": "sirguyofnothing"
+    }
+   ],
+   "img": {
+    "h": 421,
+    "w": 393,
+    "z": 1,
+    "fx": 50,
+    "fy": 50,
+    "path": "4490ec25fdc0ac73274daa38527ee450.jpg"
+   },
+   "desc": "Brawndy's daughter, a fighter who sets her heart on Fitz. Shrewd betroths them.",
+   "name": "Celerity",
+   "first": {
+    "ch": "5",
+    "book": "1"
+   },
+   "group": "Six Duchies nobles",
+   "alinks": [
+    {
+     "url": "https://@sirguyofnothing",
+     "label": "Tumblr"
+    }
+   ],
+   "artist": "sirguyofnothing",
+   "parent": "f-brawndy",
+   "states": [
+    {
+     "at": {
+      "ch": "17",
+      "book": "1"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Betrothed to Fitz"
+    }
+   ],
+   "mainArt": "z667xi47glv",
+   "parents": [
+    "f-brawndy"
+   ]
+  },
+  "f-chade": {
+   "id": "f-chade",
+   "aka": "Lady Thyme (disguise), the king's assassin",
+   "art": [
+    {
+     "id": "ok8vijn8lfw",
+     "img": {
+      "h": 640,
+      "w": 432,
+      "z": 2.15,
+      "fx": 24,
+      "fy": 7.4,
+      "path": "570dec364981438e8f55cfe83af1ab3a.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://www.instagram.com/magali_villeneuve/?hl=en",
+       "label": "Instagram"
+      }
+     ],
+     "artist": "Magali Villeneuve"
+    }
+   ],
+   "img": {
+    "h": 640,
+    "w": 432,
+    "z": 2.15,
+    "fx": 24,
+    "fy": 7.4,
+    "path": "570dec364981438e8f55cfe83af1ab3a.jpg"
+   },
+   "desc": "Shrewd's bastard half-brother and royal assassin, scarred and secretive, living in hidden rooms. Fitz's teacher in poisons and killing. Later the spymaster behind the war and a folk hero.",
+   "name": "Chade Fallstar",
+   "first": {
+    "ch": "4",
+    "book": "0"
+   },
+   "group": "Farseers",
+   "alinks": [
+    {
+     "url": "https://www.instagram.com/magali_villeneuve/?hl=en",
+     "label": "Instagram"
+    }
+   ],
+   "artist": "Magali Villeneuve",
+   "parent": "",
+   "states": [
+    {
+     "at": {
+      "ch": "12",
+      "book": "0"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Revealed as Shrewd's half-brother"
+    },
+    {
+     "at": {
+      "ch": "10",
+      "book": "2"
+     },
+     "id": "s2",
+     "on": true,
+     "label": "Hunted by Regal"
+    },
+    {
+     "at": {
+      "ch": "41",
+      "book": "2"
+     },
+     "id": "s3",
+     "on": true,
+     "label": "Known publicly as a hero"
+    }
+   ],
+   "mainArt": "ok8vijn8lfw"
+  },
+  "f-chivalry": {
+   "id": "f-chivalry",
+   "aka": "",
+   "art": [
+    {
+     "id": "2p5cmexwkm5",
+     "img": {
+      "h": 602,
+      "w": 640,
+      "z": 1,
+      "fx": 50,
+      "fy": 50,
+      "path": "31036a0b11eb0b76c4f5c73950cdb3f0.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@sissiarte",
+       "label": "Tumblr"
+      }
+     ],
+     "artist": "sissiarte"
+    }
+   ],
+   "img": {
+    "h": 602,
+    "w": 640,
+    "z": 1,
+    "fx": 50,
+    "fy": 50,
+    "path": "31036a0b11eb0b76c4f5c73950cdb3f0.jpg"
+   },
+   "desc": "Shrewd's eldest son and Fitz's father. Gave up his place as King-in-Waiting when his bastard came to light. Fitz never meets him, but his shadow hangs over everyone.",
+   "name": "Prince Chivalry",
+   "first": {
+    "ch": "1",
+    "book": "0"
+   },
+   "group": "Farseers",
+   "alinks": [
+    {
+     "url": "https://@sissiarte",
+     "label": "Tumblr"
+    }
+   ],
+   "artist": "sissiarte",
+   "parent": "f-shrewd",
+   "states": [
+    {
+     "at": {
+      "ch": "1",
+      "book": "0"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Abdicated"
+    },
+    {
+     "at": {
+      "ch": "6",
+      "book": "0"
+     },
+     "id": "s2",
+     "on": true,
+     "label": "Dead"
+    }
+   ],
+   "mainArt": "2p5cmexwkm5",
+   "parents": [
+    "f-shrewd"
+   ],
+   "spouses": [
+    "f-patience"
+   ]
+  },
+  "f-dutiful": {
+   "id": "f-dutiful",
+   "aka": "",
+   "art": [
+    {
+     "id": "dw5h82bnsaw",
+     "img": {
+      "h": 640,
+      "w": 368,
+      "z": 1.1,
+      "fx": 0,
+      "fy": 6.3,
+      "path": "bf29775a3b32b18e1d2141b2f261cbc4.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@gil-estel",
+       "label": "Tumblr"
+      }
+     ],
+     "artist": "gil-estel"
+    }
+   ],
+   "img": {
+    "h": 640,
+    "w": 368,
+    "z": 1.1,
+    "fx": 0,
+    "fy": 6.3,
+    "path": "bf29775a3b32b18e1d2141b2f261cbc4.jpg"
+   },
+   "desc": "Kettricken's son and the Farseer heir, conceived the night Verity borrowed Fitz's body.",
+   "name": "Prince Dutiful",
+   "first": {
+    "ch": "41",
+    "book": "2"
+   },
+   "group": "Farseers",
+   "alinks": [
+    {
+     "url": "https://@gil-estel",
+     "label": "Tumblr"
+    }
+   ],
+   "artist": "gil-estel",
+   "parent": "f-verity",
+   "states": [
+    {
+     "at": {
+      "ch": "41",
+      "book": "2"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Born"
+    }
+   ],
+   "mainArt": "dw5h82bnsaw",
+   "parents": [
+    "f-verity",
+    "f-kettricken"
+   ]
+  },
+  "f-eyod": {
+   "id": "f-eyod",
+   "desc": "Ruler of the Mountain Kingdom, where the king is 'Sacrifice' and serves his people. Father of Rurisk and Kettricken.",
+   "name": "King Eyod",
+   "first": {
+    "ch": "20",
+    "book": "0"
+   },
+   "group": "Mountain Kingdom",
+   "parent": "",
+   "states": []
+  },
+  "f-faith": {
+   "id": "f-faith",
+   "aka": "",
+   "art": [
+    {
+     "id": "btdbdreev31",
+     "img": {
+      "h": 477,
+      "w": 331,
+      "z": 1,
+      "fx": 50,
+      "fy": 50,
+      "path": "9b707ffb10e5ac2e824b0208f8d78858.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@miss-oranje",
+       "label": "Tumblr"
+      }
+     ],
+     "artist": "miss-oranje"
+    }
+   ],
+   "img": {
+    "h": 477,
+    "w": 331,
+    "z": 1,
+    "fx": 50,
+    "fy": 50,
+    "path": "9b707ffb10e5ac2e824b0208f8d78858.jpg"
+   },
+   "desc": "Brawndy's daughter, who fights bravely as Bearns falls.",
+   "name": "Faith",
+   "first": {
+    "ch": "8",
+    "book": "2"
+   },
+   "group": "Six Duchies nobles",
+   "alinks": [
+    {
+     "url": "https://@miss-oranje",
+     "label": "Tumblr"
+    }
+   ],
+   "artist": "miss-oranje",
+   "parent": "f-brawndy",
+   "states": [],
+   "mainArt": "btdbdreev31",
+   "parents": [
+    "f-brawndy"
+   ]
+  },
+  "f-fedwren": {
+   "id": "f-fedwren",
+   "desc": "Buckkeep's scribe, who teaches Fitz letters and would happily take him as an apprentice.",
+   "name": "Fedwren",
+   "first": {
+    "ch": "3",
+    "book": "0"
+   },
+   "group": "Buckkeep",
+   "parent": "",
+   "states": []
+  },
+  "f-fitz": {
+   "id": "f-fitz",
+   "aka": "Fitz, the Bastard, Newboy",
+   "art": [
+    {
+     "id": "4pw0dxlb8ea",
+     "img": {
+      "h": 640,
+      "w": 488,
+      "z": 3,
+      "fx": 51.3,
+      "fy": 45,
+      "path": "def1eafb43d44a05d59733da408df0ec.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@suchbluesky",
+       "label": "Tumblr"
+      }
+     ],
+     "artist": "suchbluesky"
+    },
+    {
+     "id": "2l88gi3y7z5",
+     "img": {
+      "h": 640,
+      "w": 247,
+      "z": 1,
+      "fx": 51.6,
+      "fy": 0,
+      "path": "535b9b9c77464b9bd29bbbc6ae2b88c1.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://www.instagram.com/magali_villeneuve/?hl=en",
+       "label": "Instagram"
+      }
+     ],
+     "artist": "Magali Villeneuve"
+    }
+   ],
+   "img": {
+    "h": 640,
+    "w": 247,
+    "z": 1,
+    "fx": 51.6,
+    "fy": 0,
+    "path": "535b9b9c77464b9bd29bbbc6ae2b88c1.jpg"
+   },
+   "desc": "Chivalry's bastard son and the narrator, writing his story years later. Raised in the stables by Burrich, trained in secret as the king's assassin by Chade. Has both the Skill and the Wit.",
+   "name": "FitzChivalry Farseer",
+   "first": {
+    "ch": "1",
+    "book": "0"
+   },
+   "group": "Farseers",
+   "alinks": [
+    {
+     "url": "https://www.instagram.com/magali_villeneuve/?hl=en",
+     "label": "Instagram"
+    }
+   ],
+   "artist": "Magali Villeneuve",
+   "parent": "f-chivalry",
+   "states": [
+    {
+     "at": {
+      "ch": "3",
+      "book": "0"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Sworn to King Shrewd"
+    },
+    {
+     "at": {
+      "ch": "4",
+      "book": "0"
+     },
+     "id": "s2",
+     "on": true,
+     "label": "Apprenticed to Chade"
+    },
+    {
+     "at": {
+      "ch": "20",
+      "book": "0"
+     },
+     "id": "s3",
+     "on": true,
+     "label": "Poisoned in Jhaampe"
+    },
+    {
+     "at": {
+      "ch": "11",
+      "book": "1"
+     },
+     "id": "s4",
+     "on": true,
+     "label": "Wit-bonded to Nighteyes"
+    },
+    {
+     "at": {
+      "ch": "17",
+      "book": "1"
+     },
+     "id": "s5",
+     "on": true,
+     "label": "Betrothed to Celerity"
+    },
+    {
+     "at": {
+      "ch": "29",
+      "book": "1"
+     },
+     "id": "s6",
+     "on": true,
+     "label": "Killed Serene and Justin"
+    },
+    {
+     "at": {
+      "ch": "32",
+      "book": "1"
+     },
+     "id": "s7",
+     "on": true,
+     "label": "Died and lived as a wolf"
+    },
+    {
+     "at": {
+      "ch": "1",
+      "book": "2"
+     },
+     "id": "s8",
+     "on": true,
+     "label": "Back in his own body"
+    },
+    {
+     "at": {
+      "ch": "9",
+      "book": "2"
+     },
+     "id": "s9",
+     "on": true,
+     "label": "Bound by Verity's Skill-command"
+    },
+    {
+     "at": {
+      "ch": "19",
+      "book": "2"
+     },
+     "id": "s10",
+     "on": true,
+     "label": "Arrowhead in his back"
+    },
+    {
+     "at": {
+      "ch": "13",
+      "book": "2"
+     },
+     "id": "s11",
+     "on": true,
+     "label": "Believed dead by those he loves"
+    }
+   ],
+   "mainArt": "2l88gi3y7z5",
+   "parents": [
+    "f-chivalry"
+   ],
+   "spouses": [
+    "f-molly"
+   ]
+  },
+  "f-fool": {
+   "id": "f-fool",
+   "aka": "The White Prophet",
+   "art": [
+    {
+     "id": "pzva5pd66cl",
+     "img": {
+      "h": 640,
+      "w": 602,
+      "z": 1,
+      "fx": 50,
+      "fy": 50,
+      "path": "2daaf767991e37ae0a66fa3e95b542ea.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://www.deviantart.com/amcymbelmine/gallery",
+       "label": "DevianArt"
+      }
+     ],
+     "artist": "AmCymbelmine"
+    }
+   ],
+   "img": {
+    "h": 640,
+    "w": 602,
+    "z": 1,
+    "fx": 50,
+    "fy": 50,
+    "path": "2daaf767991e37ae0a66fa3e95b542ea.jpg"
+   },
+   "desc": "King Shrewd's pale, mocking jester. Speaks in riddles, seems to know the future, and believes Fitz is the Catalyst who can change it. Fitz's strangest and truest friend.",
+   "name": "The Fool",
+   "first": {
+    "ch": "3",
+    "book": "0"
+   },
+   "group": "Buckkeep",
+   "alinks": [
+    {
+     "url": "https://www.deviantart.com/amcymbelmine/gallery",
+     "label": "DevianArt"
+    }
+   ],
+   "artist": "AmCymbelmine",
+   "parent": "f-shrewd",
+   "states": [
+    {
+     "at": {
+      "ch": "15",
+      "book": "1"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Revealed as the White Prophet"
+    },
+    {
+     "at": {
+      "ch": "34",
+      "book": "2"
+     },
+     "id": "s2",
+     "on": true,
+     "label": "Skill on his fingertips"
+    },
+    {
+     "at": {
+      "ch": "39",
+      "book": "2"
+     },
+     "id": "s3",
+     "on": true,
+     "label": "Flew off on Girl-on-a-Dragon"
+    }
+   ],
+   "mainArt": "pzva5pd66cl"
+  },
+  "f-galen": {
+   "id": "f-galen",
+   "aka": "Skillmaster",
+   "art": [
+    {
+     "id": "i84kp6od7gn",
+     "img": {
+      "h": 640,
+      "w": 427,
+      "z": 4,
+      "fx": 34,
+      "fy": 38.6,
+      "path": "2039bb811bc4f74ec1a304b136c9b4d6.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://www.instagram.com/magali_villeneuve/?hl=en",
+       "label": "Instagram"
+      }
+     ],
+     "artist": "Magali Villeneuve"
+    }
+   ],
+   "img": {
+    "h": 640,
+    "w": 427,
+    "z": 4,
+    "fx": 34,
+    "fy": 38.6,
+    "path": "2039bb811bc4f74ec1a304b136c9b4d6.jpg"
+   },
+   "desc": "Buckkeep's Skillmaster, rumoured to be Queen Desire's bastard and so Regal's half-brother. Hates Fitz, brutalises his students and builds a coterie loyal to Regal.",
+   "name": "Galen",
+   "first": {
+    "ch": "12",
+    "book": "0"
+   },
+   "group": "Galen's coterie",
+   "alinks": [
+    {
+     "url": "https://www.instagram.com/magali_villeneuve/?hl=en",
+     "label": "Instagram"
+    }
+   ],
+   "artist": "Magali Villeneuve",
+   "parent": "",
+   "states": [
+    {
+     "at": {
+      "ch": "15",
+      "book": "0"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Beaten by Burrich"
+    },
+    {
+     "at": {
+      "ch": "23",
+      "book": "0"
+     },
+     "id": "s2",
+     "on": true,
+     "label": "Dead (killed by Verity through Fitz)"
+    }
+   ],
+   "mainArt": "i84kp6od7gn"
+  },
+  "f-girldragon": {
+   "id": "f-girldragon",
+   "aka": "",
+   "art": [
+    {
+     "id": "s6fdzjrgf2e",
+     "img": {
+      "h": 387,
+      "w": 259,
+      "z": 1,
+      "fx": 50,
+      "fy": 50,
+      "path": "ceca83b9f6b4aa95ecbdabe67411ceab.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@radiohyo",
+       "label": "Tumblr"
+      }
+     ],
+     "artist": "radiohyo"
+    }
+   ],
+   "img": {
+    "h": 387,
+    "w": 259,
+    "z": 1,
+    "fx": 50,
+    "fy": 50,
+    "path": "ceca83b9f6b4aa95ecbdabe67411ceab.jpg"
+   },
+   "desc": "A stone carving of a girl astride a dragon, half-finished and strangely alive.",
+   "name": "Girl-on-a-Dragon",
+   "first": {
+    "ch": "30",
+    "book": "2"
+   },
+   "group": "Dragons",
+   "alinks": [
+    {
+     "url": "https://@radiohyo",
+     "label": "Tumblr"
+    }
+   ],
+   "artist": "radiohyo",
+   "parent": "",
+   "states": [
+    {
+     "at": {
+      "ch": "39",
+      "book": "2"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Awake"
+    }
+   ],
+   "mainArt": "s6fdzjrgf2e"
+  },
+  "f-grace": {
+   "id": "f-grace",
+   "aka": "",
+   "art": [
+    {
+     "id": "isgyysqop9z",
+     "img": {
+      "h": 151,
+      "w": 186,
+      "z": 1,
+      "fx": 50,
+      "fy": 50,
+      "path": "29ab9a41163bc4946e46d8d1408da023.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@miss-oranje",
+       "label": "Tumblr"
+      }
+     ],
+     "artist": "miss-oranje"
+    }
+   ],
+   "img": {
+    "h": 151,
+    "w": 186,
+    "z": 1,
+    "fx": 50,
+    "fy": 50,
+    "path": "29ab9a41163bc4946e46d8d1408da023.jpg"
+   },
+   "desc": "Kelvar's young new wife. Fitz wins her over by saving her little dog.",
+   "name": "Lady Grace",
+   "first": {
+    "ch": "8",
+    "book": "0"
+   },
+   "group": "Six Duchies nobles",
+   "alinks": [
+    {
+     "url": "https://@miss-oranje",
+     "label": "Tumblr"
+    }
+   ],
+   "artist": "miss-oranje",
+   "parent": "f-kelvar",
+   "states": [],
+   "mainArt": "isgyysqop9z",
+   "spouses": [
+    "f-kelvar"
+   ]
+  },
+  "f-hands": {
+   "id": "f-hands",
+   "desc": "Stable boy and Fitz's easy-going friend, later in charge of the Buckkeep stables.",
+   "name": "Hands",
+   "first": {
+    "ch": "2",
+    "book": "1"
+   },
+   "group": "Buckkeep",
+   "parent": "f-burrich",
+   "states": []
+  },
+  "f-hap": {
+   "id": "f-hap",
+   "aka": "Mishap",
+   "art": [
+    {
+     "id": "hcegta2hh71",
+     "img": {
+      "h": 289,
+      "w": 370,
+      "z": 1,
+      "fx": 50,
+      "fy": 50,
+      "path": "d84adf48a1f2603313d9e22443e370f9.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@heyitsrink",
+       "label": "Tumblr"
+      }
+     ],
+     "artist": "heyitsrink"
+    }
+   ],
+   "img": {
+    "h": 289,
+    "w": 370,
+    "z": 1,
+    "fx": 50,
+    "fy": 50,
+    "path": "d84adf48a1f2603313d9e22443e370f9.jpg"
+   },
+   "desc": "A foundling Starling brings to Fitz, who raises and teaches him.",
+   "name": "Hap",
+   "first": {
+    "ch": "41",
+    "book": "2"
+   },
+   "group": "Travellers",
+   "alinks": [
+    {
+     "url": "https://@heyitsrink",
+     "label": "Tumblr"
+    }
+   ],
+   "artist": "heyitsrink",
+   "parent": "f-fitz",
+   "states": [],
+   "mainArt": "hcegta2hh71"
+  },
+  "f-hilda": {
+   "id": "f-hilda",
+   "desc": "Black Rolf's bear and Wit-partner.",
+   "name": "Hilda",
+   "first": {
+    "ch": "6",
+    "book": "2"
+   },
+   "group": "Wit-beasts",
+   "parent": "f-rolf",
+   "states": []
+  },
+  "f-holly": {
+   "id": "f-holly",
+   "desc": "Black Rolf's partner, also Old Blood.",
+   "name": "Holly",
+   "first": {
+    "ch": "6",
+    "book": "2"
+   },
+   "group": "Old Blood",
+   "parent": "",
+   "states": [],
+   "spouses": [
+    "f-rolf"
+   ]
+  },
+  "f-jonqui": {
+   "id": "f-jonqui",
+   "desc": "Eyod's sister, a healer in Jhaampe who tends Fitz.",
+   "name": "Jonqui",
+   "first": {
+    "ch": "20",
+    "book": "0"
+   },
+   "group": "Mountain Kingdom",
+   "parent": "",
+   "states": []
+  },
+  "f-justin": {
+   "id": "f-justin",
+   "desc": "One of Galen's coterie, Serene's partner in attacking Fitz and draining the king.",
+   "name": "Justin",
+   "first": {
+    "ch": "21",
+    "book": "1"
+   },
+   "group": "Galen's coterie",
+   "parent": "f-galen",
+   "states": [
+    {
+     "at": {
+      "ch": "29",
+      "book": "1"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Dead"
+    }
+   ]
+  },
+  "f-kelvar": {
+   "id": "f-kelvar",
+   "desc": "Lord of Rippon who neglects his watchtowers. The target of Fitz's first assignment.",
+   "name": "Lord Kelvar",
+   "first": {
+    "ch": "8",
+    "book": "0"
+   },
+   "group": "Six Duchies nobles",
+   "parent": "",
+   "states": [],
+   "spouses": [
+    "f-grace"
+   ]
+  },
+  "f-kettle": {
+   "id": "f-kettle",
+   "aka": "Kestrel",
+   "art": [
+    {
+     "id": "3e9tylskkeg",
+     "img": {
+      "h": 220,
+      "w": 165,
+      "z": 1,
+      "fx": 50,
+      "fy": 50,
+      "path": "bd9154667492f528d1304ac14a860fe1.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@roostercrowned",
+       "label": "Tumblr"
+      }
+     ],
+     "artist": "roostercrowned"
+    }
+   ],
+   "img": {
+    "h": 220,
+    "w": 165,
+    "z": 1,
+    "fx": 50,
+    "fy": 50,
+    "path": "bd9154667492f528d1304ac14a860fe1.jpg"
+   },
+   "desc": "A sharp old woman from Buck who joins the journey, seeking the White Prophet. Secretly a Skill-user from an ancient coterie, exiled long ago.",
+   "name": "Kettle",
+   "first": {
+    "ch": "15",
+    "book": "2"
+   },
+   "group": "Old coterie",
+   "alinks": [
+    {
+     "url": "https://@roostercrowned",
+     "label": "Tumblr"
+    }
+   ],
+   "artist": "roostercrowned",
+   "parent": "",
+   "states": [
+    {
+     "at": {
+      "ch": "35",
+      "book": "2"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Revealed as Kestrel"
+    },
+    {
+     "at": {
+      "ch": "39",
+      "book": "2"
+     },
+     "id": "s2",
+     "on": true,
+     "label": "Joined Verity in the dragon"
+    }
+   ],
+   "mainArt": "3e9tylskkeg"
+  },
+  "f-kettricken": {
+   "id": "f-kettricken",
+   "aka": "Queen-in-Waiting, then Queen",
+   "art": [
+    {
+     "id": "im1v3g6fxka",
+     "img": {
+      "h": 640,
+      "w": 605,
+      "z": 1,
+      "fx": 50,
+      "fy": 50,
+      "path": "db72d6acffdfcb076fc85a98b9726a43.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://www.instagram.com/magali_villeneuve/?hl=en",
+       "label": "Instagram"
+      }
+     ],
+     "artist": "Magali Villeneuve"
+    }
+   ],
+   "img": {
+    "h": 640,
+    "w": 605,
+    "z": 1,
+    "fx": 50,
+    "fy": 50,
+    "path": "db72d6acffdfcb076fc85a98b9726a43.jpg"
+   },
+   "desc": "Mountain princess who marries Verity. Tall, direct, brave and out of place at Buckkeep. Becomes a queen her people follow, and Fitz's close ally.",
+   "name": "Kettricken",
+   "first": {
+    "ch": "20",
+    "book": "0"
+   },
+   "group": "Mountain Kingdom",
+   "alinks": [
+    {
+     "url": "https://www.instagram.com/magali_villeneuve/?hl=en",
+     "label": "Instagram"
+    }
+   ],
+   "artist": "Magali Villeneuve",
+   "parent": "f-eyod",
+   "states": [
+    {
+     "at": {
+      "ch": "23",
+      "book": "0"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Married to Verity"
+    },
+    {
+     "at": {
+      "ch": "22",
+      "book": "1"
+     },
+     "id": "s2",
+     "on": true,
+     "label": "Pregnant"
+    },
+    {
+     "at": {
+      "ch": "30",
+      "book": "1"
+     },
+     "id": "s3",
+     "on": true,
+     "label": "Fled to the Mountains"
+    },
+    {
+     "at": {
+      "ch": "20",
+      "book": "2"
+     },
+     "id": "s4",
+     "on": true,
+     "label": "Lost her baby"
+    },
+    {
+     "at": {
+      "ch": "40",
+      "book": "2"
+     },
+     "id": "s5",
+     "on": true,
+     "label": "Back at Buckkeep, pregnant with the heir"
+    }
+   ],
+   "mainArt": "im1v3g6fxka",
+   "parents": [
+    "f-eyod"
+   ],
+   "spouses": [
+    "f-verity"
+   ]
+  },
+  "f-lacey": {
+   "id": "f-lacey",
+   "aka": "",
+   "art": [
+    {
+     "id": "xcsumojmvdp",
+     "img": {
+      "h": 640,
+      "w": 578,
+      "z": 1,
+      "fx": 50,
+      "fy": 50,
+      "path": "f17eb7d600a1be979f48a0501b5c704e.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@hoskky",
+       "label": "Tumblr"
+      }
+     ],
+     "artist": "hoskky"
+    }
+   ],
+   "img": {
+    "h": 640,
+    "w": 578,
+    "z": 1,
+    "fx": 50,
+    "fy": 50,
+    "path": "f17eb7d600a1be979f48a0501b5c704e.jpg"
+   },
+   "desc": "Patience's maid. Looks like a fussy old servant, but is more capable and dangerous than she lets on.",
+   "name": "Lacey",
+   "first": {
+    "ch": "13",
+    "book": "0"
+   },
+   "group": "Buckkeep",
+   "alinks": [
+    {
+     "url": "https://@hoskky",
+     "label": "Tumblr"
+    }
+   ],
+   "artist": "hoskky",
+   "parent": "f-patience",
+   "states": [],
+   "mainArt": "xcsumojmvdp"
+  },
+  "f-molly": {
+   "id": "f-molly",
+   "aka": "Molly Nosebleed, Molly Chandler",
+   "art": [
+    {
+     "id": "9wn5cgosklq",
+     "img": {
+      "h": 538,
+      "w": 397,
+      "z": 1,
+      "fx": 50,
+      "fy": 50,
+      "path": "1aba2bde3bd2927d6544356f3b2f8110.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@cypressarts",
+       "label": "Tumblr"
+      }
+     ],
+     "artist": "cypressarts"
+    }
+   ],
+   "img": {
+    "h": 538,
+    "w": 397,
+    "z": 1,
+    "fx": 50,
+    "fy": 50,
+    "path": "1aba2bde3bd2927d6544356f3b2f8110.jpg"
+   },
+   "desc": "A candlemaker's daughter from Buckkeep Town with a drunk, violent father. Fitz's childhood friend and the love of his life. Keeps bees.",
+   "name": "Molly",
+   "first": {
+    "ch": "2",
+    "book": "0"
+   },
+   "group": "Buckkeep Town",
+   "alinks": [
+    {
+     "url": "https://@cypressarts",
+     "label": "Tumblr"
+    }
+   ],
+   "artist": "cypressarts",
+   "parent": "",
+   "states": [
+    {
+     "at": {
+      "ch": "12",
+      "book": "1"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Fitz's lover"
+    },
+    {
+     "at": {
+      "ch": "27",
+      "book": "1"
+     },
+     "id": "s2",
+     "on": true,
+     "label": "Left Fitz to protect their child"
+    },
+    {
+     "at": {
+      "ch": "11",
+      "book": "2"
+     },
+     "id": "s3",
+     "on": true,
+     "label": "Gave birth to Nettle"
+    }
+   ],
+   "mainArt": "9wn5cgosklq",
+   "spouses": [
+    "f-fitz",
+    "f-burrich"
+   ]
+  },
+  "f-nettle": {
+   "id": "f-nettle",
+   "aka": "",
+   "art": [
+    {
+     "id": "mpzw4eslvvt",
+     "img": {
+      "h": 640,
+      "w": 536,
+      "z": 1,
+      "fx": 54.7,
+      "fy": 18,
+      "path": "bcc19f15c19075e83c8539c5f69c05e8.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@mercyhaunt",
+       "label": "Tumblr"
+      }
+     ],
+     "artist": "mercyhaunt"
+    }
+   ],
+   "img": {
+    "h": 640,
+    "w": 536,
+    "z": 1,
+    "fx": 54.7,
+    "fy": 18,
+    "path": "bcc19f15c19075e83c8539c5f69c05e8.jpg"
+   },
+   "desc": "Fitz and Molly's daughter, born after Fitz is thought dead. Raised by Molly and Burrich.",
+   "name": "Nettle",
+   "first": {
+    "ch": "11",
+    "book": "2"
+   },
+   "group": "Farseers",
+   "alinks": [
+    {
+     "url": "https://@mercyhaunt",
+     "label": "Tumblr"
+    }
+   ],
+   "artist": "mercyhaunt",
+   "parent": "f-fitz",
+   "states": [
+    {
+     "at": {
+      "ch": "11",
+      "book": "2"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Born"
+    }
+   ],
+   "mainArt": "mpzw4eslvvt",
+   "parents": [
+    "f-fitz",
+    "f-molly"
+   ]
+  },
+  "f-nighteyes": {
+   "id": "f-nighteyes",
+   "aka": "",
+   "art": [
+    {
+     "id": "d2rpztr9b0x",
+     "img": {
+      "h": 457,
+      "w": 376,
+      "z": 1,
+      "fx": 50,
+      "fy": 50,
+      "path": "bb1b741c76fbd721f991ec081089198c.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://www.instagram.com/magali_villeneuve/?hl=en",
+       "label": "Instagram"
+      }
+     ],
+     "artist": "Magali Villeneuve"
+    }
+   ],
+   "img": {
+    "h": 457,
+    "w": 376,
+    "z": 1,
+    "fx": 50,
+    "fy": 50,
+    "path": "bb1b741c76fbd721f991ec081089198c.jpg"
+   },
+   "desc": "The wolf cub Fitz buys from a cage in Buckkeep Town. Grows into his Wit-partner, his brother and the funniest voice in the books.",
+   "name": "Nighteyes",
+   "first": {
+    "ch": "4",
+    "book": "1"
+   },
+   "group": "Wit-beasts",
+   "alinks": [
+    {
+     "url": "https://www.instagram.com/magali_villeneuve/?hl=en",
+     "label": "Instagram"
+    }
+   ],
+   "artist": "Magali Villeneuve",
+   "parent": "f-fitz",
+   "states": [
+    {
+     "at": {
+      "ch": "11",
+      "book": "1"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Named and bonded"
+    }
+   ],
+   "mainArt": "d2rpztr9b0x"
+  },
+  "f-nosy": {
+   "id": "f-nosy",
+   "aka": "",
+   "art": [
+    {
+     "id": "i1gj8dou8py",
+     "img": {
+      "h": 207,
+      "w": 261,
+      "z": 1,
+      "fx": 50,
+      "fy": 50,
+      "path": "430e7e687b5393e75f5ba2551512266e.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@eclecticsoulbanana",
+       "label": "Instagram"
+      }
+     ],
+     "artist": "eclecticsoulbanana"
+    }
+   ],
+   "img": {
+    "h": 207,
+    "w": 261,
+    "z": 1,
+    "fx": 50,
+    "fy": 50,
+    "path": "430e7e687b5393e75f5ba2551512266e.jpg"
+   },
+   "desc": "The puppy Fitz first bonds with as a small boy. Burrich takes him away; years later Fitz finds him among Rurisk's hounds.",
+   "name": "Nosy",
+   "first": {
+    "ch": "1",
+    "book": "0"
+   },
+   "group": "Wit-beasts",
+   "alinks": [
+    {
+     "url": "https://@eclecticsoulbanana",
+     "label": "Instagram"
+    }
+   ],
+   "artist": "eclecticsoulbanana",
+   "parent": "f-fitz",
+   "states": [
+    {
+     "at": {
+      "ch": "2",
+      "book": "0"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Taken away by Burrich"
+    },
+    {
+     "at": {
+      "ch": "24",
+      "book": "0"
+     },
+     "id": "s2",
+     "on": true,
+     "label": "Dead"
+    }
+   ],
+   "mainArt": "i1gj8dou8py"
+  },
+  "f-patience": {
+   "id": "f-patience",
+   "aka": "",
+   "art": [
+    {
+     "id": "jtoe572q7tp",
+     "img": {
+      "h": 424,
+      "w": 276,
+      "z": 1,
+      "fx": 52.4,
+      "fy": 0,
+      "path": "cc69925ba60dd6a848b9952bafc39675.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@runmien",
+       "label": "Instagram"
+      }
+     ],
+     "artist": "runmien"
+    }
+   ],
+   "img": {
+    "h": 424,
+    "w": 276,
+    "z": 1,
+    "fx": 52.4,
+    "fy": 0,
+    "path": "cc69925ba60dd6a848b9952bafc39675.jpg"
+   },
+   "desc": "Chivalry's eccentric widow. Childless, she takes an interest in Fitz, wins him the right to learn the Skill and gives him Chivalry's earring. Once loved Burrich. Ends up running Tradeford.",
+   "name": "Lady Patience",
+   "first": {
+    "ch": "12",
+    "book": "0"
+   },
+   "group": "Farseers",
+   "alinks": [
+    {
+     "url": "https://@runmien",
+     "label": "Instagram"
+    }
+   ],
+   "artist": "runmien",
+   "parent": "",
+   "states": [
+    {
+     "at": {
+      "ch": "41",
+      "book": "2"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Rules Tradeford"
+    }
+   ],
+   "mainArt": "jtoe572q7tp",
+   "spouses": [
+    "f-chivalry"
+   ]
+  },
+  "f-rawbread": {
+   "id": "f-rawbread",
+   "aka": "",
+   "art": [
+    {
+     "id": "0smh3rcjajg",
+     "img": {
+      "h": 225,
+      "w": 378,
+      "z": 1.15,
+      "fx": 93.2,
+      "fy": 47.8,
+      "path": "7cbc88e65fa0f26a08eb1d8ac6146be4.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@perplexingly",
+       "label": "Tumblr"
+      }
+     ],
+     "artist": "perplexingly"
+    }
+   ],
+   "img": {
+    "h": 225,
+    "w": 378,
+    "z": 1.15,
+    "fx": 93.2,
+    "fy": 47.8,
+    "path": "7cbc88e65fa0f26a08eb1d8ac6146be4.jpg"
+   },
+   "desc": "Leader of the Outislanders behind the Red-Ship raids and the Forgings.",
+   "name": "Kebal Rawbread",
+   "first": {
+    "ch": "36",
+    "book": "2"
+   },
+   "group": "Red-Ship Raiders",
+   "alinks": [
+    {
+     "url": "https://@perplexingly",
+     "label": "Tumblr"
+    }
+   ],
+   "artist": "perplexingly",
+   "parent": "",
+   "states": [],
+   "mainArt": "0smh3rcjajg"
+  },
+  "f-regal": {
+   "id": "f-regal",
+   "aka": "Later King Regal",
+   "art": [
+    {
+     "id": "30cxv140aqw",
+     "img": {
+      "h": 505,
+      "w": 385,
+      "z": 1,
+      "fx": 50,
+      "fy": 50,
+      "path": "0f1983ec6eab18f825627766846df480.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@arleniansdoodles",
+       "label": "Tumblr"
+      }
+     ],
+     "artist": "arleniansdoodles"
+    }
+   ],
+   "img": {
+    "h": 505,
+    "w": 385,
+    "z": 1,
+    "fx": 50,
+    "fy": 50,
+    "path": "0f1983ec6eab18f825627766846df480.jpg"
+   },
+   "desc": "Shrewd's youngest son, by Queen Desire. Vain, scheming and Fitz's great enemy. Wants Fitz dead from the start, drugs his father, seizes the throne and moves the court inland to Tradeford.",
+   "name": "Prince Regal",
+   "first": {
+    "ch": "1",
+    "book": "0"
+   },
+   "group": "Farseers",
+   "alinks": [
+    {
+     "url": "https://@arleniansdoodles",
+     "label": "Tumblr"
+    }
+   ],
+   "artist": "arleniansdoodles",
+   "parent": "f-shrewd",
+   "states": [
+    {
+     "at": {
+      "ch": "29",
+      "book": "1"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Named King-in-Waiting"
+    },
+    {
+     "at": {
+      "ch": "33",
+      "book": "1"
+     },
+     "id": "s2",
+     "on": true,
+     "label": "Crowned king"
+    },
+    {
+     "at": {
+      "ch": "40",
+      "book": "2"
+     },
+     "id": "s3",
+     "on": true,
+     "label": "Skill-bound to serve Kettricken"
+    },
+    {
+     "at": {
+      "ch": "40",
+      "book": "2"
+     },
+     "id": "s4",
+     "on": true,
+     "label": "Dead"
+    }
+   ],
+   "mainArt": "30cxv140aqw",
+   "parents": [
+    "f-shrewd"
+   ]
+  },
+  "f-rolf": {
+   "id": "f-rolf",
+   "desc": "An Old Blood (Witted) man who teaches Fitz what the Wit really is and predicts he'll come back.",
+   "name": "Black Rolf",
+   "first": {
+    "ch": "6",
+    "book": "2"
+   },
+   "group": "Old Blood",
+   "parent": "",
+   "states": [],
+   "spouses": [
+    "f-holly"
+   ]
+  },
+  "f-rosemary": {
+   "id": "f-rosemary",
+   "aka": "",
+   "art": [
+    {
+     "id": "y7baqt9ac9s",
+     "img": {
+      "h": 597,
+      "w": 390,
+      "z": 1,
+      "fx": 50,
+      "fy": 50,
+      "path": "a9b5c719c7494b726e53f28c85945d57.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@sirguyofnothing",
+       "label": "Tumblr"
+      }
+     ],
+     "artist": "sirguyofnothing"
+    }
+   ],
+   "img": {
+    "h": 597,
+    "w": 390,
+    "z": 1,
+    "fx": 50,
+    "fy": 50,
+    "path": "a9b5c719c7494b726e53f28c85945d57.jpg"
+   },
+   "desc": "Kettricken's young serving girl.",
+   "name": "Rosemary",
+   "first": {
+    "ch": "29",
+    "book": "1"
+   },
+   "group": "Buckkeep",
+   "alinks": [
+    {
+     "url": "https://@sirguyofnothing",
+     "label": "Tumblr"
+    }
+   ],
+   "artist": "sirguyofnothing",
+   "parent": "f-kettricken",
+   "states": [
+    {
+     "at": {
+      "ch": "30",
+      "book": "1"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Revealed as Regal's spy"
+    }
+   ],
+   "mainArt": "y7baqt9ac9s"
+  },
+  "f-rurisk": {
+   "id": "f-rurisk",
+   "desc": "Kettricken's brother and Eyod's heir. Knew and admired Chivalry. Fitz is sent to kill him, but Regal gets there first.",
+   "name": "Prince Rurisk",
+   "first": {
+    "ch": "20",
+    "book": "0"
+   },
+   "group": "Mountain Kingdom",
+   "parent": "f-eyod",
+   "states": [
+    {
+     "at": {
+      "ch": "22",
+      "book": "0"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Dead (poisoned by Regal's plot)"
+    }
+   ],
+   "parents": [
+    "f-eyod"
+   ]
+  },
+  "f-serene": {
+   "id": "f-serene",
+   "aka": "",
+   "art": [
+    {
+     "id": "d2qgxplb984",
+     "img": {
+      "h": 355,
+      "w": 358,
+      "z": 1,
+      "fx": 50,
+      "fy": 50,
+      "path": "10c823aaa4f26c81e603e6ff57d9887c.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@miss-oranje",
+       "label": "Tumblr"
+      }
+     ],
+     "artist": "miss-oranje"
+    }
+   ],
+   "img": {
+    "h": 355,
+    "w": 358,
+    "z": 1,
+    "fx": 50,
+    "fy": 50,
+    "path": "10c823aaa4f26c81e603e6ff57d9887c.jpg"
+   },
+   "desc": "Galen's devoted student and successor as Skill-leader. Despises Fitz and helps drain Shrewd.",
+   "name": "Serene",
+   "first": {
+    "ch": "5",
+    "book": "1"
+   },
+   "group": "Galen's coterie",
+   "alinks": [
+    {
+     "url": "https://@miss-oranje",
+     "label": "Tumblr"
+    }
+   ],
+   "artist": "miss-oranje",
+   "parent": "f-galen",
+   "states": [
+    {
+     "at": {
+      "ch": "29",
+      "book": "1"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Dead"
+    }
+   ],
+   "mainArt": "d2qgxplb984"
+  },
+  "f-shrewd": {
+   "id": "f-shrewd",
+   "aka": "",
+   "art": [
+    {
+     "id": "j8u0o0aiovn",
+     "img": {
+      "h": 571,
+      "w": 616,
+      "z": 1,
+      "fx": 82.9,
+      "fy": 49.4,
+      "path": "dc5aff51fc3e5d7782b5e871cb3dc3b3.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@TheBardBug",
+       "label": "@TheBardBug"
+      }
+     ],
+     "artist": "TheBardBug"
+    }
+   ],
+   "img": {
+    "h": 571,
+    "w": 616,
+    "z": 1,
+    "fx": 82.9,
+    "fy": 49.4,
+    "path": "dc5aff51fc3e5d7782b5e871cb3dc3b3.jpg"
+   },
+   "desc": "King of the Six Duchies and Fitz's grandfather. Shrewd by name and nature: he takes Fitz into his service and has him trained as an assassin. Slowly drugged and drained under Regal's influence.",
+   "name": "King Shrewd",
+   "first": {
+    "ch": "3",
+    "book": "0"
+   },
+   "group": "Farseers",
+   "alinks": [
+    {
+     "url": "https://@TheBardBug",
+     "label": "@TheBardBug"
+    }
+   ],
+   "artist": "TheBardBug",
+   "parent": "",
+   "states": [
+    {
+     "at": {
+      "ch": "7",
+      "book": "1"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Drugged and failing"
+    },
+    {
+     "at": {
+      "ch": "29",
+      "book": "1"
+     },
+     "id": "s2",
+     "on": true,
+     "label": "Dead"
+    }
+   ],
+   "mainArt": "j8u0o0aiovn"
+  },
+  "f-sleet": {
+   "id": "f-sleet",
+   "desc": "Holly's hawk and Wit-partner, who carries a warning to Fitz.",
+   "name": "Sleet",
+   "first": {
+    "ch": "6",
+    "book": "2"
+   },
+   "group": "Wit-beasts",
+   "parent": "f-holly",
+   "states": []
+  },
+  "f-smithy": {
+   "id": "f-smithy",
+   "aka": "",
+   "art": [
+    {
+     "id": "i6ibupv3ean",
+     "img": {
+      "h": 96,
+      "w": 190,
+      "z": 1,
+      "fx": 48.4,
+      "fy": 53.1,
+      "path": "b54c7a09e8f98dbd3d71618de3143558.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@arcadiiian",
+       "label": "Tumblr"
+      }
+     ],
+     "artist": "arcadiiian"
+    }
+   ],
+   "img": {
+    "h": 96,
+    "w": 190,
+    "z": 1,
+    "fx": 48.4,
+    "fy": 53.1,
+    "path": "b54c7a09e8f98dbd3d71618de3143558.jpg"
+   },
+   "desc": "The puppy Patience gives Fitz. Their Wit-bond saves Fitz from Galen and dies with Smithy.",
+   "name": "Smithy",
+   "first": {
+    "ch": "13",
+    "book": "0"
+   },
+   "group": "Wit-beasts",
+   "alinks": [
+    {
+     "url": "https://@arcadiiian",
+     "label": "Tumblr"
+    }
+   ],
+   "artist": "arcadiiian",
+   "parent": "f-fitz",
+   "states": [
+    {
+     "at": {
+      "ch": "17",
+      "book": "0"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Dead"
+    }
+   ],
+   "mainArt": "i6ibupv3ean"
+  },
+  "f-starling": {
+   "id": "f-starling",
+   "aka": "",
+   "art": [
+    {
+     "id": "3vccawxpa8v",
+     "img": {
+      "h": 640,
+      "w": 486,
+      "z": 1,
+      "fx": 50,
+      "fy": 50,
+      "path": "de56e569821f86cae0a433f9b491550c.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://www.instagram.com/magali_villeneuve/?hl=en",
+       "label": "Instagram"
+      }
+     ],
+     "artist": "Magali Villeneuve"
+    }
+   ],
+   "img": {
+    "h": 640,
+    "w": 486,
+    "z": 1,
+    "fx": 50,
+    "fy": 50,
+    "path": "de56e569821f86cae0a433f9b491550c.jpg"
+   },
+   "desc": "A minstrel who attaches herself to Fitz, hoping to witness a song worth making. Travels with the quest party.",
+   "name": "Starling Birdsong",
+   "first": {
+    "ch": "11",
+    "book": "2"
+   },
+   "group": "Travellers",
+   "alinks": [
+    {
+     "url": "https://www.instagram.com/magali_villeneuve/?hl=en",
+     "label": "Instagram"
+    }
+   ],
+   "artist": "Magali Villeneuve",
+   "parent": "",
+   "states": [
+    {
+     "at": {
+      "ch": "17",
+      "book": "2"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Fingers broken by Burl"
+    }
+   ],
+   "mainArt": "3vccawxpa8v"
+  },
+  "f-verity": {
+   "id": "f-verity",
+   "aka": "King-in-Waiting, later King Verity",
+   "art": [
+    {
+     "id": "0pwgepg2468",
+     "img": {
+      "h": 640,
+      "w": 518,
+      "z": 1,
+      "fx": 50,
+      "fy": 50,
+      "path": "cf6b25d1d6139a5b18821f0aca3c4456.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://www.instagram.com/magali_villeneuve/?hl=en",
+       "label": "Instagram"
+      }
+     ],
+     "artist": "Magali Villeneuve"
+    }
+   ],
+   "img": {
+    "h": 640,
+    "w": 518,
+    "z": 1,
+    "fx": 50,
+    "fy": 50,
+    "path": "cf6b25d1d6139a5b18821f0aca3c4456.jpg"
+   },
+   "desc": "Shrewd's second son, blunt and honest, who burns himself out using the Skill against the Red Ships. Fitz's uncle, Skill-partner and king. Goes into the mountains to find the Elderlings and ends up carving a dragon and becoming one.",
+   "name": "Prince Verity",
+   "first": {
+    "ch": "1",
+    "book": "0"
+   },
+   "group": "Farseers",
+   "alinks": [
+    {
+     "url": "https://www.instagram.com/magali_villeneuve/?hl=en",
+     "label": "Instagram"
+    }
+   ],
+   "artist": "Magali Villeneuve",
+   "parent": "f-shrewd",
+   "states": [
+    {
+     "at": {
+      "ch": "1",
+      "book": "0"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "King-in-Waiting"
+    },
+    {
+     "at": {
+      "ch": "23",
+      "book": "0"
+     },
+     "id": "s2",
+     "on": true,
+     "label": "Married to Kettricken"
+    },
+    {
+     "at": {
+      "ch": "19",
+      "book": "1"
+     },
+     "id": "s3",
+     "on": true,
+     "label": "Left to seek the Elderlings"
+    },
+    {
+     "at": {
+      "ch": "39",
+      "book": "2"
+     },
+     "id": "s4",
+     "on": true,
+     "label": "Became a dragon"
+    }
+   ],
+   "mainArt": "0pwgepg2468",
+   "parents": [
+    "f-shrewd"
+   ],
+   "spouses": [
+    "f-kettricken"
+   ]
+  },
+  "f-wallace": {
+   "id": "f-wallace",
+   "desc": "Shrewd's new attendant, Regal's man, who keeps the king drugged and guards his door.",
+   "name": "Wallace",
+   "first": {
+    "ch": "5",
+    "book": "1"
+   },
+   "group": "Buckkeep",
+   "parent": "f-regal",
+   "states": [
+    {
+     "at": {
+      "ch": "7",
+      "book": "1"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Drugging Shrewd"
+    }
+   ]
+  },
+  "f-will": {
+   "id": "f-will",
+   "aka": "",
+   "art": [
+    {
+     "id": "xq532m4cwvi",
+     "img": {
+      "h": 456,
+      "w": 550,
+      "z": 1,
+      "fx": 50,
+      "fy": 50,
+      "path": "38ab9f86ca3e3ca9a7554801f3ecb52c.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@els-moonleaf",
+       "label": "Tumblr"
+      }
+     ],
+     "artist": "els-moonleaf"
+    }
+   ],
+   "img": {
+    "h": 456,
+    "w": 550,
+    "z": 1,
+    "fx": 50,
+    "fy": 50,
+    "path": "38ab9f86ca3e3ca9a7554801f3ecb52c.jpg"
+   },
+   "desc": "The most dangerous of Regal's Skilled. Stalks Fitz through the Skill and through other people's senses across the whole quest.",
+   "name": "Will",
+   "first": {
+    "ch": "22",
+    "book": "1"
+   },
+   "group": "Galen's coterie",
+   "alinks": [
+    {
+     "url": "https://@els-moonleaf",
+     "label": "Tumblr"
+    }
+   ],
+   "artist": "els-moonleaf",
+   "parent": "f-galen",
+   "states": [
+    {
+     "at": {
+      "ch": "32",
+      "book": "1"
+     },
+     "id": "s1",
+     "on": true,
+     "label": "Poisoned and weakened"
+    },
+    {
+     "at": {
+      "ch": "40",
+      "book": "2"
+     },
+     "id": "s2",
+     "on": true,
+     "label": "Dead"
+    }
+   ],
+   "mainArt": "xq532m4cwvi"
+  },
+  "gankis": {
+   "x": -720,
+   "y": 70,
+   "id": "gankis",
+   "desc": "Older sailor on the Marietta, full of island lore. Went ashore with Kennit and gathered treasures for him.",
+   "name": "Gankis",
+   "first": {
+    "ch": "1",
+    "book": "3"
+   },
+   "group": "Pirates",
+   "parent": "kennit",
+   "states": []
+  },
+  "ivro": {
+   "id": "ivro",
+   "aka": "Tattoo artist",
+   "desc": "Divvytown's tattoo artist and Kennit's favourite. Scolds Kennit for getting tattoos only to have them destroyed afterwards.",
+   "name": "Ivro",
+   "first": {
+    "ch": "4",
+    "book": "3"
+   },
+   "group": "Divvytown",
+   "parent": "",
+   "states": []
+  },
+  "keffria": {
+   "id": "keffria",
+   "aka": "Née Vestrit",
+   "art": [
+    {
+     "id": "0ejc533mu1e",
+     "img": {
+      "h": 640,
+      "w": 640,
+      "z": 1,
+      "fx": 50,
+      "fy": 50,
+      "path": "367732655bbd005a9343bd158b14ac55.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@mariajamel",
+       "label": "Tumblr"
+      }
+     ],
+     "artist": "mariajamel"
+    }
+   ],
+   "img": {
+    "h": 640,
+    "w": 640,
+    "z": 1,
+    "fx": 50,
+    "fy": 50,
+    "path": "367732655bbd005a9343bd158b14ac55.jpg"
+   },
+   "desc": "Ephron's elder daughter, Althea's sister, Kyle's wife and Wintrow's mother. Only mentioned so far.",
+   "name": "Keffria Haven",
+   "first": {
+    "ch": "2",
+    "book": "3"
+   },
+   "group": "Vestrit family",
+   "alinks": [
+    {
+     "url": "https://@mariajamel",
+     "label": "Tumblr"
+    }
+   ],
+   "artist": "mariajamel",
+   "parent": "ephron",
+   "states": [],
+   "mainArt": "0ejc533mu1e",
+   "parents": [
+    "ephron",
+    "ronica"
+   ],
+   "spouses": [
+    "kyle"
+   ]
+  },
+  "kennit": {
+   "id": "kennit",
+   "aka": "Captain of the Marietta",
+   "art": [
+    {
+     "id": "7mu63rsp2qp",
+     "img": {
+      "h": 640,
+      "w": 474,
+      "z": 1,
+      "fx": 50,
+      "fy": 50,
+      "path": "133023fd7b78c2625fb4a2cb7d5da82b.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@A6A7",
+       "label": "Deviant Art"
+      }
+     ],
+     "artist": "A6A7"
+    }
+   ],
+   "img": {
+    "h": 640,
+    "w": 474,
+    "z": 1,
+    "fx": 50,
+    "fy": 50,
+    "path": "133023fd7b78c2625fb4a2cb7d5da82b.jpg"
+   },
+   "desc": "Clever, cold pirate captain who wants to be king of the Pirate Isles. Visited Others' Island for a prophecy and outwitted an Other.",
+   "name": "Kennit",
+   "first": {
+    "ch": "1",
+    "book": "3"
+   },
+   "group": "Pirates",
+   "alinks": [
+    {
+     "url": "https://@A6A7",
+     "label": "Deviant Art"
+    }
+   ],
+   "artist": "A6A7",
+   "parent": "",
+   "states": [
+    {
+     "at": {
+      "ch": "1",
+      "book": "3"
+     },
+     "id": "k1",
+     "on": true,
+     "label": "Received his prophecy"
+    }
+   ],
+   "mainArt": "7mu63rsp2qp"
+  },
+  "kyle": {
+   "id": "kyle",
+   "aka": "",
+   "art": [
+    {
+     "id": "sa9drgss16b",
+     "img": {
+      "h": 640,
+      "w": 271,
+      "z": 1.6,
+      "fx": 67.6,
+      "fy": 0.4,
+      "path": "a52aaf491a0a6f691c76ba423e5f4307.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://www.instagram.com/starling.illu",
+       "label": "Instagram"
+      }
+     ],
+     "artist": "starling.illu"
+    }
+   ],
+   "img": {
+    "h": 640,
+    "w": 271,
+    "z": 1.6,
+    "fx": 67.6,
+    "fy": 0.4,
+    "path": "a52aaf491a0a6f691c76ba423e5f4307.jpg"
+   },
+   "desc": "Married into the Vestrits. Took command of the Vivacia when Ephron fell ill. Harsh and money-minded; plans to put one of his sons aboard in Althea's place.",
+   "name": "Kyle Haven",
+   "first": {
+    "ch": "2",
+    "book": "3"
+   },
+   "group": "Vestrit family",
+   "alinks": [
+    {
+     "url": "https://www.instagram.com/starling.illu",
+     "label": "Instagram"
+    }
+   ],
+   "artist": "starling.illu",
+   "parent": "",
+   "states": [
+    {
+     "at": {
+      "ch": "2",
+      "book": "3"
+     },
+     "id": "ky1",
+     "on": true,
+     "label": "Acting captain of the Vivacia"
+    }
+   ],
+   "mainArt": "sa9drgss16b",
+   "spouses": [
+    "keffria"
+   ]
+  },
+  "maulkin": {
+   "id": "maulkin",
+   "aka": "",
+   "art": [
+    {
+     "id": "emtp4a5vtvr",
+     "img": {
+      "h": 429,
+      "w": 640,
+      "z": 1,
+      "fx": 0,
+      "fy": 59.4,
+      "path": "e558358d54ad834a0754da3f32b437ab.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://www.deviantart.com/penny-dragon/gallery",
+       "label": "DevianArt"
+      }
+     ],
+     "artist": "Penny-Dragon"
+    }
+   ],
+   "img": {
+    "h": 429,
+    "w": 640,
+    "z": 1,
+    "fx": 0,
+    "fy": 59.4,
+    "path": "e558358d54ad834a0754da3f32b437ab.jpg"
+   },
+   "desc": "Leader of a tangle of sea serpents. His golden false-eyes mark him as one who carries ancient memories, though they're hazy. Leads the tangle north toward something he only half remembers.",
+   "name": "Maulkin",
+   "first": {
+    "ch": "0",
+    "book": "3"
+   },
+   "group": "Sea serpents",
+   "alinks": [
+    {
+     "url": "https://www.deviantart.com/penny-dragon/gallery",
+     "label": "DevianArt"
+    }
+   ],
+   "artist": "Penny-Dragon",
+   "parent": "",
+   "states": [],
+   "mainArt": "emtp4a5vtvr"
+  },
+  "mingsley": {
+   "x": 720,
+   "y": 410,
+   "id": "mingsley",
+   "desc": "An outsider moving into Bingtown. Wants to buy Paragon and break him up for salvage.",
+   "name": "Mingsley",
+   "first": {
+    "ch": "2",
+    "book": "3"
+   },
+   "group": "Newcomers",
+   "states": []
+  },
+  "others": {
+   "x": -720,
+   "y": -110,
+   "id": "others",
+   "aka": "Beings of Others' Island",
+   "desc": "Non-human creatures the island is named after. One tried to bewitch Kennit while giving him the answer he came for.",
+   "name": "The Others",
+   "first": {
+    "ch": "1",
+    "book": "3"
+   },
+   "group": "Others' Island",
+   "states": []
+  },
+  "paragon": {
+   "id": "paragon",
+   "aka": "The mad ship",
+   "art": [
+    {
+     "id": "5qim6ykye8r",
+     "img": {
+      "h": 640,
+      "w": 444,
+      "z": 1,
+      "fx": 50,
+      "fy": 50,
+      "path": "b58d714efc8620f0bfe5262630301ebf.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@corpseinthesky",
+       "label": "Instagram"
+      }
+     ],
+     "artist": "corpseinthesky"
+    }
+   ],
+   "img": {
+    "h": 640,
+    "w": 444,
+    "z": 1,
+    "fx": 50,
+    "fy": 50,
+    "path": "b58d714efc8620f0bfe5262630301ebf.jpg"
+   },
+   "desc": "A liveship hauled up on the beach and left there. His figurehead's face has been hacked so he is blind, and his crews kept dying.",
+   "name": "Paragon",
+   "first": {
+    "ch": "2",
+    "book": "3"
+   },
+   "group": "Liveships",
+   "alinks": [
+    {
+     "url": "https://@corpseinthesky",
+     "label": "Instagram"
+    }
+   ],
+   "artist": "corpseinthesky",
+   "parent": "",
+   "states": [
+    {
+     "at": {
+      "ch": "2",
+      "book": "3"
+     },
+     "id": "p1",
+     "on": true,
+     "label": "Beached"
+    },
+    {
+     "at": {
+      "ch": "2",
+      "book": "3"
+     },
+     "id": "p2",
+     "on": true,
+     "label": "Blinded"
+    }
+   ],
+   "mainArt": "5qim6ykye8r"
+  },
+  "rache": {
+   "id": "rache",
+   "desc": "A servant Davad Restart sent to help nurse Ephron. Ronica thinks she has done a poor job of it.",
+   "name": "Rache",
+   "first": {
+    "ch": "3",
+    "book": "3"
+   },
+   "group": "Servants",
+   "parent": "davad",
+   "states": []
+  },
+  "ronica": {
+   "id": "ronica",
+   "aka": "",
+   "art": [
+    {
+     "id": "wq4agn1jszv",
+     "img": {
+      "h": 469,
+      "w": 364,
+      "z": 1,
+      "fx": 50,
+      "fy": 50,
+      "path": "9d8b96be73651124c4d931f3fe05d810.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@sillysparrow",
+       "label": "Tumblr"
+      }
+     ],
+     "artist": "sillysparrow"
+    }
+   ],
+   "img": {
+    "h": 469,
+    "w": 364,
+    "z": 1,
+    "fx": 50,
+    "fy": 50,
+    "path": "9d8b96be73651124c4d931f3fe05d810.jpg"
+   },
+   "desc": "Ephron's wife and the mother of Keffria and Althea. Runs the Vestrit estate while Ephron is at sea, and is fiercely proud of Bingtown's old ways. Nursing her dying husband as the family's money runs low.",
+   "name": "Ronica Vestrit",
+   "first": {
+    "ch": "3",
+    "book": "3"
+   },
+   "group": "Vestrit family",
+   "alinks": [
+    {
+     "url": "https://@sillysparrow",
+     "label": "Tumblr"
+    }
+   ],
+   "artist": "sillysparrow",
+   "parent": "",
+   "states": [
+    {
+     "at": {
+      "ch": "3",
+      "book": "3"
+     },
+     "id": "r1",
+     "on": true,
+     "label": "Nursing a dying husband"
+    }
+   ],
+   "mainArt": "wq4agn1jszv",
+   "spouses": [
+    "ephron"
+   ]
+  },
+  "sorcor": {
+   "id": "sorcor",
+   "aka": "First mate of the Marietta",
+   "art": [
+    {
+     "id": "wqz8mlsq06k",
+     "img": {
+      "h": 559,
+      "w": 390,
+      "z": 1.6,
+      "fx": 63.1,
+      "fy": 0,
+      "path": "5b6e9cd18495c4da62e4d970fa3114aa.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://@hoskky",
+       "label": "Tumblr"
+      }
+     ],
+     "artist": "hoskky"
+    }
+   ],
+   "img": {
+    "h": 559,
+    "w": 390,
+    "z": 1.6,
+    "fx": 63.1,
+    "fy": 0,
+    "path": "5b6e9cd18495c4da62e4d970fa3114aa.jpg"
+   },
+   "desc": "Kennit's first mate on the Marietta. Practical and loyal, and sceptical of Kennit's dream of ruling the pirates: he thinks Divvytown's people just want to stay free.",
+   "name": "Sorcor",
+   "first": {
+    "ch": "4",
+    "book": "3"
+   },
+   "group": "Pirates",
+   "alinks": [
+    {
+     "url": "https://@hoskky",
+     "label": "Tumblr"
+    }
+   ],
+   "artist": "hoskky",
+   "parent": "kennit",
+   "states": [],
+   "mainArt": "wqz8mlsq06k",
+   "parents": [],
+   "spouses": []
+  },
+  "vivacia": {
+   "id": "vivacia",
+   "aka": "",
+   "art": [
+    {
+     "id": "uip2bkk1gb3",
+     "img": {
+      "h": 363,
+      "w": 536,
+      "z": 1.2,
+      "fx": 95.4,
+      "fy": 47.5,
+      "path": "9a6239915277f10d63a93a377f10ea29.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://www.john-howe.com/portfolio/gallery/",
+       "label": "Portfolio"
+      }
+     ],
+     "artist": "John Howe"
+    }
+   ],
+   "img": {
+    "h": 363,
+    "w": 536,
+    "z": 1.2,
+    "fx": 95.4,
+    "fy": 47.5,
+    "path": "9a6239915277f10d63a93a377f10ea29.jpg"
+   },
+   "desc": "The Vestrit family's liveship, built of wizardwood. Not awake yet: a liveship quickens once three generations of its family have died aboard.",
+   "name": "Vivacia",
+   "first": {
+    "ch": "2",
+    "book": "3"
+   },
+   "group": "Liveships",
+   "alinks": [
+    {
+     "url": "https://www.john-howe.com/portfolio/gallery/",
+     "label": "Portfolio"
+    }
+   ],
+   "artist": "John Howe",
+   "parent": "",
+   "states": [
+    {
+     "at": {
+      "ch": "6",
+      "book": "3"
+     },
+     "id": "v1",
+     "on": false,
+     "label": "Quickened (awake)"
+    }
+   ],
+   "mainArt": "uip2bkk1gb3"
+  },
+  "wintrow": {
+   "id": "wintrow",
+   "aka": "",
+   "art": [
+    {
+     "id": "bwkbxe93d62",
+     "img": {
+      "h": 640,
+      "w": 384,
+      "z": 1.65,
+      "fx": 44.3,
+      "fy": 0,
+      "path": "daa1bf6e88346fe7c06a6a4516610854.jpg"
+     },
+     "alinks": [
+      {
+       "url": "https://www.instagram.com/justinkimart/",
+       "label": "Instagram"
+      }
+     ],
+     "artist": "Justin Kim"
+    }
+   ],
+   "img": {
+    "h": 640,
+    "w": 384,
+    "z": 1.65,
+    "fx": 44.3,
+    "fy": 0,
+    "path": "daa1bf6e88346fe7c06a6a4516610854.jpg"
+   },
+   "desc": "About 13, training to be a priest of Sa and happiest working on stained glass. Called home to Bingtown because his grandfather Ephron is dying.",
+   "name": "Wintrow Haven",
+   "first": {
+    "ch": "1",
+    "book": "3"
+   },
+   "group": "Vestrit family",
+   "alinks": [
+    {
+     "url": "https://www.instagram.com/justinkimart/",
+     "label": "Instagram"
+    }
+   ],
+   "artist": "Justin Kim",
+   "parent": "keffria",
+   "states": [
+    {
+     "at": {
+      "ch": "1",
+      "book": "3"
+     },
+     "id": "w1",
+     "on": true,
+     "label": "Called home from the monastery"
+    }
+   ],
+   "mainArt": "bwkbxe93d62",
+   "parents": [
+    "keffria",
+    "kyle"
+   ]
+  }
+ },
+ "links": {
+  "fl01": {
+   "a": "f-shrewd",
+   "b": "f-chivalry",
+   "at": {
+    "ch": "1",
+    "book": "0"
+   },
+   "id": "fl01",
+   "type": "family",
+   "label": "father and son"
+  },
+  "fl02": {
+   "a": "f-shrewd",
+   "b": "f-verity",
+   "at": {
+    "ch": "1",
+    "book": "0"
+   },
+   "id": "fl02",
+   "type": "family",
+   "label": "father and son"
+  },
+  "fl03": {
+   "a": "f-shrewd",
+   "b": "f-regal",
+   "at": {
+    "ch": "1",
+    "book": "0"
+   },
+   "id": "fl03",
+   "type": "family",
+   "label": "father and son"
+  },
+  "fl04": {
+   "a": "f-chivalry",
+   "b": "f-fitz",
+   "at": {
+    "ch": "1",
+    "book": "0"
+   },
+   "id": "fl04",
+   "type": "family",
+   "label": "father (never met)"
+  },
+  "fl05": {
+   "a": "f-chivalry",
+   "b": "f-patience",
+   "at": {
+    "ch": "1",
+    "book": "0"
+   },
+   "id": "fl05",
+   "type": "love",
+   "label": "married"
+  },
+  "fl06": {
+   "a": "f-shrewd",
+   "b": "f-fitz",
+   "at": {
+    "ch": "3",
+    "book": "0"
+   },
+   "id": "fl06",
+   "type": "crew",
+   "label": "grandfather; Fitz is his sworn man"
+  },
+  "fl07": {
+   "a": "f-shrewd",
+   "b": "f-chade",
+   "at": {
+    "ch": "12",
+    "book": "0"
+   },
+   "id": "fl07",
+   "type": "family",
+   "label": "half-brothers"
+  },
+  "fl08": {
+   "a": "f-shrewd",
+   "b": "f-chade",
+   "at": {
+    "ch": "4",
+    "book": "0"
+   },
+   "id": "fl08",
+   "type": "crew",
+   "label": "king and his assassin"
+  },
+  "fl09": {
+   "a": "f-burrich",
+   "b": "f-fitz",
+   "at": {
+    "ch": "1",
+    "book": "0"
+   },
+   "id": "fl09",
+   "type": "mentor",
+   "label": "raised him in the stables"
+  },
+  "fl10": {
+   "a": "f-chade",
+   "b": "f-fitz",
+   "at": {
+    "ch": "4",
+    "book": "0"
+   },
+   "id": "fl10",
+   "type": "mentor",
+   "label": "teaches him to kill"
+  },
+  "fl11": {
+   "a": "f-verity",
+   "b": "f-fitz",
+   "at": {
+    "ch": "1",
+    "book": "0"
+   },
+   "id": "fl11",
+   "type": "family",
+   "label": "uncle and nephew"
+  },
+  "fl12": {
+   "a": "f-verity",
+   "b": "f-fitz",
+   "at": {
+    "ch": "23",
+    "book": "0"
+   },
+   "id": "fl12",
+   "type": "bond",
+   "label": "Skill-bond; Verity's command"
+  },
+  "fl13": {
+   "a": "f-regal",
+   "b": "f-fitz",
+   "at": {
+    "ch": "1",
+    "book": "0"
+   },
+   "id": "fl13",
+   "type": "enemy",
+   "label": "wants him dead"
+  },
+  "fl14": {
+   "a": "f-fitz",
+   "b": "f-molly",
+   "at": {
+    "ch": "2",
+    "book": "0"
+   },
+   "id": "fl14",
+   "type": "love",
+   "label": "childhood friend, then lover"
+  },
+  "fl15": {
+   "a": "f-fitz",
+   "b": "f-nettle",
+   "at": {
+    "ch": "11",
+    "book": "2"
+   },
+   "id": "fl15",
+   "type": "family",
+   "label": "father and daughter"
+  },
+  "fl16": {
+   "a": "f-molly",
+   "b": "f-nettle",
+   "at": {
+    "ch": "11",
+    "book": "2"
+   },
+   "id": "fl16",
+   "type": "family",
+   "label": "mother and daughter"
+  },
+  "fl17": {
+   "a": "f-burrich",
+   "b": "f-molly",
+   "at": {
+    "ch": "13",
+    "book": "2"
+   },
+   "id": "fl17",
+   "type": "love",
+   "label": "together, raising Nettle"
+  },
+  "fl18": {
+   "a": "f-fitz",
+   "b": "f-nosy",
+   "at": {
+    "ch": "1",
+    "book": "0"
+   },
+   "id": "fl18",
+   "type": "bond",
+   "label": "first Wit-bond"
+  },
+  "fl19": {
+   "a": "f-fitz",
+   "b": "f-smithy",
+   "at": {
+    "ch": "13",
+    "book": "0"
+   },
+   "id": "fl19",
+   "type": "bond",
+   "label": "Wit-bonded",
+   "until": {
+    "ch": "17",
+    "book": "0"
+   }
+  },
+  "fl20": {
+   "a": "f-fitz",
+   "b": "f-nighteyes",
+   "at": {
+    "ch": "11",
+    "book": "1"
+   },
+   "id": "fl20",
+   "type": "bond",
+   "label": "Wit-brothers"
+  },
+  "fl21": {
+   "a": "f-fitz",
+   "b": "f-fool",
+   "at": {
+    "ch": "3",
+    "book": "0"
+   },
+   "id": "fl21",
+   "type": "ally",
+   "label": "friends; Catalyst and White Prophet"
+  },
+  "fl22": {
+   "a": "f-fool",
+   "b": "f-shrewd",
+   "at": {
+    "ch": "3",
+    "book": "0"
+   },
+   "id": "fl22",
+   "type": "crew",
+   "label": "the king's fool"
+  },
+  "fl23": {
+   "a": "f-galen",
+   "b": "f-fitz",
+   "at": {
+    "ch": "14",
+    "book": "0"
+   },
+   "id": "fl23",
+   "type": "enemy",
+   "label": "abusive Skillmaster",
+   "until": {
+    "ch": "23",
+    "book": "0"
+   }
+  },
+  "fl24": {
+   "a": "f-galen",
+   "b": "f-regal",
+   "at": {
+    "ch": "14",
+    "book": "0"
+   },
+   "id": "fl24",
+   "type": "ally",
+   "label": "rumoured half-brothers; Regal's tool"
+  },
+  "fl25": {
+   "a": "f-burrich",
+   "b": "f-galen",
+   "at": {
+    "ch": "15",
+    "book": "0"
+   },
+   "id": "fl25",
+   "type": "enemy",
+   "label": "fought at the Witness Stones"
+  },
+  "fl26": {
+   "a": "f-burrich",
+   "b": "f-patience",
+   "at": {
+    "ch": "20",
+    "book": "1"
+   },
+   "id": "fl26",
+   "type": "love",
+   "label": "old love, never married"
+  },
+  "fl27": {
+   "a": "f-patience",
+   "b": "f-fitz",
+   "at": {
+    "ch": "12",
+    "book": "0"
+   },
+   "id": "fl27",
+   "type": "family",
+   "label": "stepmother figure"
+  },
+  "fl28": {
+   "a": "f-lacey",
+   "b": "f-patience",
+   "at": {
+    "ch": "13",
+    "book": "0"
+   },
+   "id": "fl28",
+   "type": "crew",
+   "label": "her maid"
+  },
+  "fl29": {
+   "a": "f-verity",
+   "b": "f-kettricken",
+   "at": {
+    "ch": "23",
+    "book": "0"
+   },
+   "id": "fl29",
+   "type": "love",
+   "label": "married"
+  },
+  "fl30": {
+   "a": "f-eyod",
+   "b": "f-kettricken",
+   "at": {
+    "ch": "20",
+    "book": "0"
+   },
+   "id": "fl30",
+   "type": "family",
+   "label": "father and daughter"
+  },
+  "fl31": {
+   "a": "f-eyod",
+   "b": "f-rurisk",
+   "at": {
+    "ch": "20",
+    "book": "0"
+   },
+   "id": "fl31",
+   "type": "family",
+   "label": "father and son"
+  },
+  "fl32": {
+   "a": "f-rurisk",
+   "b": "f-kettricken",
+   "at": {
+    "ch": "20",
+    "book": "0"
+   },
+   "id": "fl32",
+   "type": "family",
+   "label": "brother and sister"
+  },
+  "fl33": {
+   "a": "f-regal",
+   "b": "f-rurisk",
+   "at": {
+    "ch": "22",
+    "book": "0"
+   },
+   "id": "fl33",
+   "type": "enemy",
+   "label": "had him poisoned"
+  },
+  "fl34": {
+   "a": "f-fitz",
+   "b": "f-rurisk",
+   "at": {
+    "ch": "18",
+    "book": "0"
+   },
+   "id": "fl34",
+   "type": "mystery",
+   "label": "sent to kill him"
+  },
+  "fl35": {
+   "a": "f-fitz",
+   "b": "f-kettricken",
+   "at": {
+    "ch": "20",
+    "book": "0"
+   },
+   "id": "fl35",
+   "type": "ally",
+   "label": "her protector and adviser"
+  },
+  "fl36": {
+   "a": "f-fitz",
+   "b": "f-celerity",
+   "at": {
+    "ch": "17",
+    "book": "1"
+   },
+   "id": "fl36",
+   "type": "love",
+   "label": "political betrothal"
+  },
+  "fl37": {
+   "a": "f-brawndy",
+   "b": "f-celerity",
+   "at": {
+    "ch": "5",
+    "book": "1"
+   },
+   "id": "fl37",
+   "type": "family",
+   "label": "father and daughter"
+  },
+  "fl38": {
+   "a": "f-brawndy",
+   "b": "f-faith",
+   "at": {
+    "ch": "8",
+    "book": "2"
+   },
+   "id": "fl38",
+   "type": "family",
+   "label": "father and daughter"
+  },
+  "fl39": {
+   "a": "f-brawndy",
+   "b": "f-fitz",
+   "at": {
+    "ch": "28",
+    "book": "1"
+   },
+   "id": "fl39",
+   "type": "ally",
+   "label": "offers his fealty"
+  },
+  "fl40": {
+   "a": "f-kelvar",
+   "b": "f-grace",
+   "at": {
+    "ch": "8",
+    "book": "0"
+   },
+   "id": "fl40",
+   "type": "love",
+   "label": "married"
+  },
+  "fl41": {
+   "a": "f-fitz",
+   "b": "f-grace",
+   "at": {
+    "ch": "9",
+    "book": "0"
+   },
+   "id": "fl41",
+   "type": "ally",
+   "label": "won her trust"
+  },
+  "fl42": {
+   "a": "f-fitz",
+   "b": "f-kelvar",
+   "at": {
+    "ch": "7",
+    "book": "0"
+   },
+   "id": "fl42",
+   "type": "mystery",
+   "label": "first assignment"
+  },
+  "fl43": {
+   "a": "f-galen",
+   "b": "f-serene",
+   "at": {
+    "ch": "5",
+    "book": "1"
+   },
+   "id": "fl43",
+   "type": "mentor",
+   "label": "teacher; she worships him"
+  },
+  "fl44": {
+   "a": "f-galen",
+   "b": "f-august",
+   "at": {
+    "ch": "14",
+    "book": "0"
+   },
+   "id": "fl44",
+   "type": "mentor",
+   "label": "teacher"
+  },
+  "fl45": {
+   "a": "f-august",
+   "b": "f-fitz",
+   "at": {
+    "ch": "14",
+    "book": "0"
+   },
+   "id": "fl45",
+   "type": "family",
+   "label": "cousins"
+  },
+  "fl46": {
+   "a": "f-august",
+   "b": "f-regal",
+   "at": {
+    "ch": "22",
+    "book": "0"
+   },
+   "id": "fl46",
+   "type": "crew",
+   "label": "his Skill messenger"
+  },
+  "fl47": {
+   "a": "f-regal",
+   "b": "f-will",
+   "at": {
+    "ch": "22",
+    "book": "1"
+   },
+   "id": "fl47",
+   "type": "crew",
+   "label": "his Skilled hound"
+  },
+  "fl48": {
+   "a": "f-regal",
+   "b": "f-serene",
+   "at": {
+    "ch": "21",
+    "book": "1"
+   },
+   "id": "fl48",
+   "type": "crew",
+   "label": "his coterie"
+  },
+  "fl49": {
+   "a": "f-regal",
+   "b": "f-justin",
+   "at": {
+    "ch": "21",
+    "book": "1"
+   },
+   "id": "fl49",
+   "type": "crew",
+   "label": "his coterie"
+  },
+  "fl50": {
+   "a": "f-serene",
+   "b": "f-shrewd",
+   "at": {
+    "ch": "29",
+    "book": "1"
+   },
+   "id": "fl50",
+   "type": "enemy",
+   "label": "drained his strength"
+  },
+  "fl51": {
+   "a": "f-justin",
+   "b": "f-shrewd",
+   "at": {
+    "ch": "29",
+    "book": "1"
+   },
+   "id": "fl51",
+   "type": "enemy",
+   "label": "drained his strength"
+  },
+  "fl52": {
+   "a": "f-fitz",
+   "b": "f-serene",
+   "at": {
+    "ch": "5",
+    "book": "1"
+   },
+   "id": "fl52",
+   "type": "enemy",
+   "label": "bitter enemies"
+  },
+  "fl53": {
+   "a": "f-fitz",
+   "b": "f-justin",
+   "at": {
+    "ch": "21",
+    "book": "1"
+   },
+   "id": "fl53",
+   "type": "enemy",
+   "label": "bitter enemies"
+  },
+  "fl54": {
+   "a": "f-fitz",
+   "b": "f-will",
+   "at": {
+    "ch": "26",
+    "book": "1"
+   },
+   "id": "fl54",
+   "type": "enemy",
+   "label": "hunts him through the Skill"
+  },
+  "fl55": {
+   "a": "f-wallace",
+   "b": "f-shrewd",
+   "at": {
+    "ch": "7",
+    "book": "1"
+   },
+   "id": "fl55",
+   "type": "enemy",
+   "label": "keeps him drugged"
+  },
+  "fl56": {
+   "a": "f-wallace",
+   "b": "f-regal",
+   "at": {
+    "ch": "5",
+    "book": "1"
+   },
+   "id": "fl56",
+   "type": "crew",
+   "label": "Regal's man"
+  },
+  "fl57": {
+   "a": "f-rosemary",
+   "b": "f-kettricken",
+   "at": {
+    "ch": "29",
+    "book": "1"
+   },
+   "id": "fl57",
+   "type": "crew",
+   "label": "her serving girl"
+  },
+  "fl58": {
+   "a": "f-rosemary",
+   "b": "f-regal",
+   "at": {
+    "ch": "30",
+    "book": "1"
+   },
+   "id": "fl58",
+   "type": "mystery",
+   "label": "secretly his spy"
+  },
+  "fl59": {
+   "a": "f-hands",
+   "b": "f-fitz",
+   "at": {
+    "ch": "2",
+    "book": "1"
+   },
+   "id": "fl59",
+   "type": "ally",
+   "label": "friends"
+  },
+  "fl60": {
+   "a": "f-hands",
+   "b": "f-burrich",
+   "at": {
+    "ch": "2",
+    "book": "1"
+   },
+   "id": "fl60",
+   "type": "crew",
+   "label": "stable hand"
+  },
+  "fl61": {
+   "a": "f-fedwren",
+   "b": "f-fitz",
+   "at": {
+    "ch": "3",
+    "book": "0"
+   },
+   "id": "fl61",
+   "type": "mentor",
+   "label": "teaches him letters"
+  },
+  "fl62": {
+   "a": "f-rolf",
+   "b": "f-fitz",
+   "at": {
+    "ch": "6",
+    "book": "2"
+   },
+   "id": "fl62",
+   "type": "mentor",
+   "label": "Old Blood teacher"
+  },
+  "fl63": {
+   "a": "f-rolf",
+   "b": "f-holly",
+   "at": {
+    "ch": "6",
+    "book": "2"
+   },
+   "id": "fl63",
+   "type": "love",
+   "label": "partners"
+  },
+  "fl64": {
+   "a": "f-rolf",
+   "b": "f-hilda",
+   "at": {
+    "ch": "6",
+    "book": "2"
+   },
+   "id": "fl64",
+   "type": "bond",
+   "label": "Wit-bonded"
+  },
+  "fl65": {
+   "a": "f-holly",
+   "b": "f-sleet",
+   "at": {
+    "ch": "6",
+    "book": "2"
+   },
+   "id": "fl65",
+   "type": "bond",
+   "label": "Wit-bonded"
+  },
+  "fl66": {
+   "a": "f-starling",
+   "b": "f-fitz",
+   "at": {
+    "ch": "11",
+    "book": "2"
+   },
+   "id": "fl66",
+   "type": "ally",
+   "label": "minstrel who follows him"
+  },
+  "fl67": {
+   "a": "f-starling",
+   "b": "f-fitz",
+   "at": {
+    "ch": "38",
+    "book": "2"
+   },
+   "id": "fl67",
+   "type": "love",
+   "label": "brief lovers"
+  },
+  "fl68": {
+   "a": "f-kettle",
+   "b": "f-fitz",
+   "at": {
+    "ch": "15",
+    "book": "2"
+   },
+   "id": "fl68",
+   "type": "mentor",
+   "label": "sharp-tongued guide"
+  },
+  "fl69": {
+   "a": "f-kettle",
+   "b": "f-verity",
+   "at": {
+    "ch": "39",
+    "book": "2"
+   },
+   "id": "fl69",
+   "type": "bond",
+   "label": "share the dragon"
+  },
+  "fl70": {
+   "a": "f-fool",
+   "b": "f-girldragon",
+   "at": {
+    "ch": "39",
+    "book": "2"
+   },
+   "id": "fl70",
+   "type": "bond",
+   "label": "rides her"
+  },
+  "fl71": {
+   "a": "f-burl",
+   "b": "f-fitz",
+   "at": {
+    "ch": "17",
+    "book": "2"
+   },
+   "id": "fl71",
+   "type": "enemy",
+   "label": "captured him"
+  },
+  "fl72": {
+   "a": "f-burl",
+   "b": "f-starling",
+   "at": {
+    "ch": "17",
+    "book": "2"
+   },
+   "id": "fl72",
+   "type": "enemy",
+   "label": "broke her fingers"
+  },
+  "fl73": {
+   "a": "f-carrod",
+   "b": "f-verity",
+   "at": {
+    "ch": "33",
+    "book": "2"
+   },
+   "id": "fl73",
+   "type": "enemy",
+   "label": "hunted him"
+  },
+  "fl74": {
+   "a": "f-verity",
+   "b": "f-dutiful",
+   "at": {
+    "ch": "41",
+    "book": "2"
+   },
+   "id": "fl74",
+   "type": "family",
+   "label": "father and son"
+  },
+  "fl75": {
+   "a": "f-kettricken",
+   "b": "f-dutiful",
+   "at": {
+    "ch": "41",
+    "book": "2"
+   },
+   "id": "fl75",
+   "type": "family",
+   "label": "mother and son"
+  },
+  "fl76": {
+   "a": "f-fitz",
+   "b": "f-hap",
+   "at": {
+    "ch": "41",
+    "book": "2"
+   },
+   "id": "fl76",
+   "type": "mentor",
+   "label": "foster son"
+  },
+  "fl77": {
+   "a": "f-verity",
+   "b": "f-rawbread",
+   "at": {
+    "ch": "36",
+    "book": "2"
+   },
+   "id": "fl77",
+   "type": "enemy",
+   "label": "at war"
+  },
+  "fl78": {
+   "a": "f-chade",
+   "b": "f-regal",
+   "at": {
+    "ch": "10",
+    "book": "2"
+   },
+   "id": "fl78",
+   "type": "enemy",
+   "label": "hunted by him"
+  },
+  "fl79": {
+   "a": "f-jonqui",
+   "b": "f-eyod",
+   "at": {
+    "ch": "20",
+    "book": "0"
+   },
+   "id": "fl79",
+   "type": "family",
+   "label": "sister"
+  },
+  "fl80": {
+   "a": "f-fool",
+   "b": "f-kettricken",
+   "at": {
+    "ch": "23",
+    "book": "2"
+   },
+   "id": "fl80",
+   "type": "ally",
+   "label": "travels with her"
+  },
+  "fl81": {
+   "a": "f-regal",
+   "b": "f-kettricken",
+   "at": {
+    "ch": "20",
+    "book": "0"
+   },
+   "id": "fl81",
+   "type": "enemy",
+   "label": "undermines her"
+  },
+  "fl82": {
+   "a": "f-chade",
+   "b": "f-kettricken",
+   "at": {
+    "ch": "27",
+    "book": "1"
+   },
+   "id": "fl82",
+   "type": "ally",
+   "label": "conspire to save Shrewd"
+  },
+  "l01": {
+   "a": "kennit",
+   "b": "gankis",
+   "at": {
+    "ch": "1",
+    "book": "3"
+   },
+   "id": "l01",
+   "type": "crew",
+   "label": "captain and crewman"
+  },
+  "l02": {
+   "a": "kennit",
+   "b": "charm",
+   "at": {
+    "ch": "1",
+    "book": "3"
+   },
+   "id": "l02",
+   "type": "mystery",
+   "label": "wears it; it talks to him"
+  },
+  "l03": {
+   "a": "kennit",
+   "b": "others",
+   "at": {
+    "ch": "1",
+    "book": "3"
+   },
+   "id": "l03",
+   "type": "enemy",
+   "label": "outwitted for a prophecy"
+  },
+  "l04": {
+   "a": "berandol",
+   "b": "wintrow",
+   "at": {
+    "ch": "1",
+    "book": "3"
+   },
+   "id": "l04",
+   "type": "mentor",
+   "label": "teacher"
+  },
+  "l05": {
+   "a": "ephron",
+   "b": "althea",
+   "at": {
+    "ch": "2",
+    "book": "3"
+   },
+   "id": "l05",
+   "type": "family",
+   "label": "father and daughter"
+  },
+  "l06": {
+   "a": "ephron",
+   "b": "keffria",
+   "at": {
+    "ch": "2",
+    "book": "3"
+   },
+   "id": "l06",
+   "type": "family",
+   "label": "father and daughter"
+  },
+  "l07": {
+   "a": "keffria",
+   "b": "kyle",
+   "at": {
+    "ch": "2",
+    "book": "3"
+   },
+   "id": "l07",
+   "type": "love",
+   "label": "married"
+  },
+  "l08": {
+   "a": "keffria",
+   "b": "wintrow",
+   "at": {
+    "ch": "1",
+    "book": "3"
+   },
+   "id": "l08",
+   "type": "family",
+   "label": "mother and son"
+  },
+  "l09": {
+   "a": "kyle",
+   "b": "wintrow",
+   "at": {
+    "ch": "1",
+    "book": "3"
+   },
+   "id": "l09",
+   "type": "family",
+   "label": "father and son"
+  },
+  "l10": {
+   "a": "ephron",
+   "b": "wintrow",
+   "at": {
+    "ch": "1",
+    "book": "3"
+   },
+   "id": "l10",
+   "type": "family",
+   "label": "grandfather"
+  },
+  "l11": {
+   "a": "althea",
+   "b": "kyle",
+   "at": {
+    "ch": "2",
+    "book": "3"
+   },
+   "id": "l11",
+   "note": "Kyle struck her and confined her to quarters.",
+   "type": "enemy",
+   "label": "in-laws at odds"
+  },
+  "l12": {
+   "a": "ephron",
+   "b": "vivacia",
+   "at": {
+    "ch": "2",
+    "book": "3"
+   },
+   "id": "l12",
+   "type": "crew",
+   "label": "her captain"
+  },
+  "l13": {
+   "a": "kyle",
+   "b": "vivacia",
+   "at": {
+    "ch": "2",
+    "book": "3"
+   },
+   "id": "l13",
+   "type": "crew",
+   "label": "acting captain"
+  },
+  "l14": {
+   "a": "althea",
+   "b": "vivacia",
+   "at": {
+    "ch": "2",
+    "book": "3"
+   },
+   "id": "l14",
+   "type": "crew",
+   "label": "raised aboard her"
+  },
+  "l15": {
+   "a": "brashen",
+   "b": "vivacia",
+   "at": {
+    "ch": "2",
+    "book": "3"
+   },
+   "id": "l15",
+   "type": "crew",
+   "label": "second mate"
+  },
+  "l16": {
+   "a": "ephron",
+   "b": "brashen",
+   "at": {
+    "ch": "2",
+    "book": "3"
+   },
+   "id": "l16",
+   "type": "mentor",
+   "label": "gave him a second chance"
+  },
+  "l17": {
+   "a": "davad",
+   "b": "paragon",
+   "at": {
+    "ch": "2",
+    "book": "3"
+   },
+   "id": "l17",
+   "type": "crew",
+   "label": "brokering his sale"
+  },
+  "l18": {
+   "a": "mingsley",
+   "b": "paragon",
+   "at": {
+    "ch": "2",
+    "book": "3"
+   },
+   "id": "l18",
+   "type": "enemy",
+   "label": "wants to scrap him"
+  },
+  "l19": {
+   "a": "davad",
+   "b": "mingsley",
+   "at": {
+    "ch": "2",
+    "book": "3"
+   },
+   "id": "l19",
+   "type": "ally",
+   "label": "business deal"
+  },
+  "l20": {
+   "a": "althea",
+   "b": "keffria",
+   "at": {
+    "ch": "2",
+    "book": "3"
+   },
+   "id": "l20",
+   "type": "family",
+   "label": "sisters"
+  },
+  "l21": {
+   "a": "althea",
+   "b": "wintrow",
+   "at": {
+    "ch": "2",
+    "book": "3"
+   },
+   "id": "l21",
+   "type": "family",
+   "label": "aunt and nephew"
+  },
+  "ls01": {
+   "a": "ronica",
+   "b": "ephron",
+   "at": {
+    "ch": "3",
+    "book": "3"
+   },
+   "id": "ls01",
+   "type": "love",
+   "label": "married"
+  },
+  "ls02": {
+   "a": "ronica",
+   "b": "althea",
+   "at": {
+    "ch": "3",
+    "book": "3"
+   },
+   "id": "ls02",
+   "type": "family",
+   "label": "mother and daughter; they clash"
+  },
+  "ls03": {
+   "a": "ronica",
+   "b": "keffria",
+   "at": {
+    "ch": "3",
+    "book": "3"
+   },
+   "id": "ls03",
+   "type": "family",
+   "label": "mother and daughter"
+  },
+  "ls04": {
+   "a": "ronica",
+   "b": "davad",
+   "at": {
+    "ch": "3",
+    "book": "3"
+   },
+   "id": "ls04",
+   "type": "ally",
+   "label": "old friends; he wants Vestrit land"
+  },
+  "ls05": {
+   "a": "rache",
+   "b": "davad",
+   "at": {
+    "ch": "3",
+    "book": "3"
+   },
+   "id": "ls05",
+   "type": "crew",
+   "label": "sent by him"
+  },
+  "ls06": {
+   "a": "rache",
+   "b": "ephron",
+   "at": {
+    "ch": "3",
+    "book": "3"
+   },
+   "id": "ls06",
+   "type": "crew",
+   "label": "his nurse"
+  },
+  "ls07": {
+   "a": "ronica",
+   "b": "wintrow",
+   "at": {
+    "ch": "3",
+    "book": "3"
+   },
+   "id": "ls07",
+   "type": "family",
+   "label": "grandmother"
+  },
+  "ls08": {
+   "a": "kennit",
+   "b": "sorcor",
+   "at": {
+    "ch": "4",
+    "book": "3"
+   },
+   "id": "ls08",
+   "type": "crew",
+   "label": "captain and first mate"
+  },
+  "ls09": {
+   "a": "kennit",
+   "b": "etta",
+   "at": {
+    "ch": "4",
+    "book": "3"
+   },
+   "id": "ls09",
+   "type": "love",
+   "label": "his favourite at the brothel"
+  },
+  "ls10": {
+   "a": "kennit",
+   "b": "ivro",
+   "at": {
+    "ch": "4",
+    "book": "3"
+   },
+   "id": "ls10",
+   "type": "crew",
+   "label": "his tattoo artist"
+  }
+ },
+ "chapters": {
+  "fa01": {
+   "ch": "1",
+   "id": "fa01",
+   "pov": "Fitz (looking back as an old man)",
+   "book": "0",
+   "chars": [
+    "f-fitz",
+    "f-verity",
+    "f-burrich",
+    "f-chivalry",
+    "f-regal",
+    "f-shrewd",
+    "f-patience",
+    "f-nosy"
+   ],
+   "notes": "Old Fitz opens by explaining Farseer naming: royal children are named for virtues they're meant to grow into\nHis memories start at about age six, and he isn't sure how true they are\nHis maternal grandfather hands him over at Moonseye, saying he's Prince Chivalry's son and the family won't feed him any longer\nHe's taken to Prince Verity, who is amused, then passed to Burrich, Chivalry's stablemaster\nBurrich names him 'Fitz', the mark of a bastard, and he sleeps in the stables with the hounds, including Vixen and a puppy called Nosy\nRegal suggests quietly getting rid of the boy; Verity ignores him and follows King Shrewd's order to bring Fitz to Buckkeep\nChivalry gives up his claim to the throne in shame before Fitz arrives, and Fitz never meets his father",
+   "title": "The Earliest History",
+   "moment": "",
+   "questions": "Who was Fitz's mother? Why does Regal want him gone so early?"
+  },
+  "fa02": {
+   "ch": "2",
+   "id": "fa02",
+   "pov": "Fitz",
+   "book": "0",
+   "chars": [
+    "f-fitz",
+    "f-burrich",
+    "f-molly",
+    "f-nosy"
+   ],
+   "notes": "Overview of the Farseer kings and Buckkeep, the castle on the cliffs above Buckkeep Town\nBurrich gives Fitz a place to sleep; a crowd overwhelms him and he hides until dark\nFitz roams the town and meets Molly, a girl whose drunken father beats her, and joins the local children in mischief\nHe spends an idle summer with Nosy, sharing the puppy's senses without knowing it's magic\nBurrich realises Fitz has the Wit, the despised animal-bond magic, and is horrified\nBurrich takes Nosy away, and Fitz sinks into grief",
+   "title": "Newboy",
+   "moment": "",
+   "questions": "Why does Burrich hate the Wit so much?"
+  },
+  "fa03": {
+   "ch": "3",
+   "id": "fa03",
+   "pov": "Fitz",
+   "book": "0",
+   "chars": [
+    "f-fitz",
+    "f-shrewd",
+    "f-regal",
+    "f-burrich",
+    "f-fedwren",
+    "f-fool"
+   ],
+   "notes": "Fitz learns who to seek out and who to avoid around the keep\nKing Shrewd summons him and uses him as a lesson for Regal: a bastard can be dangerous, or useful\nShrewd openly plans to make use of Fitz and swears him into his service, giving him a silver pin\nBurrich learns Fitz will be educated at the king's order; Fitz is upset and Burrich comforts him\nFitz begins weapons training and lessons, including letters with the scribe Fedwren, and hears gossip about his family and Burrich\nHe gets his own room in the keep, leaving the stables\nThe Fool, the king's pale jester, first appears",
+   "title": "Covenant",
+   "moment": "",
+   "questions": "What exactly does Shrewd plan to use Fitz for?"
+  },
+  "fa04": {
+   "ch": "4",
+   "id": "fa04",
+   "pov": "Fitz",
+   "book": "0",
+   "chars": [
+    "f-fitz",
+    "f-chade",
+    "f-burrich",
+    "f-chivalry"
+   ],
+   "notes": "Fitz is fitted for clothes and overhears gossip about his birth and his father's disgrace\nHis clothes carry the Farseer buck crossed with a red bar that marks him a bastard\nBurrich is bitter about Chivalry's failings\nFitz studies alone, then is woken at night and led up a hidden stair\nHe meets Chade, the king's secret assassin, a scarred old man with a pet weasel, who will teach him the trade\nFitz and Burrich settle into an uneasy new understanding, though Burrich still sees Chivalry's failure in him",
+   "title": "Apprenticeship",
+   "moment": "",
+   "questions": "Who is Chade really, and why does he hide?"
+  },
+  "fa05": {
+   "ch": "5",
+   "id": "fa05",
+   "pov": "Fitz",
+   "book": "0",
+   "chars": [
+    "f-fitz",
+    "f-chade",
+    "f-shrewd",
+    "f-burrich",
+    "f-regal"
+   ],
+   "notes": "Chade trains Fitz in small tasks of the trade, like quietly laming a horse and intercepting a letter meant for Regal\nAs a test, Fitz is told to steal from the king's chambers\nFitz refuses, and Shrewd dismisses him coldly\nBurrich looks after the upset boy, and Chade apologises that night\nShrewd admits he ordered the test himself and apologises too",
+   "title": "Loyalties",
+   "moment": "",
+   "questions": "Where do Fitz's real loyalties lie: Shrewd, Chade or Burrich?"
+  },
+  "fa06": {
+   "ch": "6",
+   "id": "fa06",
+   "pov": "Fitz",
+   "book": "0",
+   "chars": [
+    "f-fitz",
+    "f-fedwren",
+    "f-chade",
+    "f-molly",
+    "f-verity",
+    "f-regal",
+    "f-chivalry"
+   ],
+   "notes": "Fedwren offers to take Fitz as a scribe's apprentice; Chade advises against it for political reasons\nFrustrated at being kept inside Buckkeep, Fitz is sent on an errand into Buckkeep Town\nHe meets Molly again and reads writing her late mother left\nA market woman calls him by a strange name, possibly a hint about his mother\nVerity and Regal ride up and tell Fitz that Chivalry is dead",
+   "title": "Chivalry's Shadow",
+   "moment": "",
+   "questions": "How did Chivalry really die?"
+  },
+  "fa07": {
+   "ch": "7",
+   "id": "fa07",
+   "pov": "Fitz",
+   "book": "0",
+   "chars": [
+    "f-fitz",
+    "f-burrich",
+    "f-chade",
+    "f-fool",
+    "f-verity",
+    "f-kelvar",
+    "f-chivalry"
+   ],
+   "notes": "Queen Desire's death (Regal's mother, apparently from too much drink and drugs) is recounted\nBurrich cuts his own hair and Fitz's in mourning for Chivalry\nChade agrees Chivalry's death looks suspicious and warns Fitz he isn't safe\nRaids from the Out Islands are increasing; Fitz will join Verity's envoy to troubled Rippon\nThe Fool delivers a cryptic prophecy to Fitz\nChade reveals the trip is cover for Fitz's first assassination: if Lord Kelvar proves disloyal, Fitz must kill him unseen\nFitz is thirteen; Chade says little about how he himself became an assassin",
+   "title": "An Assignment",
+   "moment": "",
+   "questions": "Did Regal have a hand in Chivalry's death?"
+  },
+  "fa08": {
+   "ch": "8",
+   "id": "fa08",
+   "pov": "Fitz",
+   "book": "0",
+   "chars": [
+    "f-fitz",
+    "f-verity",
+    "f-kelvar",
+    "f-grace",
+    "f-chade"
+   ],
+   "notes": "Verity's party sets out for Rippon; Fitz must wait on the veiled and unbearable Lady Thyme\nThe five-day journey; the servants all dread working for her\nIn Rippon, Fitz settles Lady Thyme, tends a dog for Verity and dresses for the welcome dinner\nAt dinner he watches Lord Kelvar, his young new wife Lady Grace, and the mixed feeling towards Verity\nFitz reports that Kelvar is showering his wife with gifts instead of manning his watchtowers\nVerity plans to simply order Kelvar to his duty; Fitz doubts orders alone will work",
+   "title": "Lady Thyme",
+   "moment": "",
+   "questions": "Who is Lady Thyme really?"
+  },
+  "fa09": {
+   "ch": "9",
+   "id": "fa09",
+   "pov": "Fitz",
+   "book": "0",
+   "chars": [
+    "f-fitz",
+    "f-grace",
+    "f-chade",
+    "f-kelvar"
+   ],
+   "notes": "Fitz goes to the kitchens at night to eat\nA young woman rushes in with a small dog choking on a bone; Fitz saves it with her help\nShe is Lady Grace; Fitz spins a story that steers her towards persuading Kelvar to fix his towers\nBefore dawn, a message from Lady Thyme summons him, and Fitz discovers 'she' is Chade in disguise\nChade tells him the village of Forge has been raided and the raiders are demanding ransom\nThey ride through the night towards Forge as Fitz reports his success with Grace",
+   "title": "Fat Suffices",
+   "moment": "",
+   "questions": "What do the raiders mean by ransom?"
+  },
+  "fa10": {
+   "ch": "10",
+   "id": "fa10",
+   "pov": "Fitz",
+   "book": "0",
+   "chars": [
+    "f-fitz",
+    "f-chade",
+    "f-verity",
+    "f-kelvar"
+   ],
+   "notes": "Chade is running on carris seed, a dangerous stimulant, and Fitz scolds him\nThey reach Forge too late: the villagers have been returned but act like empty husks, and Fitz can't sense them with his Wit\nPanicking, Fitz drags Chade away and lets slip his abilities; Chade doesn't seem to grasp it\nPeople from a nearby village see Chade's pocked face, take him for the Pocked Man, a harbinger of plague, and flee\nChade explains the raids leave victims cut off from all human feeling: they have been Forged\nThey return to the ship and rejoin Verity at Kelvar's; rumours of Forge spread terror across the Six Duchies",
+   "title": "Revelations",
+   "moment": "",
+   "questions": "What is Forging, and why can't the Wit sense them?"
+  },
+  "fa11": {
+   "ch": "11",
+   "id": "fa11",
+   "pov": "Fitz",
+   "book": "0",
+   "chars": [
+    "f-fitz",
+    "f-chade",
+    "f-grace",
+    "f-burrich",
+    "f-verity",
+    "f-regal",
+    "f-molly",
+    "f-shrewd"
+   ],
+   "notes": "Opens with the legend of the Pocked Man, cursed by the god El to carry plague forever\nFitz returns to Buckkeep; Chade keeps up the Lady Thyme act\nFitz's work on Lady Grace pays off: Rippon's towers are manned\nBurrich says Verity marrying would reassure the kingdom\nRed-Ship raids and Forgings rise; people are angry at the crown's lack of response, and Chade criticises Regal's privileges\nFitz renews his friendship with Molly, who is angry at Shrewd's inaction\nFitz has an awkward run-in with an unfamiliar noblewoman\nMolly reports local merchants are hiring their own guard ships",
+   "title": "Forgings",
+   "moment": "",
+   "questions": "Who was the odd noblewoman?"
+  },
+  "fa12": {
+   "ch": "12",
+   "id": "fa12",
+   "pov": "Fitz",
+   "book": "0",
+   "chars": [
+    "f-fitz",
+    "f-patience",
+    "f-burrich",
+    "f-chade",
+    "f-shrewd",
+    "f-galen",
+    "f-fool"
+   ],
+   "notes": "Reflections on the Red-Ship Raiders\nFitz meets an odd lady in the garden without knowing who she is, while slightly drunk, and again the next morning when she quizzes him\nIt's Lady Patience, Chivalry's widow, who has returned to Buckkeep\nBurrich comes back, tells a story about her eccentricities and warns Fitz not to draw attention\nChade reveals Patience took on Shrewd to secure Fitz a proper education, including the Skill\nChade himself was barred from the Skill as a bastard; Fitz guesses Chade is Shrewd's son, but he's actually Shrewd's half-brother\nThe Skillmaster Galen is hostile to Fitz; Fitz lets slip that he talks to the Fool, and Chade warns him",
+   "title": "Patience",
+   "moment": "",
+   "questions": "Why does Galen hate Fitz before even teaching him?"
+  },
+  "fa13": {
+   "ch": "13",
+   "id": "fa13",
+   "pov": "Fitz",
+   "book": "0",
+   "chars": [
+    "f-fitz",
+    "f-patience",
+    "f-smithy",
+    "f-fool",
+    "f-lacey",
+    "f-chivalry"
+   ],
+   "notes": "Patience tries to teach Fitz in her cluttered rooms, and it goes badly\nShe gives him a terrier puppy, which he bonds with instantly while she questions him\nThe Fool helps name the puppy Smithy and talks with Fitz about Patience and Chade\nPatience's maid Lacey urges Fitz to please her; his paintings of Smithy surprise her\nPatience sees how much Fitz looks like Chivalry and grieves",
+   "title": "Smithy",
+   "moment": "",
+   "questions": "Will Burrich find out about Smithy?"
+  },
+  "fa14": {
+   "ch": "14",
+   "id": "fa14",
+   "pov": "Fitz",
+   "book": "0",
+   "chars": [
+    "f-fitz",
+    "f-galen",
+    "f-burrich",
+    "f-patience",
+    "f-molly",
+    "f-august",
+    "f-fool",
+    "f-smithy"
+   ],
+   "notes": "Background on Galen: rumoured to be Queen Desire's bastard, he trained under the old Skillmistress\nFitz grows closer to Patience and spends time with Molly\nBurrich warns that the Skill might expose Fitz's Wit, and tells how Galen once beat a girl to death for supposedly having the Wit and was cleared at the Witness Stones\nFitz meets the other students, including his cousin August\nGalen proves cruel and controlling, demanding total obedience\nTraining is brutal, and Fitz is singled out; the Fool offers to look after Smithy and gives a cryptic warning",
+   "title": "Galen",
+   "moment": "",
+   "questions": ""
+  },
+  "fa15": {
+   "ch": "15",
+   "id": "fa15",
+   "pov": "Fitz",
+   "book": "0",
+   "chars": [
+    "f-fitz",
+    "f-galen",
+    "f-fool",
+    "f-smithy",
+    "f-burrich",
+    "f-molly",
+    "f-chade"
+   ],
+   "notes": "Training goes on for months; Fitz is lonely and leans on Smithy\nHe recalls his first real Skill contact; Galen is furious that Fitz hides things from him: Chade, the Fool, Smithy\nThe Fool warns that Galen may kill him\nIn a lesson, Galen invades Fitz's mind; Fitz is overwhelmed by the Skill's pleasure, and Galen beats him savagely while the other students join in\nFitz drags himself to his room; Smithy comforts him and Burrich nurses him all night\nBurrich is oddly cheerful during the recovery; Fitz hides his misery from Molly\nThe Fool reveals Burrich fought Galen at the Witness Stones and won, forcing Galen to take Fitz back; Fitz returns to lessons",
+   "title": "The Witness Stones",
+   "moment": "",
+   "questions": ""
+  },
+  "fa16": {
+   "ch": "16",
+   "id": "fa16",
+   "pov": "Fitz",
+   "book": "0",
+   "chars": [
+    "f-fitz",
+    "f-galen",
+    "f-smithy",
+    "f-molly",
+    "f-verity",
+    "f-regal"
+   ],
+   "notes": "Fitz resumes Skill lessons, hated by the other students; Galen is still healing from Burrich's beating\nFitz starts to suspect Galen's teaching is deliberately false\nWalking Smithy, he visits Molly, who tells him Verity will soon marry, with Regal choosing the bride\nFitz rejoins castle life and thinks about the politics of possible brides\nHis Skill is erratic but there; things go well with Molly\nForgings continue, keeping people afraid\nGalen announces the final test: students will be scattered across the Duchies to wait for a Skill summons; those who answer form a coterie\nGalen tries again to push Fitz towards suicide, and Smithy saves him",
+   "title": "Lessons",
+   "moment": "",
+   "questions": "Has Galen been sabotaging Fitz's Skill all along?"
+  },
+  "fa17": {
+   "ch": "17",
+   "id": "fa17",
+   "pov": "Fitz",
+   "book": "0",
+   "chars": [
+    "f-fitz",
+    "f-burrich",
+    "f-smithy",
+    "f-galen",
+    "f-molly"
+   ],
+   "notes": "Fitz frets to Burrich that Galen will make him fail; Burrich comforts him\nFitz is left near Forge for the test\nHe dreams of an attack on himself and Burrich, realises it's a Wit message from Smithy and starts back\nForged Ones attack; he flees, collapses and sleeps\nHe watches Red-Ship raiders resupplying at Forge and hides\nForged Ones attack again, and Fitz feels Smithy die through their bond\nFitz kills the attackers in a rage and throws their bodies into the sea\nBack at Buckkeep he and Burrich quarrel over the Wit; Fitz withdraws into depression and loses touch with Molly",
+   "title": "The Trial",
+   "moment": "",
+   "questions": "Who attacked Smithy and Burrich?"
+  },
+  "fa18": {
+   "ch": "18",
+   "id": "fa18",
+   "pov": "Fitz",
+   "book": "0",
+   "chars": [
+    "f-fitz",
+    "f-chade",
+    "f-burrich",
+    "f-verity",
+    "f-shrewd",
+    "f-galen",
+    "f-chivalry",
+    "f-rurisk",
+    "f-kettricken"
+   ],
+   "notes": "Chade tries to bring a Forged woman back and learn from her, and fails\nBurrich bans Fitz from the stables\nChade apologises for neglecting him, scolds him for drinking and gives him part of Verity's care\nFitz takes on Shrewd's quiet work: mercy killings and dealing with petty tyrants\nVerity is wearing himself out using the Skill against the Red Ships\nVerity tells Fitz what Chivalry did to Galen and what Galen did to Fitz, and asks for patience for the kingdom's sake\nFitz lends Verity his strength through the Skill and suffers for it; Verity apologises and calls him a Farseer\nFitz is assigned to Verity's wedding party to the Mountain Kingdom, with an unspoken mission: kill Prince Rurisk so Kettricken becomes heir",
+   "title": "Assassinations",
+   "moment": "",
+   "questions": "Will Fitz go through with killing Rurisk?"
+  },
+  "fa19": {
+   "ch": "19",
+   "id": "fa19",
+   "pov": "Fitz",
+   "book": "0",
+   "chars": [
+    "f-fitz",
+    "f-shrewd",
+    "f-regal",
+    "f-galen",
+    "f-chade",
+    "f-patience",
+    "f-fool",
+    "f-verity",
+    "f-burrich",
+    "f-august",
+    "f-kettricken"
+   ],
+   "notes": "History and politics of the Mountain Kingdom\nThe Six Duchies grow worse: raids, Forgings, people carrying poison so they can't be Forged; the coastal and inland duchies drift apart\nShrewd arranges Verity's marriage to Kettricken; Regal goes to Jhaampe to stand in for Verity, and Galen leaves with him\nChade tells Fitz that Verity argued for him with Shrewd, and that everyone is expendable for the kingdom\nPatience pierces Fitz's ear with an earring that was Chivalry's and reminds him of his heritage\nThe Fool gives him a purgative and a warning\nVerity gives Fitz new clothes with his own crest and asks Fitz to speak well of him\nThe caravan, with Burrich and August among it, sets out for Jhaampe",
+   "title": "Journey",
+   "moment": "",
+   "questions": "Why does the Fool give Fitz a purgative?"
+  },
+  "fa20": {
+   "ch": "20",
+   "id": "fa20",
+   "pov": "Fitz",
+   "book": "0",
+   "chars": [
+    "f-fitz",
+    "f-jonqui",
+    "f-eyod",
+    "f-rurisk",
+    "f-kettricken",
+    "f-regal",
+    "f-verity",
+    "f-chivalry"
+   ],
+   "notes": "The Six Duchies party is carried into Jhaampe in litters, which Fitz finds humiliating\nFitz studies the city and the language; the healer Jonqui speaks with him\nIn the hall he meets King Eyod and his children, Rurisk and Kettricken, and realises the royals themselves have been serving the guests\nRurisk mourns Chivalry and talks with Fitz about his father\nKettricken questions Fitz about his poisoner's training and walks him through the gardens; he speaks well of Verity\nShe says Regal has been painting Verity and Fitz badly; she's called away before she can say more\nFitz realises he's been poisoned and survives with what remedies he can manage",
+   "title": "Jhaampe",
+   "moment": "",
+   "questions": "Who poisoned Fitz?"
+  },
+  "fa21": {
+   "ch": "21",
+   "id": "fa21",
+   "pov": "Fitz",
+   "book": "0",
+   "chars": [
+    "f-fitz",
+    "f-rurisk",
+    "f-kettricken",
+    "f-shrewd",
+    "f-nosy",
+    "f-burrich",
+    "f-regal"
+   ],
+   "notes": "Rurisk visits, pleased to find Fitz alive\nHe reveals Kettricken poisoned Fitz to stop an assassin, and gives Fitz a message for Shrewd\nRurisk shows off his hunting dogs, and Fitz recognises Nosy among them\nFitz talks with Burrich about their old rift, with little healing\nA drunk Regal demands progress on killing Rurisk and orders Fitz to collect supplies the next day",
+   "title": "Princes",
+   "moment": "",
+   "questions": ""
+  },
+  "fa22": {
+   "ch": "22",
+   "id": "fa22",
+   "pov": "Fitz",
+   "book": "0",
+   "chars": [
+    "f-fitz",
+    "f-fool",
+    "f-august",
+    "f-shrewd",
+    "f-regal",
+    "f-kettricken",
+    "f-rurisk",
+    "f-nosy",
+    "f-burrich"
+   ],
+   "notes": "Fitz dreams of the Fool and wrestles with what to do\nHe asks August to Skill to Shrewd for orders; August reluctantly does, with no clear answer\nThe ceremonies binding Kettricken to Verity continue\nFitz overhears August and Regal discussing his mission; Regal's servant gives him directions and supplies\nDrugged, Fitz talks with Kettricken, then warns Rurisk of the plot against him\nRegal's real plan surfaces: Rurisk is poisoned and Fitz is set up to take the blame\nFitz kills an attacker but is captured; Regal gloats\nThrough the Wit, Fitz feels Nosy's grief for Rurisk; Nosy helps free him, and Burrich, following the Wit, helps him escape",
+   "title": "Dilemmas",
+   "moment": "",
+   "questions": ""
+  },
+  "fa23": {
+   "ch": "23",
+   "id": "fa23",
+   "pov": "Fitz",
+   "book": "0",
+   "chars": [
+    "f-fitz",
+    "f-burrich",
+    "f-patience",
+    "f-jonqui",
+    "f-august",
+    "f-regal",
+    "f-verity",
+    "f-galen",
+    "f-kettricken"
+   ],
+   "notes": "Burrich notices the earring Patience gave Fitz and is shaken\nJonqui finds them and leads them back to Jhaampe\nFitz's room has been ransacked and his poisons are gone\nAugust brings messages; Burrich tries and fails to lend Fitz strength\nAt the hot springs, Regal tips Fitz into the water to drown\nFitz reaches for Verity through the Skill and finds Galen there, draining him\nFitz gives Verity his strength, and Verity kills Galen\nThrough Fitz, Verity sends August a message for Regal and seals his marriage to Kettricken, then returns Fitz to himself",
+   "title": "The Wedding",
+   "moment": "",
+   "questions": ""
+  },
+  "fa24": {
+   "ch": "24",
+   "id": "fa24",
+   "pov": "Fitz",
+   "book": "0",
+   "chars": [
+    "f-fitz",
+    "f-burrich",
+    "f-august",
+    "f-regal",
+    "f-galen",
+    "f-kettricken",
+    "f-nosy"
+   ],
+   "notes": "Fitz and Burrich begin recovering in Jhaampe\nAugust's Skill is burned out; Regal smooths over his own misdeeds\nGalen is dead, and Kettricken's arrival brightens Buckkeep\nFitz learns Nosy died helping save him\nEpilogue: old Fitz, in the present, is still in pain and has a boy in his care; a friend's quiet 'No' ends the book",
+   "title": "The Aftermath (and Epilogue)",
+   "moment": "",
+   "questions": "Who is the boy in the epilogue, and who says 'No'?"
+  },
+  "fq00": {
+   "ch": "0",
+   "id": "fq00",
+   "pov": "Fitz (looking back)",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-patience",
+    "f-lacey",
+    "f-burrich",
+    "f-chade"
+   ],
+   "notes": "Old Fitz reflects on purpose and on why he is writing all this\nHe remembers his torture and death, which still haunt his dreams and days\nHaving died to the world, he can't go back to his old life, even to Patience and Lacey, who mourned him\nBurrich and Chade dug him up and brought him back, to life and to his duties",
+   "title": "The Unremembered",
+   "moment": "",
+   "questions": ""
+  },
+  "fq01": {
+   "ch": "1",
+   "id": "fq01",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-burrich",
+    "f-chade",
+    "f-verity",
+    "f-regal",
+    "f-nighteyes"
+   ],
+   "notes": "Opens with slavery in Chalced and the trick Burrich used to get Fitz out of the dungeons\nFitz slowly comes back from death and from being a wolf; Burrich patiently coaches him\nHis seizures continue; Chade visits with news and supplies\nBurrich goes out at odd hours and comes back smelling of a woman\nOld memories and traumas return\nVerity reaches Fitz through the Skill to say he is alive; Fitz panics and flees\nFitz's old self fully returns; he and Burrich talk about his death and Regal seizing the crown\nBurrich is restless and off the drink; Chade is overjoyed, but Fitz resents being brought back",
+   "title": "Gravebirth",
+   "moment": "",
+   "questions": "Where is Burrich going at night?"
+  },
+  "fq02": {
+   "ch": "2",
+   "id": "fq02",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-chade",
+    "f-verity",
+    "f-nighteyes",
+    "f-burrich",
+    "f-regal"
+   ],
+   "notes": "How Six Duchies politics stand after Shrewd's death\nChade is surprised Fitz wants to leave his past behind\nChade pushes Fitz to Skill to Verity; Fitz can't, and storms off\nFitz and Nighteyes think over his shame and what he must do\nAt dinner Fitz savagely berates Burrich, who walks out\nChade presses Fitz about his long-held anger, then leaves\nBurrich returns that night and talks about his own past\nFitz resolves to kill Regal",
+   "title": "The Parting",
+   "moment": "",
+   "questions": ""
+  },
+  "fq03": {
+   "ch": "3",
+   "id": "fq03",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-burrich",
+    "f-nighteyes",
+    "f-regal",
+    "f-verity"
+   ],
+   "notes": "The powers and dangers of the Skill\nBurrich leaves Fitz behind and goes\nFitz considers what's next while Nighteyes explores the cabin they shared with Burrich\nOver several days he prepares and recovers\nAfter a nightmare he realises weeks have slipped by like days, just as Burrich feared\nHe recommits to killing Regal, with doubts\nHe Skills to Verity and promises to join him after one errand",
+   "title": "The Quest",
+   "moment": "",
+   "questions": ""
+  },
+  "fq04": {
+   "ch": "4",
+   "id": "fq04",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-nighteyes",
+    "f-shrewd",
+    "f-patience",
+    "f-burrich"
+   ],
+   "notes": "The Buck River's importance to trade\nNighteyes drags a hungover Fitz up to leave\nFetching water, Fitz finds Forged Ones in the hut; there's a fight and he panics and runs\nNighteyes coaxes him back for supplies and they set off, travelling by night\nFitz grieves for the ruined Six Duchies\nHe realises he lost Shrewd's pin to a Forged One he killed, but still has Patience's earring, which was once Burrich's\nIn a town he finds food, news and a friendly family of minstrels, and reluctantly travels with them",
+   "title": "The River Road",
+   "moment": "",
+   "questions": ""
+  },
+  "fq05": {
+   "ch": "5",
+   "id": "fq05",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-will",
+    "f-verity",
+    "f-nighteyes",
+    "f-regal"
+   ],
+   "notes": "The two-way nature of the Wit\nA minstrel offers Fitz company for the night; he refuses\nHe dreams of Will watching him, then of a Red-Ship raid; Verity joins and sends him back\nFitz wakes in Skill-pain and brews elfbark; the minstrels scold him, since the drug is used to keep slaves docile\nCamping uneasily, Fitz's Skill gives him away and the minstrels invite him to stay; he refuses\nNighteyes warns of Forged Ones; in the fight Nighteyes and the minstrels are hurt, and Fitz is called a coward for slipping off to help the wolf\nWill attacks Fitz in his dreams and Nighteyes defends him\nNighteyes says they must kill Regal and his circle or be hunted forever",
+   "title": "Confrontations",
+   "moment": "",
+   "questions": ""
+  },
+  "fq06": {
+   "ch": "6",
+   "id": "fq06",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-nighteyes",
+    "f-rolf",
+    "f-hilda",
+    "f-holly",
+    "f-sleet",
+    "f-regal"
+   ],
+   "notes": "Fitz leaves the minstrels at an inn and again declines to join them\nIn town he sees a drunk beaten for speaking against Regal's rule\nBlack Rolf, a Witted man, reaches Fitz through the Wit, and Fitz agrees to help him\nThey go to Rolf's home with his bear Hilda; he lives with Holly and her hawk Sleet\nThe Old Blood worry about how young Fitz and Nighteyes were when they bonded and about Fitz's past bonds\nThey invite him to stay and learn, warn him off Regal, and ask him to teach them to use the Wit against the Skilled\nFitz refuses everything; Rolf says he'll be back, and Fitz knows he's right",
+   "title": "The Wit and the Skill",
+   "moment": "",
+   "questions": ""
+  },
+  "fq07": {
+   "ch": "7",
+   "id": "fq07",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-patience",
+    "f-nighteyes",
+    "f-regal",
+    "f-will",
+    "f-molly",
+    "f-burrich",
+    "f-verity",
+    "f-sleet",
+    "f-holly",
+    "f-rolf"
+   ],
+   "notes": "A reflection on Patience taking charge at Buckkeep\nFitz and Nighteyes head for Regal; Fitz wonders about Will's interference\nHe Skills out to Molly and sees Burrich with her; Verity notices and warns him off\nHis elfbark is running low; Nighteyes scolds him\nWild wolves howl, and Nighteyes leaves to run with a pack; Fitz goes on alone\nIn dreams he sees the Raiders keep attacking and thinks of how Verity and Shrewd must have seen the same\nThrough Sleet, Holly and Rolf warn him that Regal has started hunting the Old Blood\nFitz begins planning Regal's death",
+   "title": "Farrow",
+   "moment": "",
+   "questions": "Why is Burrich with Molly?"
+  },
+  "fq08": {
+   "ch": "8",
+   "id": "fq08",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-brawndy",
+    "f-faith",
+    "f-celerity",
+    "f-verity",
+    "f-regal",
+    "f-chade"
+   ],
+   "notes": "News of the Raiders, including the fall of Brawndy's Bearns\nIn a town Fitz hears about the 'King's Circle', where accused people fight beasts or each other as 'King's Justice'\nTwo locals challenge him; a voice, Verity's or his own, stops him\nHe dreams of Bearns falling and the courage of Brawndy's daughters Faith and Celerity\nIn Tradeford he passes new execution machines, finds work and listens to gossip; Regal is now called by his mother's name, Mountwell\nHe studies Regal's grand palace and realises what will happen if Buckkeep falls",
+   "title": "Tradeford",
+   "moment": "",
+   "questions": ""
+  },
+  "fq09": {
+   "ch": "9",
+   "id": "fq09",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-galen",
+    "f-regal",
+    "f-verity",
+    "f-will"
+   ],
+   "notes": "How Galen formed the last coterie\nFitz sneaks into Regal's palace and hides\nOne of his old torturers spots him and only recognises him as Fitz kills him\nHe poisons Regal's belongings while Verity questions him through the Skill\nA guard sees him; Fitz kills him, then realises Will was looking through the guard's eyes\nWill nearly destroys him; Verity, furious and powerful, Skill-commands Fitz to come to him, which lets him break free\nFitz steals a horse, is recognised as he flees past the King's Circle, then sends the horse home with the Wit and heads for Verity",
+   "title": "Assassin",
+   "moment": "",
+   "questions": ""
+  },
+  "fq10": {
+   "ch": "10",
+   "id": "fq10",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-verity",
+    "f-chade",
+    "f-regal"
+   ],
+   "notes": "Slavery in the Six Duchies\nFitz struggles to set out for Verity as commanded and works out his route\nSomeone offers gold for his earring and its history; he refuses and keeps it\nHe hears Chade is hunted, with rewards unlikely ever to be paid, and dreams of him\nHe finds work with a caravan heading towards the Mountains and wonders what life he might have had",
+   "title": "Hiring Fair",
+   "moment": "",
+   "questions": ""
+  },
+  "fq11": {
+   "ch": "11",
+   "id": "fq11",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-chade",
+    "f-molly",
+    "f-burrich",
+    "f-nettle",
+    "f-verity",
+    "f-starling"
+   ],
+   "notes": "What Chade did after Shrewd's death and Regal's move to Tradeford\nFitz dreams that Molly left him to protect their child, and sees Burrich helping her give birth to their daughter\nVerity's Skill-command stops him going to them\nHe plods along with the caravan; the minstrel Starling seeks his company\nGuards in local livery make him uneasy\nHe treats an injured performer's apprentice; she propositions him, and is angry when he refuses",
+   "title": "Shepherd",
+   "moment": "",
+   "questions": ""
+  },
+  "fq12": {
+   "ch": "12",
+   "id": "fq12",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-starling",
+    "f-regal",
+    "f-verity",
+    "f-nighteyes"
+   ],
+   "notes": "Starling warns Fitz that Regal's guards are searching for someone who looks like him\nShe sings a song about the Witted Bastard; the caravan talks it over\nThe woman he refused works out who he is; Starling says she wants to follow him to Verity\nRegal's soldiers find the caravan, one of them a former torturer; the Wit warns Fitz of their ambush, but he's caught\nFitz poisons his captors, who die of a gut sickness by midday\nHe frees and resupplies himself, comforted by a faint touch of Nighteyes",
+   "title": "Suspicions",
+   "moment": "",
+   "questions": ""
+  },
+  "fq13": {
+   "ch": "13",
+   "id": "fq13",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-burrich",
+    "f-molly",
+    "f-regal",
+    "f-will",
+    "f-starling"
+   ],
+   "notes": "Fitz dreams of Burrich and Molly and realises they think he's dead\nAt Blue Lake he can't get passage across and takes a room at an inn\nHe learns Regal himself is looking for him\nHe plans another attempt on Regal; a weasel warns him of a trap involving Will\nStarling finds him: smugglers still cross the closed border, and she offers to take him; she credits his fight in Buck with saving her brother",
+   "title": "Blue Lake",
+   "moment": "",
+   "questions": ""
+  },
+  "fq14": {
+   "ch": "14",
+   "id": "fq14",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-starling",
+    "f-regal",
+    "f-molly",
+    "f-burrich",
+    "f-nighteyes"
+   ],
+   "notes": "Fitz bathes; Starling cuts his hair and beard so he's harder to recognise\nThey'll travel with pilgrims stuck by Regal's border closures\nThey bargain with the smugglers and stay the night at their house\nFitz dreams of Molly letting Burrich into her home, and of a lone wolf running",
+   "title": "Smugglers",
+   "moment": "",
+   "questions": ""
+  },
+  "fq15": {
+   "ch": "15",
+   "id": "fq15",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-kettricken",
+    "f-verity",
+    "f-kettle",
+    "f-starling",
+    "f-nighteyes",
+    "f-regal"
+   ],
+   "notes": "Kettricken, back in Jhaampe, has been searching the Mountains for Verity\nFitz replaces a sick driver and is put in charge of an old woman's cart\nThrough a snowstorm she introduces herself as Kettle, from Buck\nStarling's music settles the camp\nNighteyes returns from a wolf pack and reveals Verity's command binds him too\nFitz explains away the wolf to the party\nFitz feels Regal Skilling, still searching the mountain roads for him",
+   "title": "Kettle",
+   "moment": "",
+   "questions": "Who is Kettle really?"
+  },
+  "fq16": {
+   "ch": "16",
+   "id": "fq16",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-molly",
+    "f-nettle",
+    "f-nighteyes",
+    "f-kettle",
+    "f-starling"
+   ],
+   "notes": "Fitz thinks of Molly and their child as they set out early; Nighteyes goes hunting\nKettle says she's going to find a rumoured prophet in the Mountains\nThey shelter in a bolthole; Kettle quizzes Fitz but shares her food\nStarling wakes him and he admits he has the Wit; she plans a song about him\nShe tells him he was foolish to expect Molly to wait, and offers him comfort; he declines\nKettle unsettles him with how much she knows; he dreams of a raid",
+   "title": "Bolthole",
+   "moment": "",
+   "questions": ""
+  },
+  "fq17": {
+   "ch": "17",
+   "id": "fq17",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-kettle",
+    "f-nighteyes",
+    "f-regal",
+    "f-burl",
+    "f-starling"
+   ],
+   "notes": "Fitz overuses elfbark; Kettle scolds him\nNighteyes ranges ahead, irritating the smugglers\nThey cross a river on a hidden barge; Nighteyes is swept into the water\nLocal soldiers double-cross them, meaning to hand Fitz to Regal\nNighteyes struggles ashore\nBurl, one of Galen's old students, recognises Fitz and dismisses the soldiers\nBurl has two of Starling's fingers broken in front of Fitz to make him comply, and takes him towards Moonseye",
+   "title": "River Crossing",
+   "moment": "",
+   "questions": ""
+  },
+  "fq18": {
+   "ch": "18",
+   "id": "fq18",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-nighteyes",
+    "f-starling",
+    "f-kettle"
+   ],
+   "notes": "Fitz and Nighteyes reassure each other through the Wit\nNighteyes warns of an attack: it's the smugglers' family coming for their kin\nFitz is held in a guarded cell at Moonseye\nFires spread through the town; Nighteyes shows himself to the guards, who flee, and fetches the key\nStarling arrives, and she, Fitz and Kettle escape into the cold\nStarling tells him what happened to the others",
+   "title": "Moonseye",
+   "moment": "",
+   "questions": ""
+  },
+  "fq19": {
+   "ch": "19",
+   "id": "fq19",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-starling",
+    "f-kettle",
+    "f-regal",
+    "f-burl",
+    "f-will",
+    "f-carrod",
+    "f-nighteyes",
+    "f-kettricken"
+   ],
+   "notes": "Fitz sends Starling and Kettle ahead and draws the pursuit onto himself\nHe uses the Skill openly to pull Regal's attention, and finds Burl being tortured by Will and Carrod while Regal watches\nFitz lashes out brutally through the Skill; Nighteyes is frightened\nHe decides against going around Jhaampe\nRegal's soldiers chase him with an Old Blood tracker; Nighteyes leads them off\nThe tracker corners Fitz and shoots him in the back\nFitz tries to escape into Nighteyes's body; the wolf refuses\nNighteyes snaps off the arrow shaft, leaving the head in Fitz",
+   "title": "Pursuit",
+   "moment": "",
+   "questions": ""
+  },
+  "fq20": {
+   "ch": "20",
+   "id": "fq20",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-nighteyes",
+    "f-fool",
+    "f-kettricken",
+    "f-verity",
+    "f-chade",
+    "f-patience",
+    "f-starling",
+    "f-kettle"
+   ],
+   "notes": "Delirious, Fitz is led by Nighteyes to someone who takes him in\nHe drifts in and out with frostbite, the arrow wound and exhaustion\nHis carer is the Fool; they swap news\nKettricken's baby was stillborn, and she mourns Verity as dead\nChade and Patience are at work; there's no word of Starling or Kettle\nFitz asks the Fool to keep his survival from Kettricken and Chade; the Fool reluctantly agrees and makes jokes about his 'holy' wound",
+   "title": "Jhaampe",
+   "moment": "",
+   "questions": ""
+  },
+  "fq21": {
+   "ch": "21",
+   "id": "fq21",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-fool",
+    "f-starling",
+    "f-kettricken",
+    "f-nettle",
+    "f-chade",
+    "f-nighteyes",
+    "f-verity",
+    "f-kettle"
+   ],
+   "notes": "The Fool turns away visitors who treat him as a holy man; Fitz rebuffs Starling\nFitz learns Kettricken knows about his daughter and means to make her the Farseer heir\nTo protect the child, Fitz lies to the Fool and denies she's his\nStarling tells Kettricken about the baby, and the lie falls apart\nKettricken arrives angry; Chade follows, overjoyed Fitz is alive, and Fitz challenges him over the child\nNighteyes offers to kill them all; Fitz confesses Verity's command is pulling him on, and everyone but the Fool leaves\nFitz apologises; the Fool explains his reasoning and some of his prophetic gifts\nThe arrowhead is cut out of Fitz's back; Starling reveals what Chade has been doing",
+   "title": "Confrontations",
+   "moment": "",
+   "questions": ""
+  },
+  "fq22": {
+   "ch": "22",
+   "id": "fq22",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-chade",
+    "f-kettricken",
+    "f-verity",
+    "f-fool",
+    "f-kettle",
+    "f-molly",
+    "f-nettle"
+   ],
+   "notes": "Chade is described as a folk hero of the Red-Ship Wars\nFitz learns more about why everyone believed him dead, and is warned about Kettricken\nHe dreams of Verity plunging his arms into raw magic and pleading for help; the dream triggers a seizure, treated with elfbark\nThe Fool says few in Jhaampe know who Fitz is, and asks about Kettle\nKettricken demands a report of everything he has done\nShe plans to bring Molly and the baby to Jhaampe to secure the Farseer line; Fitz objects and vows to find Verity\nThrough Verity, Fitz glimpses the Skill-river, a vast current of raw magic",
+   "title": "Departure",
+   "moment": "",
+   "questions": "What is Verity doing with his arms in that river of magic?"
+  },
+  "fq23": {
+   "ch": "23",
+   "id": "fq23",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-kettricken",
+    "f-starling",
+    "f-chade",
+    "f-fool",
+    "f-kettle",
+    "f-regal",
+    "f-verity"
+   ],
+   "notes": "Kettricken prepares an expedition to find Verity; Starling will join\nChade returns to Buck, leaving gifts Fitz grumbles about; the Fool helps him see Chade's side\nThe Fool and Kettle announce they're coming too\nRegal's messenger demands Fitz be handed over as a goodwill gesture, so they leave in a hurry\nStarling catches up, angry; Kettle follows slowly and reaches an understanding with Kettricken\nFitz refuses Kettricken's request to Skill to Verity, fearing Regal's coterie\nKettricken chooses jeppas, mountain pack animals, over Fitz's objections",
+   "title": "The Mountains",
+   "moment": "",
+   "questions": ""
+  },
+  "fq24": {
+   "ch": "24",
+   "id": "fq24",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-nighteyes",
+    "f-kettle",
+    "f-molly",
+    "f-burrich",
+    "f-verity",
+    "f-kettricken"
+   ],
+   "notes": "The party slowly searches for Verity\nNighteyes senses an old road and doesn't like it; Fitz steps onto it anyway\nThe road is soaked in Skill and Fitz drifts; Kettle keeps pace with him\nKettle won't camp on the road, so they camp beside it; she clearly knows more than she lets on\nA storm hits; Fitz sees visions of Molly and Burrich\nVerity forces him back to himself, leaving him despondent",
+   "title": "The Skill Road",
+   "moment": "",
+   "questions": "How does Kettle know so much about the Skill?"
+  },
+  "fq25": {
+   "ch": "25",
+   "id": "fq25",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-fool",
+    "f-starling",
+    "f-nighteyes",
+    "f-kettle",
+    "f-kettricken"
+   ],
+   "notes": "The party tries to keep Fitz grounded on the road, with limited success\nThe Fool and Starling partly make peace; Nighteyes brings back meat\nThey take turns singing and reciting; Kettle dislikes Fitz's choice\nKettricken admits she feels she has failed\nKettle teaches Fitz a stone game from Buck and sets a puzzle; Nighteyes solves it like a hunting pack, surprising her\nThe Fool talks about Kettle; Starling questions the Fool about his love life\nFitz romps with Nighteyes and sleeps deeply",
+   "title": "Strategy",
+   "moment": "",
+   "questions": ""
+  },
+  "fq26": {
+   "ch": "26",
+   "id": "fq26",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-kettricken",
+    "f-starling",
+    "f-fool",
+    "f-nighteyes",
+    "f-kettle",
+    "f-verity"
+   ],
+   "notes": "Kettricken warns the way will get harder and may force them onto the road\nStarling claims the Fool is a woman in love with Fitz; Fitz dismisses it\nThe terrain forces Fitz onto the road; Nighteyes anchors him\nKettle gives him a rhyme about the Skilled to puzzle over, then more stone puzzles\nFitz follows a road that no longer exists, and the others pull him back\nThe Fool comforts everyone as the White Prophet; Kettle allows Fitz a little elfbark\nFitz and Nighteyes talk Kettricken out of splitting up\nVerity reaches Fitz through the Skill; Fitz comforts Kettricken before the pull drags him away",
+   "title": "Signposts",
+   "moment": "",
+   "questions": "Is Starling right about the Fool?"
+  },
+  "fq27": {
+   "ch": "27",
+   "id": "fq27",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-molly",
+    "f-nettle",
+    "f-chade",
+    "f-regal",
+    "f-verity",
+    "f-nighteyes"
+   ],
+   "notes": "Fitz stumbles through an ancient city that scrambles his senses\nIn Skill visions by his fire he sees Molly with Nettle, then Chade meeting an ally about Regal\nIn the morning he sees images of dragons and, from a high point, signs of an old catastrophe and a map Verity must have used\nHe tries to copy the map but keeps falling into visions\nHe staggers back through a stone pillar and finds Nighteyes waiting",
+   "title": "The City",
+   "moment": "",
+   "questions": "Who built this city, and what happened to them?"
+  },
+  "fq28": {
+   "ch": "28",
+   "id": "fq28",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-kettle",
+    "f-kettricken",
+    "f-fool",
+    "f-nighteyes",
+    "f-regal",
+    "f-verity"
+   ],
+   "notes": "Fitz reports back, with Kettle angrily interrupting; Kettricken studies the map he brought\nThe Fool is feverish; Fitz prepares elfbark for him despite Kettle's objections\nNighteyes spots riders approaching at dawn and the party withdraws across a rockslide\nRegal has sent them after Verity and Fitz\nFitz plans an ambush with Nighteyes, and Kettle volunteers to help; half the pursuers die and the party takes their supplies\nKettle reveals she was exiled for using the Skill to kill a member of her own coterie, and asks about Fitz's work as an assassin",
+   "title": "The Coterie",
+   "moment": "",
+   "questions": ""
+  },
+  "fq29": {
+   "ch": "29",
+   "id": "fq29",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-fool",
+    "f-nighteyes",
+    "f-kettricken",
+    "f-starling"
+   ],
+   "notes": "Fitz is shaken by a vision\nThe Fool explains his illness is natural for his kind and talks about his prophetic powers\nNighteyes invites the Fool to hunt\nFitz and the Fool are pulled into Skill-memories of the past in an old village, and the party has to rescue them\nKettricken points out that Starling is jealous; Fitz denies it",
+   "title": "The Rooster Crown",
+   "moment": "",
+   "questions": ""
+  },
+  "fq30": {
+   "ch": "30",
+   "id": "fq30",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-fool",
+    "f-starling",
+    "f-kettricken",
+    "f-girldragon"
+   ],
+   "notes": "The party leaves the Skill road for an overgrown track; the Fool dodges Fitz's questions about Starling\nThey find a carved stone dragon that Fitz senses is alive; he warns the others, but they investigate anyway\nKettricken plans to search the one place on their map they haven't reached\nHunting with Fitz, Starling explains her outlook and offers herself to him; he deflects",
+   "title": "The Stone Garden",
+   "moment": "",
+   "questions": "Why do the stone dragons feel alive?"
+  },
+  "fq31": {
+   "ch": "31",
+   "id": "fq31",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-nighteyes",
+    "f-burl",
+    "f-fool",
+    "f-kettle",
+    "f-kettricken",
+    "f-verity"
+   ],
+   "notes": "Hunting, Nighteyes scents Burl, who attacks Fitz through the Skill\nNighteyes drives Burl off; Fitz pulls the Fool out of a Skill trance and finds a bond has formed between them\nKettle prepares elfbark for the Fool; Kettricken demands explanations\nKettle learns how long Fitz and Verity have used elfbark; Fitz gives it up and starts to suffer",
+   "title": "Elfbark",
+   "moment": "",
+   "questions": ""
+  },
+  "fq32": {
+   "ch": "32",
+   "id": "fq32",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-nighteyes",
+    "f-kettricken",
+    "f-fool",
+    "f-molly"
+   ],
+   "notes": "Nighteyes tells Fitz that Kettricken has spoken to him through the Wit\nThe feverish Fool seems to pass out when Fitz mentions Molly's town; he'd simply been asleep\nFitz realises the meaning of something the Fool told him before\nFitz sets out a final testament to the Fool; the Fool's answer confirms his bond with Nighteyes",
+   "title": "Capelin Beach",
+   "moment": "",
+   "questions": ""
+  },
+  "fq33": {
+   "ch": "33",
+   "id": "fq33",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-nighteyes",
+    "f-carrod",
+    "f-verity",
+    "f-kettricken",
+    "f-kettle"
+   ],
+   "notes": "The party reaches the quarry; Nighteyes finds Carrod of Regal's coterie, dead, killed through the Skill\nThey find half-finished dragon carvings, and then Verity\nKettricken flees from the sight of him, and Nighteyes follows her\nVerity is obsessed with carving, neglecting food and sleep; Kettle and Fitz get him to rest\nKettle explains how far Verity has got and the threat Carrod posed",
+   "title": "The Quarry",
+   "moment": "",
+   "questions": "What is Verity making?"
+  },
+  "fq34": {
+   "ch": "34",
+   "id": "fq34",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-fool",
+    "f-verity",
+    "f-kettle",
+    "f-kettricken",
+    "f-girldragon",
+    "f-nighteyes",
+    "f-regal"
+   ],
+   "notes": "The Fool touches Verity and his fingertips are marked with Skill; Kettle tends him and sends Fitz to Verity\nVerity explains he is carving a dragon; Kettricken embraces him\nThrough the touch, the Fool learns Verity means to wake the dragon and fight the Raiders alone\nKettle decides they will stay to help\nKettricken confides her sadness beside the carving of a girl on a dragon\nThe Fool plans to visit the girl on the dragon and tells Fitz what led Regal to hunt the quarry",
+   "title": "Girl on a Dragon",
+   "moment": "",
+   "questions": ""
+  },
+  "fq35": {
+   "ch": "35",
+   "id": "fq35",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-fool",
+    "f-girldragon",
+    "f-kettle",
+    "f-verity",
+    "f-kettricken",
+    "f-regal",
+    "f-nighteyes"
+   ],
+   "notes": "Verity returns to his carving\nFitz and the Fool go back to Girl-on-a-Dragon; the Fool touches it with his Skill-marked fingers and it goes badly\nKettle scolds them both harshly, but softens slightly when Fitz scolds her back\nVerity drops his work for a while and becomes more himself, which heartens Kettricken; he warns Regal can listen through the Fool\nVerity refuses Fitz's help and insists on finishing the dragon alone\nKettle argues dragon-making was always a shared work, and reveals who she really is\nTogether, Fitz, the Fool and Nighteyes help her break free of her punishment; she takes back her name, Kestrel\nKestrel goes back to helping Verity, and Fitz resolves to join his king",
+   "title": "Kettle's Secrets",
+   "moment": "",
+   "questions": ""
+  },
+  "fq36": {
+   "ch": "36",
+   "id": "fq36",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-rawbread",
+    "f-verity",
+    "f-molly",
+    "f-burrich",
+    "f-nettle",
+    "f-fool",
+    "f-nighteyes",
+    "f-kettricken",
+    "f-regal"
+   ],
+   "notes": "History between the Six Duchies and the Out Islands; the Raiders' leader is named: Kebal Rawbread\nVerity refuses Fitz's help because Fitz doesn't understand what he'd be giving\nFitz checks on Molly and Burrich through the Skill and finds them under attack; Molly drives off the attackers with her bees, saving Burrich and Nettle\nFitz, the Fool, Nighteyes and Kettricken gather fish and firewood\nVerity sends Fitz through the standing stones to the garden of stone dragons to try to wake them\nFitz spots Regal's soldiers and sets a trap that kills one\nVerity arrives, takes the surrender of a soldier named Tag, and sends him to announce Verity's return",
+   "title": "The Wit and the Sword",
+   "moment": "",
+   "questions": ""
+  },
+  "fq37": {
+   "ch": "37",
+   "id": "fq37",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-verity",
+    "f-nighteyes",
+    "f-kettle",
+    "f-molly"
+   ],
+   "notes": "Red Ships raid deep inland while few troops remain to stop them\nVerity and Fitz return to the anxious party; Nighteyes is glad to see Fitz\nKestrel reveals Verity took her to the Skill-river to restore her strength; Fitz is jealous\nFitz offers himself to the dragon; Verity refuses\nKestrel tells Fitz he has memories of his mother, and that Molly is beyond his reach now\nFitz grows angry; Verity puts the anger into the dragon and thanks Fitz for helping him feel again\nThe carving is finished, but the dragon doesn't wake; Verity despairs, and he and Kestrel fall asleep",
+   "title": "Feeding the Dragon",
+   "moment": "",
+   "questions": "Why won't the dragon wake?"
+  },
+  "fq38": {
+   "ch": "38",
+   "id": "fq38",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-verity",
+    "f-molly",
+    "f-burrich",
+    "f-kettricken",
+    "f-girldragon",
+    "f-fool",
+    "f-nighteyes",
+    "f-kettle",
+    "f-starling"
+   ],
+   "notes": "Verity wakes Fitz\nFitz offers himself to the dragon in exchange for one last look at Molly; Verity agrees\nFitz sees Molly caring for Burrich; they admit they've accepted Fitz's death, and their love for each other\nVerity and Fitz swap bodies so Verity can spend a night with Kettricken; Fitz hobbles about in Verity's old body\nFitz pours some of his pain and memories into Girl-on-a-Dragon; Kestrel commends him\nThey swap back; Verity says Kettricken will bear his heir\nStarling repeats her offer, and this time Fitz accepts\nNighteyes reminds Starling of the Wit-bond, and they go back to waking Verity's dragon",
+   "title": "Verity's Bargain",
+   "moment": "",
+   "questions": ""
+  },
+  "fq39": {
+   "ch": "39",
+   "id": "fq39",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-verity",
+    "f-kettle",
+    "f-kettricken",
+    "f-starling",
+    "f-nighteyes",
+    "f-fool",
+    "f-girldragon",
+    "f-burl",
+    "f-will",
+    "f-regal"
+   ],
+   "notes": "Verity says goodbye to Kettricken and enters his dragon together with Kestrel\nThe dragon will carry Kettricken and Starling to Buckkeep; Fitz can't go back to Buck, so he and Nighteyes stay, and the Fool insists on staying with him\nThe dragon flies off; the Fool has gone to Girl-on-a-Dragon\nBurl attacks the Fool, Nighteyes attacks Burl, and Burl dies; the blood and the Wit wake Girl-on-a-Dragon, who carries the Fool away\nWill attacks Fitz, with Regal guiding him and more Skill-users joining\nGirl-on-a-Dragon returns and attacks Regal's men; Will flees through a Skill-pillar, dragging Fitz and Nighteyes with him\nBlood and the Wit wake another stone dragon, which hunts alongside them\nFitz and Nighteyes understand what wakes the dragons, rouse the rest, and send them with the Fool to help Verity",
+   "title": "Verity's Dragon",
+   "moment": "",
+   "questions": ""
+  },
+  "fq40": {
+   "ch": "40",
+   "id": "fq40",
+   "pov": "Fitz",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-nighteyes",
+    "f-will",
+    "f-regal",
+    "f-verity",
+    "f-kettricken",
+    "f-starling",
+    "f-patience"
+   ],
+   "notes": "Fitz and Nighteyes survey the battlefield and find Will dying\nFitz Skills through Will to reach Regal for one last attempt\nHe finds Regal drugged against pain and raging jealously at Verity\nFitz uses the Skill to burn a command into Regal: serve Kettricken and her heir\nFitz keeps watch until Will dies, then he and Nighteyes wander off\nVerity and the dragons fall on the Red-Ship Raiders; Kettricken and Starling reach Buckkeep and Patience greets them\nRegal backs Kettricken, makes amends and steps aside for her and Verity's heir, then dies soon after an attack by a large rat-like creature",
+   "title": "Regal",
+   "moment": "",
+   "questions": ""
+  },
+  "fq41": {
+   "ch": "41",
+   "id": "fq41",
+   "pov": "Fitz (looking back)",
+   "book": "2",
+   "chars": [
+    "f-fitz",
+    "f-nighteyes",
+    "f-starling",
+    "f-hap",
+    "f-patience",
+    "f-burrich",
+    "f-molly",
+    "f-nettle",
+    "f-kettricken",
+    "f-dutiful",
+    "f-chade",
+    "f-fool",
+    "f-girldragon",
+    "f-verity"
+   ],
+   "notes": "Old Fitz tells how the Red-Ship War ended\nHe and Nighteyes live quietly; Starling brings them a foundling, Hap, whom Fitz raises and teaches\nPatience runs Tradeford, which becomes a farming hub\nBurrich and Molly marry, have more children and breed horses\nKettricken gives birth to a son, Prince Dutiful\nChade becomes publicly known and is the subject of Starling's great song\nGirl-on-a-Dragon brings the Fool to Buckkeep; he doesn't stay long\nFitz and Nighteyes wander for years, then settle near Forge in Buck; Fitz still uses the Skill and herbs for the pain, and they dream of carving dragons",
+   "title": "The Scribe",
+   "moment": "",
+   "questions": ""
+  },
+  "fr00": {
+   "ch": "0",
+   "id": "fr00",
+   "pov": "Fitz (looking back)",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-burrich",
+    "f-molly"
+   ],
+   "notes": "Old Fitz reflects on the Six Duchies' magics, passed down by word of mouth and needing an inborn talent\nHe wonders whether he has any right to write about traditions he never belonged to\nHe remembers his feelings for Molly and his life as an apprentice assassin\nIn Jhaampe he recovers slowly from the poison, with seizures and weakness, while Burrich struggles to treat him\nFitz begins to see Burrich differently, orders him home to Buckkeep, and falls asleep",
+   "title": "Dreams and Awakenings",
+   "moment": "",
+   "questions": "Will Fitz ever recover from the poisoning?"
+  },
+  "fr01": {
+   "ch": "1",
+   "id": "fr01",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-shrewd"
+   ],
+   "notes": "Opens on the role of King-in-Waiting and Queen-in-Waiting\nIn a Skill vision Fitz finds himself inside King Shrewd's mind and feels what it's like to be old\nThrough Shrewd he learns the Red Ships are attacking Siltbay\nShrewd orders aid sent, then notices Fitz in his head, and the link breaks\nFitz decides to return to Buckkeep after all, reversing his wish to withdraw from the world",
+   "title": "Siltbay",
+   "moment": "",
+   "questions": "How did Fitz reach Shrewd through the Skill, so far away?"
+  },
+  "fr02": {
+   "ch": "2",
+   "id": "fr02",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-burrich",
+    "f-hands",
+    "f-regal",
+    "f-shrewd",
+    "f-verity"
+   ],
+   "notes": "Fitz, Burrich and the stable boy Hands make a slow winter journey home from the Mountain Kingdom\nIn an inland town they hear grumbling about the Raiders and praise for Regal; Burrich warns Regal still wants Fitz dead\nThe Buckkeep gate guard challenges them; Burrich warns Fitz to remember his place as a bastard\nBoth Shrewd and Verity turn Fitz away when he tries to report",
+   "title": "The Homecoming",
+   "moment": "",
+   "questions": ""
+  },
+  "fr03": {
+   "ch": "3",
+   "id": "fr03",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-verity",
+    "f-lacey",
+    "f-patience",
+    "f-molly"
+   ],
+   "notes": "Opens with an old scroll about King Wisdom and his journey to the Elderlings\nVerity calls Fitz to his tower room through the Skill; they talk openly and Verity shows real affection\nLacey takes Fitz to Patience, who notices the poison's after-effects and sends him to rest\nFitz goes to find Molly; she's furious about his lies and drinking, tells him of her family's hard times, and leaves him in despair",
+   "title": "Renewing Ties",
+   "moment": "",
+   "questions": "Who were the Elderlings, and could they help now?"
+  },
+  "fr04": {
+   "ch": "4",
+   "id": "fr04",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-fool",
+    "f-patience",
+    "f-lacey",
+    "f-chade",
+    "f-verity",
+    "f-kettricken",
+    "f-molly",
+    "f-nighteyes"
+   ],
+   "notes": "Fitz sleeps badly; the Fool teases him\nPatience and Lacey fuss over him and warn him off courting Molly\nChade calls him in, talks politics, reports trouble between Verity and Kettricken, and scolds him about Molly\nIn Buckkeep Town, Fitz buys a young wolf cub from a man selling animals for fighting\nHe takes the cub out of town to hide and strengthen him",
+   "title": "Dilemmas",
+   "moment": "",
+   "questions": "Can Fitz keep the cub without bonding to him?"
+  },
+  "fr05": {
+   "ch": "5",
+   "id": "fr05",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-burrich",
+    "f-patience",
+    "f-nighteyes",
+    "f-kettricken",
+    "f-chade",
+    "f-shrewd",
+    "f-regal",
+    "f-wallace",
+    "f-serene",
+    "f-brawndy",
+    "f-celerity"
+   ],
+   "notes": "Fitz mopes about Molly; Burrich scolds him, then gets upset when Fitz says Patience warned him off her\nFitz changes his habits and nurses the wolf cub back to health\nHe becomes close to Kettricken and, as Chade intended, her unofficial adviser\nShrewd summons Fitz while Regal confronts him; once the new attendant Wallace leaves, Shrewd sends Fitz on a quiet errand to Bearns\nSerene, Galen's successor, shows how much she hates Fitz\nIn Bearns, Fitz provokes a troublemaking lady called Virago, who shows signs of oath-breaking and flees; Duke Brawndy and his daughter Celerity are oddly warm to him",
+   "title": "Gambit",
+   "moment": "",
+   "questions": "Why is Celerity so interested in Fitz?"
+  },
+  "fr06": {
+   "ch": "6",
+   "id": "fr06",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-regal",
+    "f-kettricken",
+    "f-verity"
+   ],
+   "notes": "Back at Buckkeep, Fitz sees Regal riding with Kettricken\nVerity summons him through the Skill\nVerity reports Forged Ones are gathering around Buckkeep\nHe asks Fitz to learn more and quietly kill some of them\nFitz raises Regal's interest in Kettricken; Verity sets it aside",
+   "title": "Forged Ones",
+   "moment": "",
+   "questions": "Why are the Forged drifting towards Buckkeep?"
+  },
+  "fr07": {
+   "ch": "7",
+   "id": "fr07",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-kettricken",
+    "f-nighteyes",
+    "f-patience",
+    "f-molly",
+    "f-wallace",
+    "f-shrewd",
+    "f-fool",
+    "f-regal",
+    "f-verity"
+   ],
+   "notes": "Kettricken is isolated at court while Fitz's bond with the cub deepens\nFitz visits Patience, has an awkward moment with Molly and leaves her a gift; he hears gossip that Wallace is drugging Shrewd\nWallace tries to keep Fitz from Shrewd; the Fool backs Fitz and needles the king\nShrewd keeps repeating himself oddly, and Fitz and the Fool discuss it\nFitz rescues Kettricken from Forged Ones and realises Regal set up the attack, but can't prove it\nVerity's search party arrives; he publicly scolds Kettricken and takes her home\nThat night Verity asks Fitz about the vivid dreams Fitz's Skill has been leaking to him",
+   "title": "Encounters",
+   "moment": "",
+   "questions": "What is Wallace putting in Shrewd's medicine?"
+  },
+  "fr08": {
+   "ch": "8",
+   "id": "fr08",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-verity",
+    "f-kettricken",
+    "f-regal",
+    "f-shrewd",
+    "f-chade",
+    "f-molly"
+   ],
+   "notes": "Opens with a ballad; the court prepares a hunt\nVerity dithers and sends Fitz in his place\nKettricken turns the hunt into a ride to recover the bodies of people killed by raiders; the hunters follow solemnly\nRegal is furious, and Verity becomes unexpectedly bold\nKettricken leads a funeral procession home; Fitz prepares the bodies and finds a childhood friend among the dead\nShrewd presides over a solemn feast\nChade praises Kettricken, scolds Fitz for careless talk and sends him on a secret mission\nFitz and Molly admit their love and kiss; Fitz is shaken by seeing Verity's weakness",
+   "title": "The Queen Awakens",
+   "moment": "",
+   "questions": ""
+  },
+  "fr09": {
+   "ch": "9",
+   "id": "fr09",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-patience",
+    "f-lacey",
+    "f-kettricken",
+    "f-nighteyes",
+    "f-burrich"
+   ],
+   "notes": "Patience warns Fitz about court intrigue\nLacey shows Fitz she is far more than a lady's maid\nKettricken leaves Buckkeep on foot to join Verity; Fitz chases after her\nShe resents his indifference and notices the wolf cub\nFitz talks her into coming back while staying in touch with the cub through the Wit\nFitz pays respects at the pyre of Vixen, Burrich's old dog, then plays with the cub, slips into their bond and reluctantly breaks it",
+   "title": "Guards and Bonds",
+   "moment": "",
+   "questions": ""
+  },
+  "fr10": {
+   "ch": "10",
+   "id": "fr10",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-nighteyes",
+    "f-verity",
+    "f-kettricken",
+    "f-fool",
+    "f-regal",
+    "f-molly"
+   ],
+   "notes": "How the Skill was taught before Verity's time\nFitz admits he's denying his bond with the cub less and less\nGuards ask Fitz to propose an independent guard for Kettricken; he agrees to take it to Verity\nThe Fool quizzes Fitz on why so few people in the Six Duchies have the Skill, and mocks him\nAt Kettricken's rooms Regal insults Fitz; Molly is there and slips away\nFitz realises Kettricken has a touch of the Wit, and the cub reaches her\nHe worries other Witted people might sense his bond",
+   "title": "Fool's Errand",
+   "moment": "",
+   "questions": "Why are there so few Skilled left?"
+  },
+  "fr11": {
+   "ch": "11",
+   "id": "fr11",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-nighteyes",
+    "f-verity",
+    "f-kettricken",
+    "f-fool"
+   ],
+   "notes": "Fitz teaches the cub to hunt; they miss a white rabbit in the snow\nFitz leaves the cub at a mouse-infested shack, meaning to let him go wild\nForged Ones attack Fitz while he's distracted; the cub comes to his rescue\nThe cub tells Fitz his name, Nighteyes, and their bond is sealed\nFitz reports to Verity, who is Skilling himself to exhaustion; Verity sends him back to killing Forged Ones\nThey talk about Kettricken, Verity's Skill-hunger, the Fool and the lack of Skilled people; Verity gives Fitz a mapping task",
+   "title": "Lone Wolves",
+   "moment": "",
+   "questions": ""
+  },
+  "fr12": {
+   "ch": "12",
+   "id": "fr12",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-kettricken",
+    "f-verity",
+    "f-patience",
+    "f-molly",
+    "f-regal",
+    "f-nighteyes"
+   ],
+   "notes": "A bleak winter across the Six Duchies\nFitz brings Kettricken Verity's request that she take over the Queen's Garden; she throws herself into it with her ladies\nFitz struggles with documents Verity gave him\nVisiting Patience, he finds Molly there and makes a fool of himself; he confides in Patience and asks her to help Kettricken with the garden\nHe climbs to Molly's window; she says Regal warned her a relationship with Fitz would be unwise\nThey become lovers and part the next morning",
+   "title": "Tasks",
+   "moment": "",
+   "questions": "Why is Regal warning Molly off?"
+  },
+  "fr13": {
+   "ch": "13",
+   "id": "fr13",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-verity",
+    "f-nighteyes",
+    "f-burrich"
+   ],
+   "notes": "The teaching styles of the last two Skillmasters\nVerity gives Fitz a sword, reminds him he's still a servant and tells him to guard his mind\nVerity orders him to sharpen his Skill while clearing out nearby Forged Ones\nFitz finds Forged Ones fighting over a captured child, one of them starting to eat her\nIn a rage, Fitz and Nighteyes kill them; Nighteyes slips away before riders arrive\nBurrich, among the riders, tends Fitz's wounds and asks questions Fitz won't answer\nVerity has Burrich teach Fitz axe-fighting; Burrich objects, Verity says none of them have a choice, and Fitz insists on carrying on",
+   "title": "Hunting",
+   "moment": "",
+   "questions": ""
+  },
+  "fr14": {
+   "ch": "14",
+   "id": "fr14",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-nighteyes",
+    "f-molly",
+    "f-shrewd",
+    "f-fool",
+    "f-regal",
+    "f-verity",
+    "f-burrich"
+   ],
+   "notes": "Buckkeep celebrates Winterfest\nFitz works himself to exhaustion and sleeps from his medicine\nNighteyes wakes him to announce Molly; she asks about Shrewd, marriage and rumours of his fighting, and they spend the night together\nThe Fool apologises for earlier misdirection and urges Fitz to see Shrewd, suggesting they stand together against Regal\nVerity, through the Skill, notices odd things about Shrewd\nFitz forces his way past an attendant and tidies Shrewd's rooms; Regal interferes until Shrewd gives orders, and Fitz leaves shaken",
+   "title": "Winterfest",
+   "moment": "",
+   "questions": ""
+  },
+  "fr15": {
+   "ch": "15",
+   "id": "fr15",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-verity",
+    "f-nighteyes",
+    "f-fool",
+    "f-patience",
+    "f-chade",
+    "f-molly",
+    "f-burrich"
+   ],
+   "notes": "Verity's warships are launched\nA hunt with Nighteyes goes poorly\nThe Fool tells Fitz about his origins, admits he can see the future, and explains the idea of the White Prophet and the Catalyst\nFitz collapses, still weakened by the Mountain poison\nFeverish, he wanders the keep; Patience rescues him from an awkward moment\nChade finds another cause of his illness, gives him tasks and sends him to bed\nFitz meets Molly; next morning, Burrich's training finally clicks",
+   "title": "Secrets",
+   "moment": "",
+   "questions": "What does it mean that Fitz is the Catalyst?"
+  },
+  "fr16": {
+   "ch": "16",
+   "id": "fr16",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-verity",
+    "f-shrewd",
+    "f-molly",
+    "f-celerity",
+    "f-brawndy",
+    "f-kettricken"
+   ],
+   "notes": "The first fights against the Red Ships begin\nFitz is posted to the Rurisk, Verity's first warship, and learns sailing and some Outislander\nFitz asks Shrewd about marrying Molly; Shrewd, already approached by Celerity and Duke Brawndy, angrily refuses and briefly mistakes him for Chivalry\nVerity sends the Rurisk to Antler Island, where a raid is under way; Fitz fights in a berserk rage\nAfter the battle Fitz glimpses a white-hulled ship that vanishes, and nobody else remembers it\nHe keeps training with Verity, quarrels with Molly without telling her what Shrewd said, and visits Kettricken",
+   "title": "Verity's Ships",
+   "moment": "",
+   "questions": "What was the white ship?"
+  },
+  "fr17": {
+   "ch": "17",
+   "id": "fr17",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-shrewd",
+    "f-celerity",
+    "f-brawndy",
+    "f-molly",
+    "f-chade",
+    "f-fool",
+    "f-verity"
+   ],
+   "notes": "Shrewd summons Fitz after he's avoided the king despite pressure from the Fool and Verity\nShrewd gives him a letter from Celerity and orders a reply that day\nShrewd still means Fitz to marry Celerity and dismisses any idea of Molly\nFitz writes a bitter reply\nOn a picnic in town, Fitz tells Molly about the betrothal; she takes it with maturity, and he sulks\nChade talks about Shrewd's health and the betrothal; Fitz lashes out, and Chade warns that apologies don't always mend things\nChade sends Fitz back to hunting Forged Ones",
+   "title": "Interludes",
+   "moment": "",
+   "questions": ""
+  },
+  "fr18": {
+   "ch": "18",
+   "id": "fr18",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-verity",
+    "f-kettricken",
+    "f-fool",
+    "f-shrewd",
+    "f-molly",
+    "f-celerity",
+    "f-patience",
+    "f-burrich",
+    "f-regal"
+   ],
+   "notes": "A warship Verity outfitted deserts and turns pirate\nFitz gardens with Kettricken; the Fool has been using her to keep an eye on Shrewd\nKettricken suggests seeking the Elderlings' help, as King Wisdom once did; Verity seizes on the idea\nFitz broods over Molly and Celerity; Patience hints his affair has consequences\nWith Fitz as witness, Verity asks Shrewd to let him go seek the Elderlings; Shrewd doubts it but agrees\nRegal sees his chance to be rid of a rival, and the half-brothers' hostility shows\nFitz visits Molly but is overwhelmed by memories of Verity's Skill-time with Kettricken",
+   "title": "Elderlings",
+   "moment": "",
+   "questions": "Are the Elderlings real?"
+  },
+  "fr19": {
+   "ch": "19",
+   "id": "fr19",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-verity",
+    "f-regal",
+    "f-chade",
+    "f-kettricken",
+    "f-shrewd",
+    "f-brawndy"
+   ],
+   "notes": "Verity's party leaves for the Mountains; Verity, energised, gives Fitz tasks and criticises the Skilled aides assigned to him\nRegal mocks the quest; Chade seems more distant\nAnother Forging happens because defences were moved for lack of money\nVerity's rooms have been searched; Fitz retrieves items, and Kettricken wants to act against Regal; Fitz talks her down\nAt the stables Regal tries to sell horses he has no right to sell; Fitz defuses it\nKettricken says Shrewd is in Regal's grip; Regal claims Verity gave Bearns up to the Raiders, which Fitz denies",
+   "title": "Messages",
+   "moment": "",
+   "questions": ""
+  },
+  "fr20": {
+   "ch": "20",
+   "id": "fr20",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-shrewd",
+    "f-regal",
+    "f-chade",
+    "f-brawndy",
+    "f-celerity",
+    "f-fool",
+    "f-kettricken",
+    "f-molly",
+    "f-patience",
+    "f-burrich"
+   ],
+   "notes": "News that Outislander attitudes are hardening\nShrewd drinks tea laced with an addictive herb and becomes delirious; Regal stages a money crisis and taunts Fitz towards violence; Fitz walks away\nChade admits he has been supplying Shrewd with drugs for his own reasons and says the Red Ships want only terror\nDuke Brawndy arrives and Regal slights him on purpose; Celerity's attention unsettles Fitz\nThe Fool, beaten by Regal's thugs, asks whether Fitz has fathered a child and warns of plots against Kettricken\nFitz asks Molly if she's pregnant; she denies it, and reveals Patience once loved Burrich, who chose his oath of service over her",
+   "title": "Mishaps",
+   "moment": "",
+   "questions": "Is Molly pregnant?"
+  },
+  "fr21": {
+   "ch": "21",
+   "id": "fr21",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-kettricken",
+    "f-brawndy",
+    "f-regal",
+    "f-shrewd",
+    "f-celerity",
+    "f-verity",
+    "f-fool",
+    "f-serene",
+    "f-justin",
+    "f-nighteyes"
+   ],
+   "notes": "The Mountain Kingdom's future while the Six Duchies fight the Red Ships\nKettricken honours Duke Brawndy and softens him, but Regal's insult stands\nShrewd gives Brawndy no aid; Kettricken quietly gives him money; Fitz must court Celerity\nFitz acts as the Skill-link between Shrewd and Verity, refusing to pass on some of Shrewd's messages; Verity backs him\nBoth are exhausted; Regal takes charge of Shrewd and sends the Fool to look after Fitz\nSerene and Justin attack Fitz's mind; Nighteyes defends him, and the Fool's arrival stops them",
+   "title": "Dark Days",
+   "moment": "",
+   "questions": ""
+  },
+  "fr22": {
+   "ch": "22",
+   "id": "fr22",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-molly",
+    "f-chade",
+    "f-regal",
+    "f-serene",
+    "f-justin",
+    "f-will",
+    "f-burrich",
+    "f-verity",
+    "f-shrewd",
+    "f-patience",
+    "f-kettricken"
+   ],
+   "notes": "Fitz wakes beside Molly after a night he doesn't remember\nChade summons him; Fitz shares his suspicions of Regal, and Chade fears his own secrecy is failing\nFitz grows wary of the Skilled Serene, Justin and Will\nBurrich returns wounded: Verity's party was attacked near Blue Lake by suspiciously well-equipped bandits\nShrewd dismisses Burrich; Fitz takes him to his room, and Patience arrives to treat him\nKettricken brings supplies, and Fitz realises she is pregnant",
+   "title": "Burrich",
+   "moment": "",
+   "questions": "Who sent the 'bandits' after Verity?"
+  },
+  "fr23": {
+   "ch": "23",
+   "id": "fr23",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-burrich",
+    "f-molly",
+    "f-patience",
+    "f-kettricken",
+    "f-serene",
+    "f-justin",
+    "f-brawndy"
+   ],
+   "notes": "Bearns and the coast decline after Brawndy's visit; Fitz arranges for Burrich's lodging\nAt Patience's request, Molly tends a drunk Burrich\nBurrich will guard Kettricken's door to keep her pregnancy secret\nFitz catches Serene and Justin leaving his rooms and confronts them\nGuards stop Fitz going into town\nMolly comes back exhausted and says she was attacked; Fitz suggests they separate for her safety, and she angrily rejects him and leaves",
+   "title": "Threats",
+   "moment": "",
+   "questions": ""
+  },
+  "fr24": {
+   "ch": "24",
+   "id": "fr24",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-chade",
+    "f-kettricken",
+    "f-regal",
+    "f-shrewd",
+    "f-burrich",
+    "f-grace",
+    "f-verity"
+   ],
+   "notes": "Over the winter Fitz is isolated and drinking; Buckkeep's stores are being sent inland while the coast suffers\nChade summons Fitz to help Neatbay; Kettricken backs official aid, Regal orders Fitz out, and Shrewd orders Neatbay defended\nFitz and Burrich ride two days to Neatbay and attack the besiegers\nThe Raiders strike at night; Fitz falls into a berserk state and only comes back after the battle\nBurrich notes the Raiders' strange tactics; the battle is won but something feels wrong\nFitz and Lady Grace recall the old incident with her dog; Verity's quest is glimpsed",
+   "title": "Neatbay",
+   "moment": "",
+   "questions": ""
+  },
+  "fr25": {
+   "ch": "25",
+   "id": "fr25",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-burrich",
+    "f-nighteyes",
+    "f-molly",
+    "f-verity",
+    "f-kettricken",
+    "f-regal",
+    "f-shrewd",
+    "f-fool"
+   ],
+   "notes": "Returning from Neatbay, Burrich scolds Fitz because Nighteyes was seen; Fitz dreams of Molly\nMessengers bring word that Verity is dead\nNews of Kettricken's pregnancy is out; Fitz and Burrich suspect Regal is behind the report of Verity's death\nRegal has all but taken over; Shrewd is treated as senile and Regal rules in his name\nThe Fool insists Verity is alive and begs Fitz not to harm Shrewd\nAt a feast Regal undercuts Kettricken and announces the court will move inland to Tradeford, and Shrewd confirms Kettricken will go too",
+   "title": "Buckkeep",
+   "moment": "",
+   "questions": "Is Verity really dead?"
+  },
+  "fr26": {
+   "ch": "26",
+   "id": "fr26",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-chade",
+    "f-burrich",
+    "f-shrewd",
+    "f-fool",
+    "f-kettricken",
+    "f-verity",
+    "f-regal",
+    "f-molly",
+    "f-nighteyes",
+    "f-will",
+    "f-patience",
+    "f-lacey"
+   ],
+   "notes": "Chade reflects on the difference between the Forged and the Skilled\nFitz and Burrich force their way into Shrewd's rooms; Shrewd orders Fitz to Skill so he can reach Verity\nFitz uses Shrewd's strength instead; they briefly touch Verity, alive, before Shrewd falters and Regal walks in; Burrich hauls Fitz out\nBurrich scolds Fitz for self-destruction, says Regal will soon be King-in-Waiting, and passes on that Molly visited\nNighteyes warns that Will is following Fitz, so he stays away from Molly; Chade warns his hiding place may be found\nThe court formally mourns Verity\nSkilled trainees harass Fitz; Patience's goods are plundered; Kettricken falls on a greased step, a deliberate trap, though she doesn't lose the baby\nThe beaten Fool reports Regal's latest schemes and asks to go along if Shrewd is smuggled away",
+   "title": "Skilling",
+   "moment": "",
+   "questions": ""
+  },
+  "fr27": {
+   "ch": "27",
+   "id": "fr27",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-chade",
+    "f-kettricken",
+    "f-regal",
+    "f-shrewd",
+    "f-molly",
+    "f-burrich",
+    "f-fool",
+    "f-lacey",
+    "f-serene",
+    "f-nighteyes"
+   ],
+   "notes": "Chade's plan: Kettricken fakes a miscarriage to create a distraction so Chade can see Shrewd in private; she reluctantly agrees\nThe commotion draws Regal off; Fitz distracts Shrewd's guard and Chade meets the king\nFitz hears gossip that someone has been seen around the keep's hidden ways\nMolly tells Fitz she is leaving to protect someone she loves more than him\nBurrich and the Fool sympathise; Lacey warns that axemen are breaking down Shrewd's door\nSerene waits in Fitz's room for a tense exchange; Kettricken and Fitz plan a fast escape with Chade, who seems oddly cheerful",
+   "title": "Conspiracies",
+   "moment": "",
+   "questions": "Who does Molly love more than Fitz?"
+  },
+  "fr28": {
+   "ch": "28",
+   "id": "fr28",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-burrich",
+    "f-nighteyes",
+    "f-kettricken",
+    "f-verity",
+    "f-justin",
+    "f-serene",
+    "f-brawndy",
+    "f-celerity",
+    "f-chade",
+    "f-shrewd"
+   ],
+   "notes": "Fitz plans to smuggle Shrewd and Kettricken out of Buckkeep and talks with Burrich and Nighteyes\nThey scold him for thanking them for simply doing their duty\nFitz goes over Kettricken's part of the plan with her in private\nFitz accidentally Skills to Verity; Verity senses an eavesdropper and breaks off; Fitz confronts Justin, who leaves with Serene\nDuke Brawndy, backed by the dukes of Shoaks and Rippon, proposes Fitz as regent for Kettricken's child and offers his fealty and Celerity's hand\nFitz nearly agrees but puts it off until the crisis is over\nChade presses him and turns back to the escape plan",
+   "title": "Treasons and Traitors",
+   "moment": "",
+   "questions": ""
+  },
+  "fr29": {
+   "ch": "29",
+   "id": "fr29",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-regal",
+    "f-kettricken",
+    "f-fool",
+    "f-rosemary",
+    "f-shrewd",
+    "f-verity",
+    "f-serene",
+    "f-justin",
+    "f-chade"
+   ],
+   "notes": "Regal is invested as King-in-Waiting amid talk of bad omens\nFitz sees the coastal dukes don't fear Regal and slips away to carry out the plan\nIn Shrewd's rooms Kettricken, the Fool and the girl Rosemary are cheering the king; the attendant is sent away\nShrewd refuses to leave and uses Fitz to Skill to Verity one last time\nThe effort kills him: Serene and Justin had been draining his strength\nFitz tells Chade to take the Fool and run\nFitz kills Serene and Justin in revenge and is captured",
+   "title": "Escapes and Captures",
+   "moment": "",
+   "questions": ""
+  },
+  "fr30": {
+   "ch": "30",
+   "id": "fr30",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-patience",
+    "f-regal",
+    "f-molly",
+    "f-verity",
+    "f-rosemary",
+    "f-kettricken"
+   ],
+   "notes": "Patience visits Fitz in the dungeons and tells him what's happening\nRegal arrives with the coastal dukes and charges Fitz with killing using the Wit\nThe dukes demand a proper trial, and Regal agrees\nFitz thinks of suicide, dreams of Molly, and Verity reaches him through the Skill\nRegal brings a 'witness' to Fitz's Wit\nFitz realises Rosemary, Kettricken's serving girl, has been Regal's spy all along",
+   "title": "Dungeons",
+   "moment": "",
+   "questions": "Did Kettricken get away?"
+  },
+  "fr31": {
+   "ch": "31",
+   "id": "fr31",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-nighteyes",
+    "f-burrich",
+    "f-will",
+    "f-regal"
+   ],
+   "notes": "Facing the end, Fitz reaches Nighteyes and sends him to Burrich\nWill attacks him through the Skill; Fitz holds out but is left afraid\nRegal's men torture Fitz and break his nose, but Regal doesn't get what he wants\nBurrich visits, drunk and furious, curses Fitz and spits on him\nThe spit carries a gentle poison, which Fitz takes\nFitz slips into Nighteyes and runs away over the snow",
+   "title": "Torture",
+   "moment": "",
+   "questions": "Is Burrich really turning on him?"
+  },
+  "fr32": {
+   "ch": "32",
+   "id": "fr32",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-nighteyes",
+    "f-regal",
+    "f-will",
+    "f-burrich"
+   ],
+   "notes": "Fitz wakes in pain, unable to follow Nighteyes's call\nGuards drag him before Regal, who watches with mild interest\nWill begs to work on Fitz himself; Regal refuses\nFitz goads Regal and nearly poisons him, but the poison gets Will instead\nAfter more brutality he's thrown back in his cell\nHe takes Burrich's poison and lets his mind pass into the wolf as his body dies",
+   "title": "Executions",
+   "moment": "",
+   "questions": ""
+  },
+  "fr33": {
+   "ch": "33",
+   "id": "fr33",
+   "pov": "Fitz",
+   "book": "1",
+   "chars": [
+    "f-fitz",
+    "f-nighteyes",
+    "f-burrich",
+    "f-chade",
+    "f-regal",
+    "f-verity",
+    "f-kettricken"
+   ],
+   "notes": "Fitz lives as a wolf in Nighteyes's body and resists Burrich's calls to come back\nBurrich digs up Fitz's barely living body from the grave and holds it\nEpilogue: only Burrich and Chade know Fitz lives; his old life is in ruins\nRegal is crowned and takes power\nFitz plans to head inland after Verity and Kettricken",
+   "title": "Wolf Days (and Epilogue)",
+   "moment": "",
+   "questions": ""
+  },
+  "som00": {
+   "ch": "0",
+   "id": "som00",
+   "pov": "Maulkin (sea serpent)",
+   "book": "3",
+   "chars": [
+    "maulkin"
+   ],
+   "notes": "Under the sea, the serpent Maulkin rouses his tangle\nHis golden false-eyes mark him as one who holds ancient memories, but they're hazy\nHe senses it's time to migrate; the others resist, then follow\nThe serpents shed their skins as they swim north",
+   "title": "The Tangle",
+   "moment": "",
+   "questions": "Where is Maulkin leading them, and what is he trying to remember?"
+  },
+  "som01": {
+   "ch": "1",
+   "id": "som01",
+   "pov": "Kennit; Wintrow",
+   "book": "3",
+   "chars": [
+    "kennit",
+    "gankis",
+    "others",
+    "charm",
+    "wintrow",
+    "berandol"
+   ],
+   "notes": "Kennit and Gankis go ashore on Others' Island, leaving the ship's boy with the boat\nGankis shares island lore and fetches a strange glass bauble from the cliffs\nKennit combs the beach for washed-up treasures and keeps a ruby earring\nAn Other tries to bewitch Kennit; he sees through it, gets his answer, smashes the bauble and taunts it\nKennit's wizardwood charm speaks and sends him hurrying back to the Marietta\nAt the monastery, Wintrow is lost in stained-glass work when the priest Berandol interrupts\nThey walk and talk about faith; Berandol tells him he is called home because his grandfather is dying",
+   "title": "Of Priests and Pirates",
+   "moment": "",
+   "questions": "What exactly did the Other tell Kennit? What did the charm warn him about? Is the charm on his side?"
+  },
+  "som02": {
+   "ch": "2",
+   "id": "som02",
+   "pov": "Brashen; Althea; Paragon",
+   "book": "3",
+   "chars": [
+    "brashen",
+    "althea",
+    "kyle",
+    "ephron",
+    "keffria",
+    "vivacia",
+    "paragon",
+    "davad",
+    "mingsley"
+   ],
+   "notes": "Brashen wakes on the Vivacia from a dream of sea serpents; he's been demoted to second mate since Ephron fell ill and Kyle took over\nHe remembers his first serpent and the strange pull it had on him\nKyle tells Althea off for wanting to captain the ship, says one of his sons will replace her, confines her to quarters and hits her\nAlthea thinks about how family deaths aboard bring a liveship to life, and decides defiance would only hurt the crew\nOn the beach, Paragon overhears Davad Restart and Mingsley discussing selling him; Mingsley wants to break him up for salvage",
+   "title": "Liveships",
+   "moment": "",
+   "questions": "Which of Kyle's sons will he put aboard? What happened to Paragon's face and his crews?"
+  },
+  "som03": {
+   "ch": "3",
+   "id": "som03",
+   "pov": "Ronica Vestrit",
+   "book": "3",
+   "chars": [
+    "ronica",
+    "ephron",
+    "rache",
+    "davad",
+    "althea"
+   ],
+   "notes": "Ronica Vestrit nurses her husband Ephron through his final illness at the family home in Bingtown\nShe is unhappy with Rache, a servant Davad Restart sent to help, who has been caring for Ephron badly\nRonica looks back on her life with Ephron, the plans his illness has cut short, and old arguments with Althea\nBingtown is changing: women are increasingly kept out of running family estates, the Vestrit fortunes are slipping, and the town is drifting into the slave trade\nDavad Restart visits and offers to buy some of the Vestrit holdings\nRonica refuses, citing tradition and family history; Davad says the old ways are finishing, the argument gets heated, and they both blame the Satrap who rules over Bingtown\nEphron wakes in pain and asks for medicine\nRonica sees Davad out; they reaffirm their old friendship and the hardships they've shared\nAlone, Ronica looks out over a Bingtown that seems to be changing for the worse",
+   "title": "Ephron Vestrit",
+   "moment": "",
+   "questions": "Why is Davad so keen to buy Vestrit land? How deep in debt are the Vestrits? Who will inherit the Vivacia when Ephron dies?"
+  },
+  "som04": {
+   "ch": "4",
+   "id": "som04",
+   "pov": "Kennit",
+   "book": "3",
+   "chars": [
+    "kennit",
+    "sorcor",
+    "etta",
+    "charm",
+    "ivro"
+   ],
+   "notes": "The Marietta sails into Divvytown, the pirate settlement, while Kennit dresses to impress\nAs the ship is towed in, Kennit talks to Sorcor about his ambition to lead the pirates; Sorcor waves it off, saying Divvytown's people want to stay free\nKennit thinks back over the Marietta's history and his past victories\nHe makes the crew his usual offer to buy their shares of the plunder; some take it, some don't\nKennit grumbles to Sorcor afterwards; Sorcor says that's simply Divvytown custom, and Kennit storms off the ship\nHe pushes through the dockside crowds and sells off most of the Marietta's haul\nAt a brothel he knows, he asks for Etta, his favourite, and takes a room for the night over some protest\nAfterwards he gives Etta the ruby earring he found on Others' Island, then walks out angrily\nHis wizardwood charm speaks to him, and he goes to Ivro, his usual tattoo artist\nIvro tells him off for getting tattoos only to have them destroyed; Kennit pays, takes the pain as punishment for a bad decision, and already plans to have it removed",
+   "title": "Divvytown",
+   "moment": "",
+   "questions": "Why did Kennit give Etta the earring, and why was he angry about it? What is the tattoo, and why does he keep getting rid of them? What did the charm say to him?"
+  }
+ },
+ "codex": {},
+ "meta": {}
+}
