@@ -915,23 +915,29 @@ const WORLD=(()=>{const{r,seed,f,cpath,landPath,islP,isl,rivers}=WG;
   const im=c.getImageData(0,0,n,n),d=im.data;for(let i=0;i<d.length;i+=4){const v=(r()-.5)*34;d[i]=Math.max(0,Math.min(255,(d[i]||255)+v));d[i+1]=Math.max(0,Math.min(255,(d[i+1]||255)+v));d[i+2]=Math.max(0,Math.min(255,(d[i+2]||255)+v));d[i+3]=Math.max(d[i+3],22+r()*28)}c.putImageData(im,0,0);
   for(let i=0;i<260;i++){c.strokeStyle=`rgba(110,85,50,${.04+r()*.06})`;c.lineWidth=.6;c.beginPath();const x=r()*n,y=r()*n,a=r()*Math.PI;c.moveTo(x,y);c.lineTo(x+Math.cos(a)*(4+r()*10),y+Math.sin(a)*(4+r()*10));c.stroke()}
   document.documentElement.style.setProperty('--paper',`url(${cv.toDataURL('image/png')})`)}catch(e){}})();
+const WB={x0:-20,y0:-20,x1:1180,y1:900};
+function wFix(){const el=$('#world');if(!el)return;const r=el.getBoundingClientRect();
+  if(r.width>10&&r.height>10){const A=r.width/r.height,maxW=Math.min(WB.x1-WB.x0,(WB.y1-WB.y0)*A),cx=wv.x+wv.w/2,cy=wv.y+wv.h/2,w=Math.min(maxW,Math.max(180,wv.w)),h=w/A;
+    wv={x:Math.min(WB.x1-w,Math.max(WB.x0,cx-w/2)),y:Math.min(WB.y1-h,Math.max(WB.y0,cy-h/2)),w,h}}
+  el.setAttribute('viewBox',`${wv.x} ${wv.y} ${wv.w} ${wv.h}`)}
+addEventListener('resize',()=>{if(document.getElementById('world')?.getBoundingClientRect().width>10)wFix()});
 function renderWorld(){const t=scrub(),el=$('#world');const places=Object.values(S.codex).filter(e=>kindOf(e)==='place'&&seen(e));const placed=places.filter(e=>e.map&&isFinite(e.map.x)),un=places.filter(e=>!e.map&&!e.region);
-  el.setAttribute('viewBox',`${wv.x} ${wv.y} ${wv.w} ${wv.h}`);
+  wFix();requestAnimationFrame(wFix);
   el.innerHTML=WORLD+placed.map(e=>`<g class="pin${wEdit?' ed':''}" data-pin="${esc(e.id)}" transform="translate(${e.map.x},${e.map.y})"><circle r="11" class="ph"/><circle r="4.5" class="pd"/><text x="8" y="-7" class="pl">${esc(e.name)}</text></g>`).join('');
   if(washURL)$('#wwash').setAttribute('href',washURL);else makeWash().then(u=>{const im=$('#wwash');if(u&&im)im.setAttribute('href',u)});
   $('#wUn').innerHTML=!ro&&un.length?`<b>Not on the map yet:</b> ${un.map(e=>`<button class="chip" data-act="wPlace" data-e="${esc(e.id)}">${esc(e.name)}</button>`).join('')}`:'';
   $('#wHint').textContent=wPlace?`Click the map to place ${S.codex[wPlace]?S.codex[wPlace].name:''}`:wEdit?'Drag pins to move them':'';
   $('#wEditBtn').setAttribute('aria-pressed',String(wEdit))}
 const wPt=e=>{const r=$('#world').getBoundingClientRect(),k=Math.max(wv.w/r.width,wv.h/r.height),ox=(r.width*k-wv.w)/2,oy=(r.height*k-wv.h)/2;return{x:wv.x+(e.clientX-r.left)*k-ox,y:wv.y+(e.clientY-r.top)*k-oy,k}};
-function wZoom(f,cx,cy){const nw=Math.min(1250,Math.max(180,wv.w*f)),s=nw/wv.w;if(cx==null){cx=wv.x+wv.w/2;cy=wv.y+wv.h/2}wv={x:cx-(cx-wv.x)*s,y:cy-(cy-wv.y)*s,w:nw,h:wv.h*s};ls.set('rl-wv',wv);$('#world').setAttribute('viewBox',`${wv.x} ${wv.y} ${wv.w} ${wv.h}`)}
+function wZoom(f,cx,cy){const nw=Math.min(1400,Math.max(180,wv.w*f)),s=nw/wv.w;if(cx==null){cx=wv.x+wv.w/2;cy=wv.y+wv.h/2}wv={x:cx-(cx-wv.x)*s,y:cy-(cy-wv.y)*s,w:nw,h:wv.h*s};wFix();ls.set('rl-wv',wv)}
 {const el=$('#world');
 el.addEventListener('pointerdown',e=>{const pin=e.target.closest('.pin'),p=wPt(e);if(wPlace&&!pin){const o=clone(S.codex[wPlace]);o.map={x:Math.round(p.x),y:Math.round(p.y)};wPlace=null;put('codex',o);return}
   wdrag={pin:pin&&wEdit?pin.dataset.pin:null,click:pin?pin.dataset.pin:null,sx:e.clientX,sy:e.clientY,v:{...wv},moved:false,k:p.k};try{el.setPointerCapture(e.pointerId)}catch(err){}});
 el.addEventListener('pointermove',e=>{if(!wdrag)return;const dx=e.clientX-wdrag.sx,dy=e.clientY-wdrag.sy;if(!wdrag.moved&&Math.hypot(dx,dy)<4)return;wdrag.moved=true;
-  if(wdrag.pin){const p=wPt(e),g=el.querySelector(`[data-pin="${CSS.escape(wdrag.pin)}"]`);if(g)g.setAttribute('transform',`translate(${p.x},${p.y})`);wdrag.at=p}else{wv.x=wdrag.v.x-dx*wdrag.k;wv.y=wdrag.v.y-dy*wdrag.k;el.setAttribute('viewBox',`${wv.x} ${wv.y} ${wv.w} ${wv.h}`)}});
+  if(wdrag.pin){const p=wPt(e),g=el.querySelector(`[data-pin="${CSS.escape(wdrag.pin)}"]`);if(g)g.setAttribute('transform',`translate(${p.x},${p.y})`);wdrag.at=p}else{wv.x=wdrag.v.x-dx*wdrag.k;wv.y=wdrag.v.y-dy*wdrag.k;wFix()}});
 el.addEventListener('pointerup',()=>{const d=wdrag;wdrag=null;if(!d)return;if(d.pin&&d.moved&&d.at){const o=clone(S.codex[d.pin]);o.map={x:Math.round(d.at.x),y:Math.round(d.at.y)};put('codex',o)}else if(!d.moved&&d.click)openCodex(d.click);else if(d.moved)ls.set('rl-wv',wv)});
 el.addEventListener('wheel',e=>{e.preventDefault();const p=wPt(e);wZoom(Math.exp(e.deltaY*.0015),p.x,p.y)},{passive:false});}
-$('#wZi').addEventListener('click',()=>wZoom(.8));$('#wZo').addEventListener('click',()=>wZoom(1.25));$('#wFit').addEventListener('click',()=>{wv={x:0,y:0,w:1000,h:760};ls.set('rl-wv',wv);renderWorld()});
+$('#wZi').addEventListener('click',()=>wZoom(.8));$('#wZo').addEventListener('click',()=>wZoom(1.25));$('#wFit').addEventListener('click',()=>{wv={x:WB.x0,y:WB.y0,w:WB.x1-WB.x0,h:WB.y1-WB.y0};wFix();ls.set('rl-wv',wv)});
 $('#wEditBtn').addEventListener('click',()=>{wEdit=!wEdit;wPlace=null;renderWorld()});
 
 /* ---------- connection finder ---------- */
